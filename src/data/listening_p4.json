@@ -1,0 +1,464 @@
+[
+  {
+    "id": "l4-track-02",
+    "part": 4,
+    "partSubType": "L4",
+    "title": "Listening Part 4 • Track 2 – Lonflats Agency (Flat for Rent)",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (16) – (20).",
+    "topic": "places",
+    "source_page": 48,
+    "audioTrack": {
+      "trackLabel": "Track 2",
+      "fileName": "track-02.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Hội thoại hỏi thuê căn hộ ở khu Putney qua công ty môi giới Lonflats."
+    },
+    "formMeta": {
+      "formTitle": "LONFLATS AGENCY",
+      "prefilledRows": [
+        {
+          "label": "Flat for rent in:",
+          "value": "Putney"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l4-track-02-q16",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "16",
+        "fieldLabel": "Number of bedrooms:",
+        "prompt": "Number of bedrooms:",
+        "answer": [
+          "2",
+          "two"
+        ],
+        "explanation_vi": "Căn hộ cho thuê có 2 phòng ngủ — đối chiếu cùng track-02.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-02.mp3."
+      },
+      {
+        "id": "l4-track-02-q17",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "17",
+        "fieldLabel": "Cost:",
+        "prefixUnit": "£",
+        "suffixUnit": "a month",
+        "prompt": "Cost:",
+        "answer": [
+          "440",
+          "£440"
+        ],
+        "explanation_vi": "Tiền thuê mỗi tháng (£440) — đối chiếu cùng track-02.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-02.mp3."
+      },
+      {
+        "id": "l4-track-02-q18",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "18",
+        "fieldLabel": "Address: 27",
+        "suffixUnit": "Street",
+        "prompt": "Address: 27",
+        "answer": [
+          "Earls",
+          "Bridge"
+        ],
+        "explanation_vi": "Tên con phố đánh vần trong bài nghe (số 27 ... Street) — cần đối chiếu chính xác với track-02.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-02.mp3."
+      },
+      {
+        "id": "l4-track-02-q19",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "19",
+        "fieldLabel": "When see flat? Tuesday at",
+        "prompt": "When see flat? Tuesday at",
+        "answer": [
+          "5.30",
+          "5:30",
+          "5.30 p.m.",
+          "5:30 pm"
+        ],
+        "explanation_vi": "Hẹn xem căn hộ chiều thứ Ba lúc 5.30 — đối chiếu cùng track-02.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-02.mp3."
+      },
+      {
+        "id": "l4-track-02-q20",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "20",
+        "fieldLabel": "Free from: 1st",
+        "prompt": "Free from: 1st",
+        "answer": [
+          "March"
+        ],
+        "explanation_vi": "Căn hộ bắt đầu trống từ ngày 1 tháng Ba (1st March) — đối chiếu cùng track-02.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-02.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l4-track-08",
+    "part": 4,
+    "partSubType": "L4",
+    "title": "Listening Part 4 • Track 8 (combined) – Guitar Lessons for Judy",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (16) – (20).",
+    "topic": "shopping",
+    "source_page": 48,
+    "audioTrack": {
+      "trackLabel": "Track 8 (combined)",
+      "fileName": "track-08.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Judy gọi điện hỏi thông tin đăng ký lớp học đàn ghi-ta cho người mới bắt đầu."
+    },
+    "formMeta": {
+      "formTitle": "GUITAR LESSONS FOR JUDY",
+      "prefilledRows": [
+        {
+          "label": "Class:",
+          "value": "Beginners"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l4-track-08-q16",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "shopping",
+        "numberLabel": "16",
+        "fieldLabel": "Day:",
+        "prompt": "Day:",
+        "answer": [
+          "Wednesday",
+          "Wednesdays"
+        ],
+        "explanation_vi": "Lớp học đàn cho người mới bắt đầu diễn ra vào thứ Tư (Wednesday) — đối chiếu cùng track-08.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-08.mp3."
+      },
+      {
+        "id": "l4-track-08-q17",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "shopping",
+        "numberLabel": "17",
+        "fieldLabel": "Starting time:",
+        "prompt": "Starting time:",
+        "answer": [
+          "7.30",
+          "7:30",
+          "7.30 p.m.",
+          "7:30 pm"
+        ],
+        "explanation_vi": "Giờ bắt đầu buổi học buổi tối (7.30 p.m.) — đối chiếu cùng track-08.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-08.mp3."
+      },
+      {
+        "id": "l4-track-08-q18",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "shopping",
+        "numberLabel": "18",
+        "fieldLabel": "Price of each lesson:",
+        "prefixUnit": "£",
+        "prompt": "Price of each lesson:",
+        "answer": [
+          "9.50",
+          "£9.50"
+        ],
+        "explanation_vi": "Học phí mỗi buổi học (£9.50) — đối chiếu cùng track-08.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-08.mp3."
+      },
+      {
+        "id": "l4-track-08-q19",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "shopping",
+        "numberLabel": "19",
+        "fieldLabel": "Teacher's name: Mrs",
+        "prompt": "Teacher's name: Mrs",
+        "answer": [
+          "Capelle",
+          "Hall"
+        ],
+        "explanation_vi": "Họ của cô giáo dạy nhạc được đánh vần trong bài nghe — cần đối chiếu chính xác với track-08.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-08.mp3."
+      },
+      {
+        "id": "l4-track-08-q20",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "shopping",
+        "numberLabel": "20",
+        "fieldLabel": "Room number:",
+        "prompt": "Room number:",
+        "answer": [
+          "328",
+          "18"
+        ],
+        "explanation_vi": "Số phòng học đàn — cần đối chiếu lại với track-08.mp3.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-08.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l4-extra-01",
+    "part": 4,
+    "partSubType": "L4",
+    "title": "Listening Part 4 • Extra 1 – Job at Jones Department Store",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (16) – (20).",
+    "topic": "people_jobs",
+    "source_page": 48,
+    "audioTrack": {
+      "trackLabel": "Extra 1 (Chưa ghi số Track trên PDF)",
+      "fileName": "track-p4-extra1.mp3",
+      "hasHandwrittenTrack": false,
+      "contextVi": "Người phụ nữ hỏi thông tin tuyển nhân viên bán hàng tại cửa hàng bách hóa Jones."
+    },
+    "formMeta": {
+      "formTitle": "JOB – Jones Department Store",
+      "prefilledRows": [
+        {
+          "label": "At:",
+          "value": "Jones Department Store"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l4-extra-01-q16",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "16",
+        "fieldLabel": "To sell:",
+        "prompt": "To sell:",
+        "answer": [
+          "coats",
+          "shoes",
+          "clothes"
+        ],
+        "explanation_vi": "Mặt hàng quầy cần tuyển người bán — cần bổ sung file track-p4-extra1.mp3 để chốt đáp án chuẩn.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra1.mp3."
+      },
+      {
+        "id": "l4-extra-01-q17",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "17",
+        "fieldLabel": "Begin work at:",
+        "suffixUnit": "a.m.",
+        "prompt": "Begin work at:",
+        "answer": [
+          "8.45",
+          "8:45",
+          "9.00"
+        ],
+        "explanation_vi": "Giờ bắt đầu ca sáng — cần đối chiếu file audio Extra 1 trang 48.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra1.mp3."
+      },
+      {
+        "id": "l4-extra-01-q18",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "18",
+        "fieldLabel": "Days: Tuesday to",
+        "prompt": "Days: Tuesday to",
+        "answer": [
+          "Friday",
+          "Saturday"
+        ],
+        "explanation_vi": "Các ngày làm việc trong tuần từ thứ Ba đến thứ Sáu/Bảy — cần đối chiếu file audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra1.mp3."
+      },
+      {
+        "id": "l4-extra-01-q19",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "19",
+        "fieldLabel": "Pay:",
+        "prefixUnit": "£",
+        "suffixUnit": "per hour",
+        "prompt": "Pay:",
+        "answer": [
+          "5.20",
+          "5.50",
+          "4.80"
+        ],
+        "explanation_vi": "Mức lương theo giờ (£... per hour) — cần đối chiếu file audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra1.mp3."
+      },
+      {
+        "id": "l4-extra-01-q20",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "20",
+        "fieldLabel": "Write to: Mrs",
+        "prompt": "Write to: Mrs",
+        "answer": [
+          "Grable",
+          "Gable"
+        ],
+        "explanation_vi": "Họ của người phụ trách nhận đơn đánh vần từng chữ cái — cần đối chiếu file audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra1.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l4-extra-02",
+    "part": 4,
+    "partSubType": "L4",
+    "title": "Listening Part 4 • Extra 2 – Holiday English Course (Oxford)",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (16) – (20).",
+    "topic": "places",
+    "source_page": 48,
+    "audioTrack": {
+      "trackLabel": "Extra 2 (Chưa ghi số Track trên PDF)",
+      "fileName": "track-p4-extra2.mp3",
+      "hasHandwrittenTrack": false,
+      "contextVi": "Hội thoại hỏi thông tin khóa học tiếng Anh mùa hè tại Oxford."
+    },
+    "formMeta": {
+      "formTitle": "HOLIDAY ENGLISH COURSE",
+      "prefilledRows": [
+        {
+          "label": "Place:",
+          "value": "Oxford"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l4-extra-02-q16",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "16",
+        "fieldLabel": "Students must be:",
+        "suffixUnit": "years old or more",
+        "prompt": "Students must be:",
+        "answer": [
+          "13",
+          "thirteen",
+          "16"
+        ],
+        "explanation_vi": "Độ tuổi tối thiểu đăng ký khóa học (13 years old or more theo đề KET gốc) — đối chiếu cùng audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra2.mp3."
+      },
+      {
+        "id": "l4-extra-02-q17",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "17",
+        "fieldLabel": "Starting date:",
+        "suffixUnit": "July",
+        "prompt": "Starting date:",
+        "answer": [
+          "11th",
+          "11",
+          "15th"
+        ],
+        "explanation_vi": "Ngày khai giảng trong tháng Bảy — đối chiếu cùng audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra2.mp3."
+      },
+      {
+        "id": "l4-extra-02-q18",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "18",
+        "fieldLabel": "Students stay with: English",
+        "prompt": "Students stay with: English",
+        "answer": [
+          "families",
+          "family"
+        ],
+        "explanation_vi": "Học viên ở homestay cùng các gia đình người Anh (\"English families\").",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra2.mp3."
+      },
+      {
+        "id": "l4-extra-02-q19",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "19",
+        "fieldLabel": "Price of course:",
+        "prefixUnit": "£",
+        "prompt": "Price of course:",
+        "answer": [
+          "690",
+          "£690"
+        ],
+        "explanation_vi": "Tổng học phí khóa học (£690 theo đề KET gốc) — đối chiếu cùng audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra2.mp3."
+      },
+      {
+        "id": "l4-extra-02-q20",
+        "type": "listening_gap_fill",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "20",
+        "fieldLabel": "College in:",
+        "suffixUnit": "Street",
+        "prompt": "College in:",
+        "answer": [
+          "Farley"
+        ],
+        "explanation_vi": "Tên con phố nơi đặt trường được đánh vần F-A-R-L-E-Y — đối chiếu cùng audio.",
+        "source_page": 48,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p4-extra2.mp3."
+      }
+    ]
+  }
+]

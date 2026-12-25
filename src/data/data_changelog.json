@@ -1,0 +1,862 @@
+[
+  {
+    "id": "chg-001",
+    "change_type": "duplicate_merged",
+    "word": "passport",
+    "pdf_question_numbers": [
+      1,
+      30,
+      54
+    ],
+    "source_pages": [
+      23,
+      24
+    ],
+    "original_text": "Câu 1, 30, 54 trong PDF Part 6",
+    "updated_text": "Thẻ p6-001 (passport - 8 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng đáp án (câu 1, 30, 54)."
+  },
+  {
+    "id": "chg-002",
+    "change_type": "duplicate_merged",
+    "word": "camera",
+    "pdf_question_numbers": [
+      2,
+      41,
+      83,
+      193
+    ],
+    "source_pages": [
+      23,
+      24,
+      25,
+      27
+    ],
+    "original_text": "Câu 2, 41, 83, 193 trong PDF Part 6",
+    "updated_text": "Thẻ p6-002 (camera - 6 ký tự)",
+    "reason_vi": "Gộp 4 câu trùng (câu 2, 41, 83, 193)."
+  },
+  {
+    "id": "chg-003",
+    "change_type": "duplicate_merged",
+    "word": "ticket",
+    "pdf_question_numbers": [
+      3,
+      40
+    ],
+    "source_pages": [
+      23,
+      24
+    ],
+    "original_text": "Câu 3, 40 trong PDF Part 6",
+    "updated_text": "Thẻ p6-003 (ticket - 6 ký tự)",
+    "reason_vi": "Gộp 2 câu trùng (câu 3, 40)."
+  },
+  {
+    "id": "chg-004",
+    "change_type": "duplicate_merged",
+    "word": "airport",
+    "pdf_question_numbers": [
+      4
+    ],
+    "source_pages": [
+      24
+    ],
+    "original_text": "Câu 4 trong PDF Part 6",
+    "updated_text": "Thẻ p6-004 (airport - 7 ký tự)",
+    "reason_vi": "Chuẩn hóa cụm \"where (a place)\" ở câu 4."
+  },
+  {
+    "id": "chg-005",
+    "change_type": "duplicate_merged",
+    "word": "suitcase",
+    "pdf_question_numbers": [
+      5,
+      43,
+      53
+    ],
+    "source_pages": [
+      24
+    ],
+    "original_text": "Câu 5, 43, 53 trong PDF Part 6",
+    "updated_text": "Thẻ p6-005 (suitcase - 8 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (câu 5, 43, 53)."
+  },
+  {
+    "id": "chg-006",
+    "change_type": "duplicate_merged",
+    "word": "tourist",
+    "pdf_question_numbers": [
+      6,
+      206
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 6, 206 trong PDF Part 6",
+    "updated_text": "Thẻ p6-006 (tourist - 7 ký tự)",
+    "reason_vi": "Gộp câu 6 (số ít tourist) và câu 206 (số nhiều tourists)."
+  },
+  {
+    "id": "chg-007",
+    "change_type": "duplicate_merged",
+    "word": "station",
+    "pdf_question_numbers": [
+      7,
+      102
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 7, 102 trong PDF Part 6",
+    "updated_text": "Thẻ p6-007 (station - 7 ký tự)",
+    "reason_vi": "Gộp câu 7 và câu 102."
+  },
+  {
+    "id": "chg-008",
+    "change_type": "duplicate_merged",
+    "word": "garage",
+    "pdf_question_numbers": [
+      8,
+      91
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 8, 91 trong PDF Part 6",
+    "updated_text": "Thẻ p6-008 (garage - 6 ký tự)",
+    "reason_vi": "Gộp câu 8 và câu 91."
+  },
+  {
+    "id": "chg-009",
+    "change_type": "duplicate_merged",
+    "word": "hospital",
+    "pdf_question_numbers": [
+      9,
+      99
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 9, 99 trong PDF Part 6",
+    "updated_text": "Thẻ p6-009 (hospital - 8 ký tự)",
+    "reason_vi": "Gộp câu 9 và câu 99."
+  },
+  {
+    "id": "chg-010",
+    "change_type": "duplicate_merged",
+    "word": "bridge",
+    "pdf_question_numbers": [
+      10,
+      89,
+      136,
+      168,
+      209
+    ],
+    "source_pages": [
+      24,
+      25,
+      26,
+      27
+    ],
+    "original_text": "Câu 10, 89, 136, 168, 209 trong PDF Part 6",
+    "updated_text": "Thẻ p6-010 (bridge - 6 ký tự)",
+    "reason_vi": "Gộp 5 câu trùng (10, 89, 136, 168, 209)."
+  },
+  {
+    "id": "chg-011",
+    "change_type": "duplicate_merged",
+    "word": "stadium",
+    "pdf_question_numbers": [
+      11,
+      192,
+      202,
+      205
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 11, 192, 202, 205 trong PDF Part 6",
+    "updated_text": "Thẻ p6-011 (stadium - 7 ký tự)",
+    "reason_vi": "Gộp 4 câu trùng (11, 192, 202, 205)."
+  },
+  {
+    "id": "chg-012",
+    "change_type": "duplicate_merged",
+    "word": "theatre",
+    "pdf_question_numbers": [
+      12,
+      62,
+      98
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 12, 62, 98 trong PDF Part 6",
+    "updated_text": "Thẻ p6-012 (theatre - 7 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (12, 62, 98)."
+  },
+  {
+    "id": "chg-013",
+    "change_type": "duplicate_merged",
+    "word": "towel",
+    "pdf_question_numbers": [
+      13,
+      42,
+      55,
+      84
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 13, 42, 55, 84 trong PDF Part 6",
+    "updated_text": "Thẻ p6-013 (towel - 5 ký tự)",
+    "reason_vi": "Gộp 4 câu trùng (13, 42, 55, 84)."
+  },
+  {
+    "id": "chg-014",
+    "change_type": "duplicate_merged",
+    "word": "sandwich",
+    "pdf_question_numbers": [
+      18,
+      77,
+      81
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 18, 77, 81 trong PDF Part 6",
+    "updated_text": "Thẻ p6-018 (sandwich - 8 ký tự)",
+    "reason_vi": "Gộp câu 18, 77, 81; ghi chú câu 77 dùng \"these\" nhưng cho 8 chữ cái số ít."
+  },
+  {
+    "id": "chg-015",
+    "change_type": "duplicate_merged",
+    "word": "daughter",
+    "pdf_question_numbers": [
+      29,
+      116,
+      131
+    ],
+    "source_pages": [
+      24,
+      25,
+      26
+    ],
+    "original_text": "Câu 29, 116, 131 trong PDF Part 6",
+    "updated_text": "Thẻ p6-029 (daughter - 8 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (29, 116, 131)."
+  },
+  {
+    "id": "chg-016",
+    "change_type": "duplicate_merged",
+    "word": "tent",
+    "pdf_question_numbers": [
+      32,
+      51,
+      196
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 32, 51, 196 trong PDF Part 6",
+    "updated_text": "Thẻ p6-031 (tent - 4 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (32, 51, 196)."
+  },
+  {
+    "id": "chg-017",
+    "change_type": "duplicate_merged",
+    "word": "beach",
+    "pdf_question_numbers": [
+      34,
+      52,
+      194
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 34, 52, 194 trong PDF Part 6",
+    "updated_text": "Thẻ p6-033 (beach - 5 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (34, 52, 194)."
+  },
+  {
+    "id": "chg-018",
+    "change_type": "underscore_count_fixed",
+    "word": "thirsty",
+    "pdf_question_numbers": [
+      39
+    ],
+    "source_pages": [
+      24
+    ],
+    "original_text": "Câu 39 trong PDF Part 6",
+    "updated_text": "Thẻ p6-038 (thirsty - 7 ký tự)",
+    "reason_vi": "Sửa số ô gạch dưới: câu 39 trong PDF thiếu 1 dấu \"_\" (thirsty có 7 chữ cái)."
+  },
+  {
+    "id": "chg-019",
+    "change_type": "duplicate_merged",
+    "word": "magazine",
+    "pdf_question_numbers": [
+      44,
+      153,
+      191,
+      200,
+      229
+    ],
+    "source_pages": [
+      24,
+      26,
+      27
+    ],
+    "original_text": "Câu 44, 153, 191, 200, 229 trong PDF Part 6",
+    "updated_text": "Thẻ p6-039 (magazine - 8 ký tự)",
+    "reason_vi": "Gộp 5 câu (44, 153, 191, 200, 229)."
+  },
+  {
+    "id": "chg-020",
+    "change_type": "duplicate_merged",
+    "word": "waiter",
+    "pdf_question_numbers": [
+      48,
+      230
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 48, 230 trong PDF Part 6",
+    "updated_text": "Thẻ p6-043 (waiter - 6 ký tự)",
+    "reason_vi": "Gộp câu 48 và câu 230."
+  },
+  {
+    "id": "chg-021",
+    "change_type": "duplicate_merged",
+    "word": "potatoes",
+    "pdf_question_numbers": [
+      50,
+      226
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 50, 226 trong PDF Part 6",
+    "updated_text": "Thẻ p6-045 (potatoes - 8 ký tự)",
+    "reason_vi": "Gộp câu 50 và 226; sửa lỗi trật tự từ \"cut up them\" -> \"cut them up\" ở câu 50."
+  },
+  {
+    "id": "chg-022",
+    "change_type": "duplicate_merged",
+    "word": "postcard",
+    "pdf_question_numbers": [
+      56,
+      151
+    ],
+    "source_pages": [
+      24,
+      26
+    ],
+    "original_text": "Câu 56, 151 trong PDF Part 6",
+    "updated_text": "Thẻ p6-046 (postcard - 8 ký tự)",
+    "reason_vi": "Gộp câu 56 và câu 151."
+  },
+  {
+    "id": "chg-023",
+    "change_type": "duplicate_merged",
+    "word": "market",
+    "pdf_question_numbers": [
+      57,
+      104
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 57, 104 trong PDF Part 6",
+    "updated_text": "Thẻ p6-047 (market - 6 ký tự)",
+    "reason_vi": "Gộp câu 57 và câu 104."
+  },
+  {
+    "id": "chg-024",
+    "change_type": "duplicate_merged",
+    "word": "library",
+    "pdf_question_numbers": [
+      58,
+      181
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 58, 181 trong PDF Part 6",
+    "updated_text": "Thẻ p6-048 (library - 7 ký tự)",
+    "reason_vi": "Gộp câu 58 và câu 181."
+  },
+  {
+    "id": "chg-025",
+    "change_type": "duplicate_merged",
+    "word": "museum",
+    "pdf_question_numbers": [
+      59,
+      183,
+      207
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 59, 183, 207 trong PDF Part 6",
+    "updated_text": "Thẻ p6-049 (museum - 6 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (59, 183, 207)."
+  },
+  {
+    "id": "chg-026",
+    "change_type": "duplicate_merged",
+    "word": "restaurant",
+    "pdf_question_numbers": [
+      60,
+      203
+    ],
+    "source_pages": [
+      24,
+      27
+    ],
+    "original_text": "Câu 60, 203 trong PDF Part 6",
+    "updated_text": "Thẻ p6-050 (restaurant - 10 ký tự)",
+    "reason_vi": "Gộp câu 60 và 203; sửa số ô gạch dưới bị thiếu 1 dấu ở câu 203."
+  },
+  {
+    "id": "chg-027",
+    "change_type": "duplicate_merged",
+    "word": "college",
+    "pdf_question_numbers": [
+      61,
+      87
+    ],
+    "source_pages": [
+      24,
+      25
+    ],
+    "original_text": "Câu 61, 87 trong PDF Part 6",
+    "updated_text": "Thẻ p6-051 (college - 7 ký tự)",
+    "reason_vi": "Gộp câu 61 và câu 87."
+  },
+  {
+    "id": "chg-028",
+    "change_type": "duplicate_merged",
+    "word": "hat",
+    "pdf_question_numbers": [
+      63,
+      66,
+      122
+    ],
+    "source_pages": [
+      25,
+      26
+    ],
+    "original_text": "Câu 63, 66, 122 trong PDF Part 6",
+    "updated_text": "Thẻ p6-052 (hat - 3 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (63, 66, 122)."
+  },
+  {
+    "id": "chg-029",
+    "change_type": "ambiguity_note",
+    "word": "shells",
+    "pdf_question_numbers": [
+      65
+    ],
+    "source_pages": [
+      25
+    ],
+    "original_text": "Câu 65 trong PDF Part 6",
+    "updated_text": "Thẻ p6-054 (shells - 6 ký tự)",
+    "reason_vi": "Ghi chú: Câu 65 \"You can find these at the beach s _ _ _ _ _\" chọn đáp án chuẩn chủ đề biển là \"shells\" (ngoài ra \"stones\" cũng khớp 6 chữ cái)."
+  },
+  {
+    "id": "chg-030",
+    "change_type": "duplicate_merged",
+    "word": "shorts",
+    "pdf_question_numbers": [
+      67,
+      85,
+      126
+    ],
+    "source_pages": [
+      25,
+      26
+    ],
+    "original_text": "Câu 67, 85, 126 trong PDF Part 6",
+    "updated_text": "Thẻ p6-055 (shorts - 6 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (67, 85, 126); hoàn chỉnh mệnh đề bị cụt ở câu 126."
+  },
+  {
+    "id": "chg-031",
+    "change_type": "underscore_count_fixed",
+    "word": "dresses",
+    "pdf_question_numbers": [
+      70
+    ],
+    "source_pages": [
+      25
+    ],
+    "original_text": "Câu 70 trong PDF Part 6",
+    "updated_text": "Thẻ p6-058 (dresses - 7 ký tự)",
+    "reason_vi": "Sửa số ô gạch dưới: câu 70 trong PDF in 6 ô nhưng đại từ \"these\" đòi hỏi số nhiều \"dresses\" (7 chữ cái)."
+  },
+  {
+    "id": "chg-032",
+    "change_type": "duplicate_merged",
+    "word": "sweater",
+    "pdf_question_numbers": [
+      72,
+      127
+    ],
+    "source_pages": [
+      25,
+      26
+    ],
+    "original_text": "Câu 72, 127 trong PDF Part 6",
+    "updated_text": "Thẻ p6-060 (sweater - 7 ký tự)",
+    "reason_vi": "Gộp câu 72 và 127; sửa câu dính liền thiếu dấu chấm ở câu 127."
+  },
+  {
+    "id": "chg-033",
+    "change_type": "duplicate_merged",
+    "word": "ice cream",
+    "pdf_question_numbers": [
+      73,
+      199
+    ],
+    "source_pages": [
+      25,
+      27
+    ],
+    "original_text": "Câu 73, 199 trong PDF Part 6",
+    "updated_text": "Thẻ p6-061 (ice cream - 8 ký tự)",
+    "reason_vi": "Gộp câu 73 và 199 (chấp nhận gõ liền \"icecream\" hoặc có dấu cách \"ice cream\")."
+  },
+  {
+    "id": "chg-034",
+    "change_type": "duplicate_merged",
+    "word": "burger",
+    "pdf_question_numbers": [
+      78,
+      228
+    ],
+    "source_pages": [
+      25,
+      27
+    ],
+    "original_text": "Câu 78, 228 trong PDF Part 6",
+    "updated_text": "Thẻ p6-065 (burger - 6 ký tự)",
+    "reason_vi": "Gộp câu 78 và câu 228."
+  },
+  {
+    "id": "chg-035",
+    "change_type": "duplicate_merged",
+    "word": "pizza",
+    "pdf_question_numbers": [
+      79,
+      223
+    ],
+    "source_pages": [
+      25,
+      27
+    ],
+    "original_text": "Câu 79, 223 trong PDF Part 6",
+    "updated_text": "Thẻ p6-066 (pizza - 5 ký tự)",
+    "reason_vi": "Gộp câu 79 và câu 223."
+  },
+  {
+    "id": "chg-036",
+    "change_type": "duplicate_merged",
+    "word": "glasses",
+    "pdf_question_numbers": [
+      82,
+      130
+    ],
+    "source_pages": [
+      25,
+      26
+    ],
+    "original_text": "Câu 82, 130 trong PDF Part 6",
+    "updated_text": "Thẻ p6-068 (glasses - 7 ký tự)",
+    "reason_vi": "Gộp câu 82 và câu 130."
+  },
+  {
+    "id": "chg-037",
+    "change_type": "duplicate_merged",
+    "word": "factory",
+    "pdf_question_numbers": [
+      95,
+      182
+    ],
+    "source_pages": [
+      25,
+      27
+    ],
+    "original_text": "Câu 95, 182 trong PDF Part 6",
+    "updated_text": "Thẻ p6-075 (factory - 7 ký tự)",
+    "reason_vi": "Gộp câu 182 (factory) và câu 95 (factories)."
+  },
+  {
+    "id": "chg-038",
+    "change_type": "duplicate_merged",
+    "word": "diary",
+    "pdf_question_numbers": [
+      109,
+      134,
+      154
+    ],
+    "source_pages": [
+      25,
+      26
+    ],
+    "original_text": "Câu 109, 134, 154 trong PDF Part 6",
+    "updated_text": "Thẻ p6-085 (diary - 5 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (109, 134, 154)."
+  },
+  {
+    "id": "chg-039",
+    "change_type": "duplicate_merged",
+    "word": "text",
+    "pdf_question_numbers": [
+      110,
+      114
+    ],
+    "source_pages": [
+      25
+    ],
+    "original_text": "Câu 110, 114 trong PDF Part 6",
+    "updated_text": "Thẻ p6-086 (text - 4 ký tự)",
+    "reason_vi": "Gộp câu 110 và câu 114 (trùng nhau hoàn toàn trên trang 25)."
+  },
+  {
+    "id": "chg-040",
+    "change_type": "duplicate_merged",
+    "word": "shelf",
+    "pdf_question_numbers": [
+      121,
+      221
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 121, 221 trong PDF Part 6",
+    "updated_text": "Thẻ p6-095 (shelf - 5 ký tự)",
+    "reason_vi": "Gộp câu 121 và câu 221."
+  },
+  {
+    "id": "chg-041",
+    "change_type": "underscore_count_fixed",
+    "word": "crossroads",
+    "pdf_question_numbers": [
+      138
+    ],
+    "source_pages": [
+      26
+    ],
+    "original_text": "Câu 138 trong PDF Part 6",
+    "updated_text": "Thẻ p6-105 (crossroads - 10 ký tự)",
+    "reason_vi": "Sửa số ô gạch dưới: câu 138 trong PDF thiếu 1 dấu \"_\" (crossroads gồm 10 chữ cái)."
+  },
+  {
+    "id": "chg-042",
+    "change_type": "duplicate_merged",
+    "word": "forest",
+    "pdf_question_numbers": [
+      145,
+      165,
+      187,
+      214
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 145, 165, 187, 214 trong PDF Part 6",
+    "updated_text": "Thẻ p6-112 (forest - 6 ký tự)",
+    "reason_vi": "Gộp 4 câu (145, 165, 187, 214) và sửa lỗi chính tả \"tress\" -> \"trees\" ở câu 165."
+  },
+  {
+    "id": "chg-043",
+    "change_type": "duplicate_merged",
+    "word": "mountain",
+    "pdf_question_numbers": [
+      146,
+      190
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 146, 190 trong PDF Part 6",
+    "updated_text": "Thẻ p6-113 (mountain - 8 ký tự)",
+    "reason_vi": "Gộp câu 146 và câu 190."
+  },
+  {
+    "id": "chg-044",
+    "change_type": "duplicate_merged",
+    "word": "river",
+    "pdf_question_numbers": [
+      149,
+      189,
+      213
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 149, 189, 213 trong PDF Part 6",
+    "updated_text": "Thẻ p6-116 (river - 5 ký tự)",
+    "reason_vi": "Gộp 3 câu trùng (149, 189, 213)."
+  },
+  {
+    "id": "chg-045",
+    "change_type": "typo_fixed",
+    "word": "jacket",
+    "pdf_question_numbers": [
+      161
+    ],
+    "source_pages": [
+      26
+    ],
+    "original_text": "Câu 161 trong PDF Part 6",
+    "updated_text": "Thẻ p6-125 (jacket - 6 ký tự)",
+    "reason_vi": "Sửa lỗi đánh máy câu 161: \"for me and women\" -> \"for men and women\"."
+  },
+  {
+    "id": "chg-046",
+    "change_type": "duplicate_merged",
+    "word": "cow",
+    "pdf_question_numbers": [
+      163,
+      211
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 163, 211 trong PDF Part 6",
+    "updated_text": "Thẻ p6-127 (cow - 3 ký tự)",
+    "reason_vi": "Gộp câu 163 (cow) và câu 211 (cows)."
+  },
+  {
+    "id": "chg-047",
+    "change_type": "duplicate_merged",
+    "word": "village",
+    "pdf_question_numbers": [
+      164,
+      216
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 164, 216 trong PDF Part 6",
+    "updated_text": "Thẻ p6-128 (village - 7 ký tự)",
+    "reason_vi": "Gộp câu 164 và câu 216."
+  },
+  {
+    "id": "chg-048",
+    "change_type": "duplicate_merged",
+    "word": "hills",
+    "pdf_question_numbers": [
+      166,
+      215
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 166, 215 trong PDF Part 6",
+    "updated_text": "Thẻ p6-129 (hills - 5 ký tự)",
+    "reason_vi": "Gộp câu 166 và câu 215."
+  },
+  {
+    "id": "chg-049",
+    "change_type": "duplicate_merged",
+    "word": "television",
+    "pdf_question_numbers": [
+      175,
+      222
+    ],
+    "source_pages": [
+      26,
+      27
+    ],
+    "original_text": "Câu 175, 222 trong PDF Part 6",
+    "updated_text": "Thẻ p6-137 (television - 10 ký tự)",
+    "reason_vi": "Gộp câu 175 và câu 222."
+  },
+  {
+    "id": "chg-050",
+    "change_type": "duplicate_merged",
+    "word": "sofa",
+    "pdf_question_numbers": [
+      176,
+      218
+    ],
+    "source_pages": [
+      27
+    ],
+    "original_text": "Câu 176, 218 trong PDF Part 6",
+    "updated_text": "Thẻ p6-138 (sofa - 4 ký tự)",
+    "reason_vi": "Gộp câu 176 và câu 218."
+  },
+  {
+    "id": "chg-051",
+    "change_type": "duplicate_merged",
+    "word": "clock",
+    "pdf_question_numbers": [
+      177,
+      217
+    ],
+    "source_pages": [
+      27
+    ],
+    "original_text": "Câu 177, 217 trong PDF Part 6",
+    "updated_text": "Thẻ p6-139 (clock - 5 ký tự)",
+    "reason_vi": "Gộp câu 177 và câu 217."
+  },
+  {
+    "id": "chg-052",
+    "change_type": "ambiguity_note",
+    "word": "sea",
+    "pdf_question_numbers": [
+      197
+    ],
+    "source_pages": [
+      27
+    ],
+    "original_text": "Câu 197 trong PDF Part 6",
+    "updated_text": "Thẻ p6-148 (sea - 3 ký tự)",
+    "reason_vi": "Ghi chú câu 197: Đề hơi mở (\"You can look at this at the beach s _ _\"), chọn \"sea\" làm đáp án chính và lưu ý \"sun\"/\"sky\" cũng hợp ngữ cảnh."
+  },
+  {
+    "id": "chg-053",
+    "change_type": "typo_fixed",
+    "word": "traffic",
+    "pdf_question_numbers": [
+      204
+    ],
+    "source_pages": [
+      27
+    ],
+    "original_text": "Câu 204 trong PDF Part 6",
+    "updated_text": "Thẻ p6-151 (traffic - 7 ký tự)",
+    "reason_vi": "Sửa lỗi chính tả câu 204 trong PDF: \"busses\" -> \"buses\" (chuẩn Anh-Anh)."
+  }
+]

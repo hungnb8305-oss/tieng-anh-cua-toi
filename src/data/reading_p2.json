@@ -1,0 +1,1588 @@
+[
+  {
+    "id": "p2-test-01",
+    "part": 2,
+    "title": "Test 01 – My Big Family",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "family",
+    "source_page": 4,
+    "example": {
+      "prompt": "0. I've got a .......... family – two brothers and two sisters.",
+      "answerText": "A. large"
+    },
+    "questions": [
+      {
+        "id": "p2-test-01-q1",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "1",
+        "prompt": "Our parents have got a lot of brothers and sisters so we've got a lot of .......... and aunts.",
+        "options": [
+          {
+            "id": "A",
+            "text": "sons"
+          },
+          {
+            "id": "B",
+            "text": "uncles"
+          },
+          {
+            "id": "C",
+            "text": "grandfathers"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Anh/em trai của bố mẹ là chú/bác/cậu (uncles), đi cặp với \"and aunts\".",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-01-q2",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "2",
+        "prompt": "I .......... a lot of time with my family.",
+        "options": [
+          {
+            "id": "A",
+            "text": "use"
+          },
+          {
+            "id": "B",
+            "text": "spend"
+          },
+          {
+            "id": "C",
+            "text": "keep"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cụm cố định \"spend time with sb\": dành thời gian bên ai.",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-01-q3",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "3",
+        "prompt": "We always .......... a great time together.",
+        "options": [
+          {
+            "id": "A",
+            "text": "do"
+          },
+          {
+            "id": "B",
+            "text": "make"
+          },
+          {
+            "id": "C",
+            "text": "have"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm cố định \"have a great time\": có khoảng thời gian vui vẻ.",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-01-q4",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "4",
+        "prompt": "On our birthdays we all .......... to my grandparents' house.",
+        "options": [
+          {
+            "id": "A",
+            "text": "go"
+          },
+          {
+            "id": "B",
+            "text": "leave"
+          },
+          {
+            "id": "C",
+            "text": "arrive"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đi tới đâu dùng \"go to + địa điểm\" (arrive phải đi với at/in).",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-01-q5",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "5",
+        "prompt": "My .......... cousin is Hayley – she's thirteen like me.",
+        "options": [
+          {
+            "id": "A",
+            "text": "excellent"
+          },
+          {
+            "id": "B",
+            "text": "favourite"
+          },
+          {
+            "id": "C",
+            "text": "best"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"My favourite cousin\": người anh/chị/em họ yêu thích nhất của tôi.",
+        "source_page": 4,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-02",
+    "part": 2,
+    "title": "Test 02 – School Trip to the National Football Museum",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "travel",
+    "source_page": 4,
+    "example": {
+      "prompt": "0. Last week we .......... on a school trip to the National Football Museum.",
+      "answerText": "C. went"
+    },
+    "questions": [
+      {
+        "id": "p2-test-02-q1",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "1",
+        "prompt": "It .......... two hours to get there but the journey wasn't boring.",
+        "options": [
+          {
+            "id": "A",
+            "text": "took"
+          },
+          {
+            "id": "B",
+            "text": "spent"
+          },
+          {
+            "id": "C",
+            "text": "passed"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cấu trúc \"It takes/took + thời gian + to V\": mất bao lâu để làm gì.",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-02-q2",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "2",
+        "prompt": "We saw different .......... of clothes, balls and cups.",
+        "options": [
+          {
+            "id": "A",
+            "text": "kinds"
+          },
+          {
+            "id": "B",
+            "text": "lots"
+          },
+          {
+            "id": "C",
+            "text": "ways"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Different kinds of + N\": nhiều loại khác nhau.",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-02-q3",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "3",
+        "prompt": "The .......... part of the museum was the video games.",
+        "options": [
+          {
+            "id": "A",
+            "text": "favourite"
+          },
+          {
+            "id": "B",
+            "text": "excellent"
+          },
+          {
+            "id": "C",
+            "text": "best"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Sau mạo từ \"The\" dùng so sánh nhất \"The best part\" (favourite phải đi với tính từ sở hữu my/our).",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-02-q4",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "4",
+        "prompt": "We played a football match on the computer and I won first .......... .",
+        "options": [
+          {
+            "id": "A",
+            "text": "place"
+          },
+          {
+            "id": "B",
+            "text": "prize"
+          },
+          {
+            "id": "C",
+            "text": "price"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cụm \"win first prize\": giành giải nhất (price là giá tiền).",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-02-q5",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "5",
+        "prompt": "We all .......... a brilliant time.",
+        "options": [
+          {
+            "id": "A",
+            "text": "did"
+          },
+          {
+            "id": "B",
+            "text": "had"
+          },
+          {
+            "id": "C",
+            "text": "made"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cụm \"have/had a brilliant time\": có khoảng thời gian tuyệt vời.",
+        "source_page": 4,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-03",
+    "part": 2,
+    "title": "Test 03 – Zara's Family",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "family",
+    "source_page": 4,
+    "example": {
+      "prompt": "0. I'm Zara and my big family is .......... unusual.",
+      "answerText": "C. quite"
+    },
+    "questions": [
+      {
+        "id": "p2-test-03-q1",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "1",
+        "prompt": "My brothers' names all start with the .......... 'B': Bradley, Bernie and Bennie.",
+        "options": [
+          {
+            "id": "A",
+            "text": "surname"
+          },
+          {
+            "id": "B",
+            "text": "word"
+          },
+          {
+            "id": "C",
+            "text": "letter"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "'B' là một chữ cái (letter), không phải từ (word) hay họ (surname).",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-03-q2",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "2",
+        "prompt": "My brothers all .......... the same, too.",
+        "options": [
+          {
+            "id": "A",
+            "text": "see"
+          },
+          {
+            "id": "B",
+            "text": "look"
+          },
+          {
+            "id": "C",
+            "text": "watch"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cụm \"look the same\": trông giống hệt nhau.",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-03-q3",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "3",
+        "prompt": "When they are not together, my brothers always .......... each other on their mobiles.",
+        "options": [
+          {
+            "id": "A",
+            "text": "talk"
+          },
+          {
+            "id": "B",
+            "text": "send"
+          },
+          {
+            "id": "C",
+            "text": "text"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Động từ \"text sb\": nhắn tin điện thoại cho ai (talk cần giới từ to, send cần tân ngữ messages).",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-03-q4",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "4",
+        "prompt": "My brothers and I have all got .......... red hair.",
+        "options": [
+          {
+            "id": "A",
+            "text": "straight"
+          },
+          {
+            "id": "B",
+            "text": "true"
+          },
+          {
+            "id": "C",
+            "text": "right"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Mô tả tóc thẳng màu đỏ: \"straight red hair\".",
+        "source_page": 4,
+        "verified": false
+      },
+      {
+        "id": "p2-test-03-q5",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "5",
+        "prompt": "I am the same .......... as my oldest brother's son!",
+        "options": [
+          {
+            "id": "A",
+            "text": "year"
+          },
+          {
+            "id": "B",
+            "text": "age"
+          },
+          {
+            "id": "C",
+            "text": "birthday"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cụm \"be the same age as sb\": bằng tuổi với ai.",
+        "source_page": 4,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-04",
+    "part": 2,
+    "title": "Test 04 – Shopping for Dad's Birthday",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "shopping",
+    "source_page": 5,
+    "example": {
+      "prompt": "0. Yesterday, my older brother and I .......... shopping in the city centre.",
+      "answerText": "B. went"
+    },
+    "questions": [
+      {
+        "id": "p2-test-04-q1",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "We wanted to .......... a present for our dad's birthday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "get"
+          },
+          {
+            "id": "B",
+            "text": "bring"
+          },
+          {
+            "id": "C",
+            "text": "look"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Get a present for sb\": mua/tìm một món quà cho ai.",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-04-q2",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "We didn't have a lot of money to .......... on the present.",
+        "options": [
+          {
+            "id": "A",
+            "text": "use"
+          },
+          {
+            "id": "B",
+            "text": "put"
+          },
+          {
+            "id": "C",
+            "text": "spend"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cấu trúc \"spend money on sth\": chi tiền vào việc gì.",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-04-q3",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "We found a great book for Dad in a shop but it .......... too much.",
+        "options": [
+          {
+            "id": "A",
+            "text": "cost"
+          },
+          {
+            "id": "B",
+            "text": "paid"
+          },
+          {
+            "id": "C",
+            "text": "earned"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Chủ ngữ \"it\" (quyển sách) có giá quá đắt -> \"it cost too much\" (quá khứ của cost là cost).",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-04-q4",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "We looked on the internet and found the same book on a cheap .......... .",
+        "options": [
+          {
+            "id": "A",
+            "text": "computer"
+          },
+          {
+            "id": "B",
+            "text": "website"
+          },
+          {
+            "id": "C",
+            "text": "screen"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Tìm thấy sách trên một trang web giá rẻ: \"on a cheap website\".",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-04-q5",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "The book we found online was .......... than the one in the shop so we bought it.",
+        "options": [
+          {
+            "id": "A",
+            "text": "lower"
+          },
+          {
+            "id": "B",
+            "text": "worse"
+          },
+          {
+            "id": "C",
+            "text": "cheaper"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Chủ ngữ là \"The book\" nên dùng \"cheaper\" (rẻ hơn); \"lower\" chỉ dùng khi chủ ngữ là \"price\".",
+        "source_page": 5,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-05",
+    "part": 2,
+    "title": "Test 05 – Gloria Plays Football",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "people_jobs",
+    "source_page": 5,
+    "questions": [
+      {
+        "id": "p2-test-05-q6",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "6",
+        "prompt": "Gloria thinks football is the most .......... sport she plays.",
+        "options": [
+          {
+            "id": "A",
+            "text": "favourite"
+          },
+          {
+            "id": "B",
+            "text": "interesting"
+          },
+          {
+            "id": "C",
+            "text": "nice"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "So sánh nhất với \"the most\" đi kèm tính từ dài \"interesting\".",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-05-q7",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "7",
+        "prompt": "When Gloria plays, she .......... about everything else and just thinks about football.",
+        "options": [
+          {
+            "id": "A",
+            "text": "leaves"
+          },
+          {
+            "id": "B",
+            "text": "forgets"
+          },
+          {
+            "id": "C",
+            "text": "loses"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cấu trúc \"forget about sth\": quên hết mọi thứ khác.",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-05-q8",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "8",
+        "prompt": "After school, Gloria .......... on her football boots and plays with her friends.",
+        "options": [
+          {
+            "id": "A",
+            "text": "runs"
+          },
+          {
+            "id": "B",
+            "text": "changes"
+          },
+          {
+            "id": "C",
+            "text": "puts"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm động từ \"put on\": mang/mặc (giày, quần áo).",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-05-q9",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "9",
+        "prompt": "When Gloria is older, she hopes that she can .......... some money from playing football.",
+        "options": [
+          {
+            "id": "A",
+            "text": "earn"
+          },
+          {
+            "id": "B",
+            "text": "bring"
+          },
+          {
+            "id": "C",
+            "text": "take"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cụm \"earn money\": kiếm tiền bằng sức lao động.",
+        "source_page": 5,
+        "verified": false
+      },
+      {
+        "id": "p2-test-05-q10",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "10",
+        "prompt": "One day Gloria wants to play football for her .......... in the World Cup.",
+        "options": [
+          {
+            "id": "A",
+            "text": "country"
+          },
+          {
+            "id": "B",
+            "text": "nationality"
+          },
+          {
+            "id": "C",
+            "text": "group"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Play for her country\": thi đấu cho đội tuyển quốc gia tại World Cup.",
+        "source_page": 5,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-06",
+    "part": 2,
+    "title": "Test 06 – Sarah at University",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "places",
+    "source_page": 6,
+    "questions": [
+      {
+        "id": "p2-test-06-q6",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "6",
+        "prompt": "Sarah is doing a four-year .......... in Business Studies.",
+        "options": [
+          {
+            "id": "A",
+            "text": "class"
+          },
+          {
+            "id": "B",
+            "text": "lesson"
+          },
+          {
+            "id": "C",
+            "text": "course"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm \"do a course in + ngành học\": theo học khóa học đại học kéo dài 4 năm.",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-06-q7",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "7",
+        "prompt": "The university secretary was there to .......... all the new students.",
+        "options": [
+          {
+            "id": "A",
+            "text": "invite"
+          },
+          {
+            "id": "B",
+            "text": "speak"
+          },
+          {
+            "id": "C",
+            "text": "welcome"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"Welcome all the new students\": chào đón các tân sinh viên.",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-06-q8",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "8",
+        "prompt": "On the first day, Sarah .......... some of her new teachers.",
+        "options": [
+          {
+            "id": "A",
+            "text": "met"
+          },
+          {
+            "id": "B",
+            "text": "knew"
+          },
+          {
+            "id": "C",
+            "text": "remembered"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Ngày đầu tiên gặp gỡ làm quen giáo viên mới dùng \"met\" (quá khứ của meet).",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-06-q9",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "9",
+        "prompt": "Today, Sarah is .......... reading her business books.",
+        "options": [
+          {
+            "id": "A",
+            "text": "correct"
+          },
+          {
+            "id": "B",
+            "text": "useful"
+          },
+          {
+            "id": "C",
+            "text": "busy"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cấu trúc \"be busy + V-ing\": đang bận rộn làm gì.",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-06-q10",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "10",
+        "prompt": "Next month, Sarah is hoping to .......... the university swimming club.",
+        "options": [
+          {
+            "id": "A",
+            "text": "play"
+          },
+          {
+            "id": "B",
+            "text": "join"
+          },
+          {
+            "id": "C",
+            "text": "become"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Join a club\": gia nhập / đăng ký tham gia câu lạc bộ.",
+        "source_page": 6,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-07",
+    "part": 2,
+    "title": "Test 07 – Indira Works in a Restaurant",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "people_jobs",
+    "source_page": 6,
+    "questions": [
+      {
+        "id": "p2-test-07-q6",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "6",
+        "prompt": "Indira has to .......... the customers and take them to a table.",
+        "options": [
+          {
+            "id": "A",
+            "text": "welcome"
+          },
+          {
+            "id": "B",
+            "text": "arrive"
+          },
+          {
+            "id": "C",
+            "text": "invite"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đón tiếp khách hàng và dẫn vào bàn: \"welcome the customers\".",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-07-q7",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "7",
+        "prompt": "The customers .......... what they want to eat and Indira writes it down in a notebook.",
+        "options": [
+          {
+            "id": "A",
+            "text": "speak"
+          },
+          {
+            "id": "B",
+            "text": "ask"
+          },
+          {
+            "id": "C",
+            "text": "choose"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Khách chọn món muốn ăn: \"choose what they want to eat\".",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-07-q8",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "8",
+        "prompt": "Indira can .......... any extra money which customers leave for her on the table.",
+        "options": [
+          {
+            "id": "A",
+            "text": "change"
+          },
+          {
+            "id": "B",
+            "text": "keep"
+          },
+          {
+            "id": "C",
+            "text": "check"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Nhân viên được giữ lại tiền tip khách để trên bàn: \"keep any extra money\".",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-07-q9",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "9",
+        "prompt": "If Indira has lunch at the restaurant, she doesn't have to .......... for her food.",
+        "options": [
+          {
+            "id": "A",
+            "text": "buy"
+          },
+          {
+            "id": "B",
+            "text": "spend"
+          },
+          {
+            "id": "C",
+            "text": "pay"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cấu trúc \"pay for sth\": trả tiền cho bữa ăn.",
+        "source_page": 6,
+        "verified": false
+      },
+      {
+        "id": "p2-test-07-q10",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "10",
+        "prompt": "In a few years, Indira .......... to study Food Science at university.",
+        "options": [
+          {
+            "id": "A",
+            "text": "hopes"
+          },
+          {
+            "id": "B",
+            "text": "likes"
+          },
+          {
+            "id": "C",
+            "text": "decides"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"In a few years\" chỉ mong ước tương lai -> \"hopes to study\".",
+        "source_page": 6,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-08",
+    "part": 2,
+    "title": "Test 08 – A Present for Michael's Sister",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "shopping",
+    "source_page": 7,
+    "questions": [
+      {
+        "id": "p2-test-08-q6",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "6",
+        "prompt": "Michael didn't .......... what kind of present to get his sister.",
+        "options": [
+          {
+            "id": "A",
+            "text": "think"
+          },
+          {
+            "id": "B",
+            "text": "know"
+          },
+          {
+            "id": "C",
+            "text": "understand"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Didn't know what kind of present...\": không biết nên mua quà gì.",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-08-q7",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "7",
+        "prompt": "His sister liked .......... photographs but she already had a camera.",
+        "options": [
+          {
+            "id": "A",
+            "text": "making"
+          },
+          {
+            "id": "B",
+            "text": "putting"
+          },
+          {
+            "id": "C",
+            "text": "taking"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm cố định \"take photographs\": chụp ảnh.",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-08-q8",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "8",
+        "prompt": "He wanted to get her a TV but that meant spending too much .......... .",
+        "options": [
+          {
+            "id": "A",
+            "text": "money"
+          },
+          {
+            "id": "B",
+            "text": "price"
+          },
+          {
+            "id": "C",
+            "text": "cost"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Spend too much money\": tốn quá nhiều tiền.",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-08-q9",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "9",
+        "prompt": "He asked a friend to help because the problem was making him .......... .",
+        "options": [
+          {
+            "id": "A",
+            "text": "afraid"
+          },
+          {
+            "id": "B",
+            "text": "unhappy"
+          },
+          {
+            "id": "C",
+            "text": "difficult"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Vấn đề khiến cậu ấy buồn/lo lắng: \"making him unhappy\".",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-08-q10",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "10",
+        "prompt": "Michael's sister told him it didn't .......... what present he gave her.",
+        "options": [
+          {
+            "id": "A",
+            "text": "prefer"
+          },
+          {
+            "id": "B",
+            "text": "mind"
+          },
+          {
+            "id": "C",
+            "text": "matter"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cấu trúc \"it didn't matter\": điều đó không quan trọng.",
+        "source_page": 7,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-09",
+    "part": 2,
+    "title": "Test 09 – Visiting a Farm",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "weather",
+    "source_page": 7,
+    "example": {
+      "prompt": "0. Rebecca and Tom .......... visiting their uncle's farm.",
+      "answerText": "B. enjoy"
+    },
+    "questions": [
+      {
+        "id": "p2-test-09-q6",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "weather",
+        "numberLabel": "6",
+        "prompt": "They .......... their dad to take them there on Saturday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "asked"
+          },
+          {
+            "id": "B",
+            "text": "said"
+          },
+          {
+            "id": "C",
+            "text": "talked"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cấu trúc \"ask sb to V\": xin/nhờ ai làm gì.",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-09-q7",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "weather",
+        "numberLabel": "7",
+        "prompt": "They left home .......... on Saturday morning.",
+        "options": [
+          {
+            "id": "A",
+            "text": "well"
+          },
+          {
+            "id": "B",
+            "text": "early"
+          },
+          {
+            "id": "C",
+            "text": "ever"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Left home early\": rời nhà từ sáng sớm.",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-09-q8",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "weather",
+        "numberLabel": "8",
+        "prompt": "They .......... at the farm at 10 o'clock.",
+        "options": [
+          {
+            "id": "A",
+            "text": "got"
+          },
+          {
+            "id": "B",
+            "text": "came"
+          },
+          {
+            "id": "C",
+            "text": "arrived"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đi với giới từ \"at\" chỉ địa điểm dùng \"arrived at\" (got/came đi với to).",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-09-q9",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "weather",
+        "numberLabel": "9",
+        "prompt": "Rebecca and Tom are always .......... to help on the farm.",
+        "options": [
+          {
+            "id": "A",
+            "text": "good"
+          },
+          {
+            "id": "B",
+            "text": "happy"
+          },
+          {
+            "id": "C",
+            "text": "kind"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Be happy to V\": vui vẻ, sẵn lòng làm gì.",
+        "source_page": 7,
+        "verified": false
+      },
+      {
+        "id": "p2-test-09-q10",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "weather",
+        "numberLabel": "10",
+        "prompt": "The horses were hungry so Rebecca and Tom gave them some .......... .",
+        "options": [
+          {
+            "id": "A",
+            "text": "food"
+          },
+          {
+            "id": "B",
+            "text": "water"
+          },
+          {
+            "id": "C",
+            "text": "blankets"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Ngựa bị đói (hungry) nên cho chúng thức ăn (food).",
+        "source_page": 7,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-10",
+    "part": 2,
+    "title": "Test 10 – A Teenage Millionaire",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "people_jobs",
+    "source_page": 8,
+    "questions": [
+      {
+        "id": "p2-test-10-q1",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "1",
+        "prompt": "Jason Richards has always .......... to play computer games.",
+        "options": [
+          {
+            "id": "A",
+            "text": "enjoyed"
+          },
+          {
+            "id": "B",
+            "text": "loved"
+          },
+          {
+            "id": "C",
+            "text": "invited"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Sau chỗ trống là \"to play\" (to-V) nên chọn \"loved\" (\"enjoyed\" bắt buộc đi với V-ing).",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-10-q2",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "2",
+        "prompt": "When he was 15, he had a good .......... for a new game.",
+        "options": [
+          {
+            "id": "A",
+            "text": "example"
+          },
+          {
+            "id": "B",
+            "text": "study"
+          },
+          {
+            "id": "C",
+            "text": "idea"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm \"have a good idea for sth\": nảy ra ý tưởng hay cho trò chơi mới.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-10-q3",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "3",
+        "prompt": "Jason went to several computer .......... to talk about his game.",
+        "options": [
+          {
+            "id": "A",
+            "text": "stations"
+          },
+          {
+            "id": "B",
+            "text": "companies"
+          },
+          {
+            "id": "C",
+            "text": "houses"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Computer companies\": các công ty máy tính/phần mềm.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-10-q4",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "4",
+        "prompt": "Nobody was .......... in selling Jason's game.",
+        "options": [
+          {
+            "id": "A",
+            "text": "interested"
+          },
+          {
+            "id": "B",
+            "text": "ready"
+          },
+          {
+            "id": "C",
+            "text": "pleased"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cấu trúc \"be interested in + V-ing\": quan tâm đến việc làm gì.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-10-q5",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "5",
+        "prompt": "Jason .......... to sell his game himself on the internet.",
+        "options": [
+          {
+            "id": "A",
+            "text": "thought"
+          },
+          {
+            "id": "B",
+            "text": "agreed"
+          },
+          {
+            "id": "C",
+            "text": "decided"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"Decided to sell... himself\": quyết định tự mình bán trò chơi qua mạng.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-10-q6",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "6",
+        "prompt": "In less than a year, Jason .......... over £1,000,000 in sales.",
+        "options": [
+          {
+            "id": "A",
+            "text": "earned"
+          },
+          {
+            "id": "B",
+            "text": "paid"
+          },
+          {
+            "id": "C",
+            "text": "spent"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Earned over £1,000,000\": kiếm được hơn 1 triệu bảng doanh thu.",
+        "source_page": 8,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p2-test-11",
+    "part": 2,
+    "title": "Test 11 – Recording a TV Programme",
+    "instruction_vi": "Đọc các câu theo chủ đề và chọn từ phù hợp nhất (A, B hoặc C) để điền vào chỗ trống.",
+    "topic": "shopping",
+    "source_page": 8,
+    "questions": [
+      {
+        "id": "p2-test-11-q1",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "My sister .......... me to video a programme about tigers for her.",
+        "options": [
+          {
+            "id": "A",
+            "text": "invited"
+          },
+          {
+            "id": "B",
+            "text": "asked"
+          },
+          {
+            "id": "C",
+            "text": "decided"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cấu trúc \"ask sb to V\": nhờ ai thu lại chương trình.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-11-q2",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "I wanted to .......... something else at the same time.",
+        "options": [
+          {
+            "id": "A",
+            "text": "watch"
+          },
+          {
+            "id": "B",
+            "text": "look"
+          },
+          {
+            "id": "C",
+            "text": "take"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Xem chương trình tivi dùng động từ \"watch\".",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-11-q3",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "Because of this, I .......... the video to record her programme.",
+        "options": [
+          {
+            "id": "A",
+            "text": "put"
+          },
+          {
+            "id": "B",
+            "text": "cut"
+          },
+          {
+            "id": "C",
+            "text": "set"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"Set the video\": cài đặt / hẹn giờ đầu máy video tự ghi hình.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-11-q4",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "By mistake, I chose the .......... TV channel.",
+        "options": [
+          {
+            "id": "A",
+            "text": "bad"
+          },
+          {
+            "id": "B",
+            "text": "wrong"
+          },
+          {
+            "id": "C",
+            "text": "open"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Chose the wrong TV channel\": chọn nhầm kênh truyền hình.",
+        "source_page": 8,
+        "verified": false
+      },
+      {
+        "id": "p2-test-11-q5",
+        "type": "mcq_gap",
+        "part": 2,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "My sister was very angry when she .......... a gardening programme on the tape and no tigers!",
+        "options": [
+          {
+            "id": "A",
+            "text": "found"
+          },
+          {
+            "id": "B",
+            "text": "turned"
+          },
+          {
+            "id": "C",
+            "text": "kept"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Found ... on the tape\": phát hiện thấy trong băng chỉ có chương trình làm vườn.",
+        "source_page": 8,
+        "verified": false
+      }
+    ]
+  }
+]

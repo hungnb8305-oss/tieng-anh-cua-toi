@@ -1,0 +1,772 @@
+[
+  {
+    "id": "wrt-ex-01",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 01 – Bưu thiếp gửi Richard (Chuyến thăm nước Anh)",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "travel",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-01-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "travel",
+        "numberLabel": "1",
+        "format": "postcard",
+        "recipientName": "Richard",
+        "stimulusTitle": "Note from your friend Richard",
+        "stimulusText": "It's great that you're coming to see me in England. Tell me when you are coming, how long you want to stay and what you want to do.\nWrite soon!\nRichard",
+        "requiredPoints": [
+          "Nói rõ thời điểm bạn sẽ sang Anh (when you are coming)",
+          "Nói bạn muốn ở lại bao lâu (how long you want to stay)",
+          "Nói hoạt động bạn muốn làm khi tới nơi (what you want to do)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Dear Richard, I am coming to England next Friday morning. I would like to stay for one week. While I am there, I really want to visit London museums with you. See you soon!",
+        "prompt": "Viết bưu thiếp gửi Richard (25–35 từ)",
+        "answer": "Dear Richard, I am coming to England next Friday morning. I would like to stay for one week. While I am there, I really want to visit London museums with you. See you soon!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-02",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 02 – Lời nhắn gửi Eric (Bữa tối hôm nay)",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "food",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-02-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "food",
+        "numberLabel": "2",
+        "format": "note",
+        "recipientName": "Eric",
+        "stimulusTitle": "Note from your friend Eric",
+        "stimulusText": "I'll make the meal tonight. Would you like meat or fish? What vegetables do you want? What time will you be home?\nBest wishes,\nEric",
+        "requiredPoints": [
+          "Chọn ăn thịt hay cá (meat or fish)",
+          "Nêu loại rau củ bạn muốn ăn (what vegetables you want)",
+          "Báo mấy giờ bạn sẽ về tới nhà (what time you will be home)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Eric, Thank you for cooking dinner tonight! I would prefer grilled fish, please. Could we have some carrots and green salad with it? I will be home at seven o’clock.",
+        "prompt": "Viết lời nhắn gửi Eric (25–35 từ)",
+        "answer": "Hi Eric, Thank you for cooking dinner tonight! I would prefer grilled fish, please. Could we have some carrots and green salad with it? I will be home at seven o’clock.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-03",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 03 – Từ chối lời rủ đi bơi tối mai & hẹn ngày khác",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "travel",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-03-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "travel",
+        "numberLabel": "3",
+        "format": "note",
+        "recipientName": "Sam",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "Your friend has asked you to go swimming tomorrow evening. You can't go. Write a note to your friend.",
+        "requiredPoints": [
+          "Giải thích lý do không đi bơi tối mai được (why you can’t go)",
+          "Hẹn thời gian gặp lại vào một ngày khác (when you can meet on another day)",
+          "Hẹn địa điểm gặp nhau (where you can meet)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Sam, Sorry I cannot go swimming tomorrow evening because I have to study for my Maths test. Can we go on Saturday morning instead? Let’s meet outside the sports centre at nine.",
+        "prompt": "Viết lời nhắn gửi Sam (25–35 từ)",
+        "answer": "Hi Sam, Sorry I cannot go swimming tomorrow evening because I have to study for my Maths test. Can we go on Saturday morning instead? Let’s meet outside the sports centre at nine.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-04",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 04 – Lời nhắn gửi Leslie (Bữa tiệc tối thứ Bảy)",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "family",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-04-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "family",
+        "numberLabel": "4",
+        "format": "note",
+        "recipientName": "Leslie",
+        "stimulusTitle": "Note from your friend Leslie",
+        "stimulusText": "I'm having a party at my house on Saturday. Can you come? Would you like to bring a friend? What do you like doing at parties?\nLeslie",
+        "requiredPoints": [
+          "Trả lời có đến dự tiệc được không (can you come)",
+          "Trả lời việc dẫn theo một người bạn (would you like to bring a friend)",
+          "Nêu điều bạn thích làm ở các bữa tiệc (what you like doing at parties)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Leslie, Thanks for inviting me! Yes, I would love to come on Saturday. Can I bring my cousin Anna with me? At parties, I really enjoy dancing and playing music games.",
+        "prompt": "Viết lời nhắn gửi Leslie (25–35 từ)",
+        "answer": "Hi Leslie, Thanks for inviting me! Yes, I would love to come on Saturday. Can I bring my cousin Anna with me? At parties, I really enjoy dancing and playing music games.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-05",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 05 – Nhắn Chris hỏi mượn lại máy ghi âm cassette",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "shopping",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-05-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "format": "note",
+        "recipientName": "Chris",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "Your friend, Chris, has got your cassette recorder. Now you need it. Write a note to Chris.",
+        "requiredPoints": [
+          "Hỏi lấy lại máy ghi âm cassette (ask for the cassette recorder)",
+          "Giải thích lý do bạn cần dùng nó (say why you need it)",
+          "Nêu rõ thời điểm bạn cần lấy lại (say when you need it)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Chris, Could you please give me back my cassette recorder? I need it to practise listening for my English class. Can you bring it to my house tomorrow afternoon? Thanks!",
+        "prompt": "Viết lời nhắn gửi Chris (25–35 từ)",
+        "answer": "Hi Chris, Could you please give me back my cassette recorder? I need it to practise listening for my English class. Can you bring it to my house tomorrow afternoon? Thanks!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-06",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 06 – Nhờ bạn ra ga tàu đón bố giúp",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "family",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-06-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "family",
+        "numberLabel": "6",
+        "format": "note",
+        "recipientName": "Tom",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You cannot be at the railway station when your father arrives there. Your friend is going to meet him for you. Write a note to your friend.",
+        "requiredPoints": [
+          "Nêu giờ bố bạn sẽ tới nhà ga (when your father will arrive)",
+          "Tả ngoại hình của bố (what he looks like)",
+          "Tả trang phục bố sẽ mặc (what he will be wearing)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Tom, Thanks for meeting my father at the station! His train arrives at 4.30 p.m. He is tall with short grey hair and glasses. He will be wearing a dark blue jacket.",
+        "prompt": "Viết lời nhắn gửi Tom (25–35 từ)",
+        "answer": "Hi Tom, Thanks for meeting my father at the station! His train arrives at 4.30 p.m. He is tall with short grey hair and glasses. He will be wearing a dark blue jacket.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-07",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 07 – Viết thiệp mời bạn tới dự bữa tiệc của mình",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "family",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-07-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "family",
+        "numberLabel": "7",
+        "format": "note",
+        "recipientName": "Kate",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You are going to have a party. Write a note to a friend.",
+        "requiredPoints": [
+          "Mời bạn tới dự tiệc (ask your friend to come)",
+          "Nêu thời gian tổ chức bữa tiệc (say when the party is)",
+          "Nêu địa điểm tổ chức bữa tiệc (say where the party is)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Kate, I am having a birthday party this Sunday evening. Would you like to come? It starts at 7 p.m. at my house, 15 Park Street. Hope to see you there!",
+        "prompt": "Viết lời nhắn gửi Kate (25–35 từ)",
+        "answer": "Hi Kate, I am having a birthday party this Sunday evening. Would you like to come? It starts at 7 p.m. at my house, 15 Park Street. Hope to see you there!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-08",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 08 – Xin lỗi Chris vì vắng mặt ở bữa tiệc tối qua",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "people_jobs",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-08-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "people_jobs",
+        "numberLabel": "8",
+        "format": "note",
+        "recipientName": "Chris",
+        "stimulusTitle": "Note from your friend Chris",
+        "stimulusText": "Why didn't you come to the party last night? Can you meet me on Saturday? What do you want to do?\nChris",
+        "requiredPoints": [
+          "Giải thích vì sao tối qua không tới dự tiệc (why you didn’t come last night)",
+          "Trả lời có gặp được vào thứ Bảy không (can you meet on Saturday)",
+          "Đề xuất hoạt động muốn làm cùng nhau (what you want to do)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Chris, I am really sorry I missed your party last night because I had a bad headache. Yes, I am free on Saturday afternoon! Let’s go to the cinema together.",
+        "prompt": "Viết lời nhắn gửi Chris (25–35 từ)",
+        "answer": "Hi Chris, I am really sorry I missed your party last night because I had a bad headache. Yes, I am free on Saturday afternoon! Let’s go to the cinema together.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-09",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 09 – Để lại lời nhắn bán xe đạp cho Gary Jones",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "shopping",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-09-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "shopping",
+        "numberLabel": "9",
+        "format": "note",
+        "recipientName": "Gary Jones",
+        "stimulusTitle": "Notice at your college – BICYCLE WANTED",
+        "stimulusText": "HAVE YOU GOT A BICYCLE TO SELL? HOW MUCH IS IT? HOW OLD IS IT? WHEN CAN I SEE IT?\n(Leave a note in reception for Gary Jones.)",
+        "requiredPoints": [
+          "Nói bạn có xe đạp muốn bán & báo giá (how much is it)",
+          "Nêu tuổi của chiếc xe đạp (how old is it)",
+          "Hẹn thời gian Gary có thể xem xe (when can I see it)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Dear Gary, I have a blue mountain bicycle to sell for £45. It is only two years old and works very well. You can come and see it tomorrow at lunchtime.",
+        "prompt": "Viết lời nhắn gửi Gary Jones (25–35 từ)",
+        "answer": "Dear Gary, I have a blue mountain bicycle to sell for £45. It is only two years old and works very well. You can come and see it tomorrow at lunchtime.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-10",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 10 – Trả lời bưu thiếp của Paul (Chuyến thăm thứ Bảy)",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "travel",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-10-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "travel",
+        "numberLabel": "10 & 23",
+        "format": "postcard",
+        "recipientName": "Paul",
+        "stimulusTitle": "Postcard from your friend Paul (Gộp câu 10 trang 39 & câu 23 trang 40)",
+        "stimulusText": "I'm very pleased you're going to visit me on Saturday. How will you get here? What time will you arrive? What shall we do?\nSee you soon, Paul",
+        "requiredPoints": [
+          "Nói phương tiện bạn sẽ dùng để đi tới chỗ Paul (how will you get here)",
+          "Báo giờ bạn sẽ tới nơi (what time will you arrive)",
+          "Gợi ý hoạt động cả hai sẽ làm cùng nhau (what shall we do)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Paul, I am excited about Saturday too! I will travel to your town by train and arrive at 10.30 a.m. Shall we go cycling in the park in the afternoon?",
+        "prompt": "Viết bưu thiếp gửi Paul (25–35 từ)",
+        "answer": "Hi Paul, I am excited about Saturday too! I will travel to your town by train and arrive at 10.30 a.m. Shall we go cycling in the park in the afternoon?",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-11",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 11 – Lên kế hoạch đi bộ dã ngoại thứ Sáu tới",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "weather",
+    "source_page": 39,
+    "questions": [
+      {
+        "id": "wrt-ex-11-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "weather",
+        "numberLabel": "11",
+        "format": "note",
+        "recipientName": "Lucy",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You are going to go walking with your English friend next Friday. Write a note to your friend.",
+        "requiredPoints": [
+          "Gợi ý nơi đi bộ dã ngoại (where you can go walking)",
+          "Nói trang phục bạn dự định mặc (what you are going to wear)",
+          "Dặn bạn nên mang theo thứ gì (what your friend should bring)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Lucy, Let’s go walking in Green Forest next Friday morning. I am going to wear my trainers and a warm jacket. Please bring some sandwiches and water for our lunch!",
+        "prompt": "Viết lời nhắn gửi Lucy (25–35 từ)",
+        "answer": "Hi Lucy, Let’s go walking in Green Forest next Friday morning. I am going to wear my trainers and a warm jacket. Please bring some sandwiches and water for our lunch!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 39,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-12",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 12 – Thư làm quen gửi bạn mới Alex",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "family",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-12-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "family",
+        "numberLabel": "12",
+        "format": "email",
+        "recipientName": "Alex",
+        "stimulusTitle": "Message from your new penfriend Alex",
+        "stimulusText": "Hello. I'm Alex, your new penfriend. How old are you? Have you got any brothers and sisters? What is your favourite hobby?\nAlex",
+        "requiredPoints": [
+          "Giới thiệu tuổi của bạn (how old are you)",
+          "Kể bạn có anh chị em ruột nào không (brothers and sisters)",
+          "Nêu sở thích yêu thích nhất của bạn (your favourite hobby)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Alex, Nice to meet you! I am twenty years old and I live in Vietnam. I have one younger sister. My favourite hobby is listening to English songs and playing badminton.",
+        "prompt": "Viết email gửi Alex (25–35 từ)",
+        "answer": "Hi Alex, Nice to meet you! I am twenty years old and I live in Vietnam. I have one younger sister. My favourite hobby is listening to English songs and playing badminton.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-13",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 13 – Bưu thiếp kể về món quà sinh nhật yêu thích",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "shopping",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-13-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "shopping",
+        "numberLabel": "13",
+        "format": "postcard",
+        "recipientName": "David",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You've just had a birthday. Write a postcard to your American friend about your favourite birthday present.",
+        "requiredPoints": [
+          "Kể món quà đó là gì (what the present is)",
+          "Nói ai đã tặng món quà đó cho bạn (who gave it to you)",
+          "Giải thích tại sao bạn thích nó (why you like it)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi David, I had a great birthday yesterday! My favourite present is a new digital camera. My parents gave it to me. I love it because I enjoy taking travel photos.",
+        "prompt": "Viết bưu thiếp gửi David (25–35 từ)",
+        "answer": "Hi David, I had a great birthday yesterday! My favourite present is a new digital camera. My parents gave it to me. I love it because I enjoy taking travel photos.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-14",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 14 – Email trả lời Mike về chiếc điện thoại mới mua",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "shopping",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-14-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "shopping",
+        "numberLabel": "14",
+        "format": "email",
+        "recipientName": "Mike",
+        "stimulusTitle": "Email from Mike",
+        "stimulusText": "So you finally bought a mobile phone. Tell me about it. What do you like about it? How much did it cost? What colour is it?\nWrite soon, Mike",
+        "requiredPoints": [
+          "Nêu điểm bạn thích ở chiếc điện thoại (what do you like about it)",
+          "Cho biết giá tiền chiếc điện thoại (how much did it cost)",
+          "Cho biết màu sắc của máy (what colour is it)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Mike, Yes, I bought my new phone on Sunday! It is silver and very light. It cost £120 in the sale. I really like its big screen and clear camera.",
+        "prompt": "Viết email gửi Mike (25–35 từ)",
+        "answer": "Hi Mike, Yes, I bought my new phone on Sunday! It is silver and very light. It cost £120 in the sale. I really like its big screen and clear camera.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-15a",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 15a – Email trả lời Sami về buổi hòa nhạc thứ Sáu tới",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "places",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-15a-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "places",
+        "numberLabel": "15a",
+        "format": "email",
+        "recipientName": "Sami",
+        "stimulusTitle": "Email from your English friend Sami",
+        "stimulusText": "Please tell me about the concert next Friday. Where is it? What time does it start? How are we going to get there?",
+        "requiredPoints": [
+          "Nói địa điểm diễn ra buổi hòa nhạc (where is it)",
+          "Nêu giờ buổi hòa nhạc bắt đầu (what time does it start)",
+          "Nói cách cả hai sẽ di chuyển tới đó (how are we going to get there)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Sami, The concert next Friday is at the City Hall. It starts at 7.30 p.m. Let’s take the number 12 bus there because parking in the centre is difficult.",
+        "prompt": "Viết email gửi Sami (25–35 từ)",
+        "answer": "Hi Sami, The concert next Friday is at the City Hall. It starts at 7.30 p.m. Let’s take the number 12 bus there because parking in the centre is difficult.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-15b",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 15b – Email mời Elena đi xem buổi hòa nhạc ở thị trấn",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "places",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-15b-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "places",
+        "numberLabel": "15b",
+        "format": "email",
+        "recipientName": "Elena",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "There is going to be a concert in the town where you live. Write an email to your English friend, Elena.",
+        "requiredPoints": [
+          "Mời Elena tới xem hòa nhạc (ask her to come to the concert)",
+          "Cho biết thời gian diễn ra buổi hòa nhạc (tell her when the concert is)",
+          "Cho biết giá vé là bao nhiêu (say how much the tickets are)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Elena, Would you like to come to a rock concert in my town with me? It is on Saturday evening at 8 p.m. The tickets only cost £10 each!",
+        "prompt": "Viết email gửi Elena (25–35 từ)",
+        "answer": "Hi Elena, Would you like to come to a rock concert in my town with me? It is on Saturday evening at 8 p.m. The tickets only cost £10 each!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-16",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 16 (Câu 19) – Kể cho Ally nghe về bữa tiệc sinh nhật vừa qua",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "family",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-16-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "family",
+        "numberLabel": "19",
+        "format": "note",
+        "recipientName": "Ally",
+        "stimulusTitle": "Note from Ally",
+        "stimulusText": "Sorry I couldn't come to your birthday party. What did you do at the party? Who was there? What presents did you get?\nAlly",
+        "requiredPoints": [
+          "Kể những hoạt động đã làm ở bữa tiệc (what did you do at the party)",
+          "Kể những ai đã có mặt (who was there)",
+          "Kể những món quà bạn nhận được (what presents did you get)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Ally, We missed you! All our school classmates were at my party. We ate pizza, sang songs and danced. I got some great books, a watch and a blue sweater.",
+        "prompt": "Viết lời nhắn gửi Ally (25–35 từ)",
+        "answer": "Hi Ally, We missed you! All our school classmates were at my party. We ate pizza, sang songs and danced. I got some great books, a watch and a blue sweater.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-17",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 17 (Câu 20) – Hẹn Spencer đi ăn tối thứ Bảy gần nhà",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "food",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-17-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "food",
+        "numberLabel": "20",
+        "format": "note",
+        "recipientName": "Spencer",
+        "stimulusTitle": "Note from Spencer",
+        "stimulusText": "Let's meet for dinner near your house on Saturday. Where shall we eat? What time can you come? Where can I park my car?\nSpencer",
+        "requiredPoints": [
+          "Gợi ý nhà hàng/quán ăn sẽ đi (where shall we eat)",
+          "Báo giờ bạn có thể tới (what time can you come)",
+          "Chỉ chỗ đỗ xe ô tô cho Spencer (where can I park my car)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Spencer, Let’s eat at Roma Italian Restaurant near my house. I can meet you there at 7 p.m. on Saturday. You can park your car for free behind the supermarket.",
+        "prompt": "Viết lời nhắn gửi Spencer (25–35 từ)",
+        "answer": "Hi Spencer, Let’s eat at Roma Italian Restaurant near my house. I can meet you there at 7 p.m. on Saturday. You can park your car for free behind the supermarket.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-18",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 18 (Câu 21) – Email mời Charley đi dã ngoại thứ Bảy tới",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "food",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-18-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "food",
+        "numberLabel": "21",
+        "format": "email",
+        "recipientName": "Charley",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You are planning a picnic for next Saturday. Write an email to your English friend, Charley.",
+        "requiredPoints": [
+          "Mời Charley tham gia buổi dã ngoại (invite Charley to come)",
+          "Hẹn địa điểm Charley gặp bạn (say where Charley should meet you)",
+          "Nhắc Charley mang theo thứ gì (tell Charley what to bring)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Charley, We are having a picnic next Saturday afternoon. Would you like to come with us? Meet me at the park gate at noon, and please bring some fruit juice!",
+        "prompt": "Viết email gửi Charley (25–35 từ)",
+        "answer": "Hi Charley, We are having a picnic next Saturday afternoon. Would you like to come with us? Meet me at the park gate at noon, and please bring some fruit juice!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-19",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 19 (Câu 22) – Bưu thiếp gửi Jo kể về kỳ nghỉ hiện tại",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "weather",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-19-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "weather",
+        "numberLabel": "22",
+        "format": "postcard",
+        "recipientName": "Jo",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You are on holiday. Write a postcard to your English friend, Jo.",
+        "requiredPoints": [
+          "Kể cho Jo nghe hôm qua bạn đã làm gì (tell Jo what you did yesterday)",
+          "Miêu tả thời tiết ở nơi nghỉ mát (describe the weather)",
+          "Nói khi nào bạn sẽ trở về nhà (say when you are coming home)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Dear Jo, I am having a wonderful holiday! Yesterday we swam in the sea and visited an old castle. The weather is warm and sunny every day. I am coming home on Sunday.",
+        "prompt": "Viết bưu thiếp gửi Jo (25–35 từ)",
+        "answer": "Dear Jo, I am having a wonderful holiday! Yesterday we swam in the sea and visited an old castle. The weather is warm and sunny every day. I am coming home on Sunday.",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-20",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 20 (Câu 24) – Email kể với Pat về công việc làm thêm mùa hè",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "people_jobs",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-20-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "people_jobs",
+        "numberLabel": "24",
+        "format": "email",
+        "recipientName": "Pat",
+        "stimulusTitle": "Tình huống đề bài",
+        "stimulusText": "You have just started a new summer job. Write an email to your English friend, Pat.",
+        "requiredPoints": [
+          "Nói công việc mùa hè mới của bạn là gì (what your new job is)",
+          "Nói bạn làm việc vào những ngày nào (which days you work)",
+          "Giải thích tại sao bạn thích công việc đó (why you like it)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Pat, I have just started a summer job as a waiter in a small café. I work from Wednesday to Saturday. I love it because the staff are friendly and the food is free!",
+        "prompt": "Viết email gửi Pat (25–35 từ)",
+        "answer": "Hi Pat, I have just started a summer job as a waiter in a small café. I work from Wednesday to Saturday. I love it because the staff are friendly and the food is free!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "wrt-ex-21",
+    "part": 9,
+    "partSubType": "writing",
+    "title": "Đề 21 (Câu 26) – Nhắn Sarah hẹn đi đánh quần vợt tối nay",
+    "instruction_vi": "Viết một tin nhắn / email / bưu thiếp ngắn dài từ 25 đến 35 từ, trả lời đầy đủ cả 3 ý yêu cầu của đề bài.",
+    "topic": "clothes",
+    "source_page": 40,
+    "questions": [
+      {
+        "id": "wrt-ex-21-q1",
+        "type": "writing",
+        "part": 9,
+        "topic": "clothes",
+        "numberLabel": "26",
+        "format": "note",
+        "recipientName": "Sarah",
+        "stimulusTitle": "Note from your friend Sarah",
+        "stimulusText": "Yes, I would like to play tennis this evening. What time shall we meet at your house? How are we going to get to the sports centre? What do I need to wear?",
+        "requiredPoints": [
+          "Hẹn giờ gặp tại nhà bạn (what time shall we meet at your house)",
+          "Nói phương tiện đi tới trung tâm thể thao (how to get to the sports centre)",
+          "Dặn Sarah cần mặc trang phục gì (what she needs to wear)"
+        ],
+        "minWords": 25,
+        "maxWords": 35,
+        "sampleAnswer": "Hi Sarah, Let’s meet at my house at 5.30 this evening. My dad will drive us to the sports centre in his car. Just wear a T-shirt, shorts and clean white trainers!",
+        "prompt": "Viết lời nhắn gửi Sarah (25–35 từ)",
+        "answer": "Hi Sarah, Let’s meet at my house at 5.30 this evening. My dad will drive us to the sports centre in his car. Just wear a T-shirt, shorts and clean white trainers!",
+        "explanation_vi": "Bài viết đạt điểm tối đa ở trình độ A2 cần truyền tải đủ 3 ý yêu cầu, ngữ pháp & chính tả rõ ràng dễ hiểu và độ dài nằm trong khoảng 25–35 từ.",
+        "source_page": 40,
+        "verified": false
+      }
+    ]
+  }
+]

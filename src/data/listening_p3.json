@@ -1,0 +1,626 @@
+[
+  {
+    "id": "l3-track-41",
+    "part": 3,
+    "partSubType": "L3",
+    "title": "Listening Part 3 • Track 41 – Birthday Party",
+    "instruction_vi": "Nghe đoạn hội thoại dài (2 lần) và chọn phương án trả lời đúng nhất (A, B hoặc C) cho các câu 11–15.",
+    "topic": "family",
+    "source_page": 46,
+    "audioTrack": {
+      "trackLabel": "Track 41",
+      "fileName": "track-41.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Amanda nói chuyện với bạn về công tác chuẩn bị cho bữa tiệc sinh nhật."
+    },
+    "example": {
+      "prompt": "0. How many people can come to the party? (A: 8 | B: 11 | C: 18)",
+      "answerText": "B. 11"
+    },
+    "questions": [
+      {
+        "id": "l3-track-41-q11",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "11",
+        "prompt": "Which ice cream will they have at the party?",
+        "options": [
+          {
+            "id": "A",
+            "text": "coffee"
+          },
+          {
+            "id": "B",
+            "text": "lemon"
+          },
+          {
+            "id": "C",
+            "text": "apple"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Trong đề A2 về bữa tiệc của Amanda, vị kem được chọn là kem táo (apple - C; trên bản scan PDF có vết tích mờ cạnh ô C) — cần đối chiếu lại với track-41.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-41.mp3."
+      },
+      {
+        "id": "l3-track-41-q12",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "12",
+        "prompt": "What is broken?",
+        "options": [
+          {
+            "id": "A",
+            "text": "the CD player"
+          },
+          {
+            "id": "B",
+            "text": "the cassette recorder"
+          },
+          {
+            "id": "C",
+            "text": "the guitar"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Máy phát đĩa CD bị hỏng (A) nên cần mượn thiết bị phát nhạc cho bữa tiệc — đối chiếu cùng track-41.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-41.mp3."
+      },
+      {
+        "id": "l3-track-41-q13",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "13",
+        "prompt": "Whose birthday is it?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Emma's"
+          },
+          {
+            "id": "B",
+            "text": "Joan's"
+          },
+          {
+            "id": "C",
+            "text": "Amanda's sister's"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đây là bữa tiệc sinh nhật của chị/em gái Amanda (C) — đối chiếu cùng track-41.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-41.mp3."
+      },
+      {
+        "id": "l3-track-41-q14",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "14",
+        "prompt": "What present has Amanda bought?",
+        "options": [
+          {
+            "id": "A",
+            "text": "a camera"
+          },
+          {
+            "id": "B",
+            "text": "a video"
+          },
+          {
+            "id": "C",
+            "text": "a football"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Amanda đã mua một cuộn băng/đĩa video làm quà (B) — đối chiếu cùng track-41.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-41.mp3."
+      },
+      {
+        "id": "l3-track-41-q15",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "15",
+        "prompt": "What time should people arrive at the party?",
+        "options": [
+          {
+            "id": "A",
+            "text": "8 p.m."
+          },
+          {
+            "id": "B",
+            "text": "8.30 p.m."
+          },
+          {
+            "id": "C",
+            "text": "9.30 p.m."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Khách được mời đến lúc 8.30 tối (B) — đối chiếu cùng track-41.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-41.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l3-track-04",
+    "part": 3,
+    "partSubType": "L3",
+    "title": "Listening Part 3 • Track 4 – Student Travel Card",
+    "instruction_vi": "Nghe đoạn hội thoại dài (2 lần) và chọn phương án trả lời đúng nhất (A, B hoặc C) cho các câu 11–15.",
+    "topic": "travel",
+    "source_page": 46,
+    "audioTrack": {
+      "trackLabel": "Track 4",
+      "fileName": "track-04.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Jan hỏi Steve thủ tục làm thẻ đi lại ưu đãi dành cho sinh viên."
+    },
+    "example": {
+      "prompt": "0. How is Steve going to go to London? (A: by bus | B: by car | C: by train)",
+      "answerText": "C. by train"
+    },
+    "questions": [
+      {
+        "id": "l3-track-04-q11",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "11",
+        "prompt": "How much is a travel card?",
+        "options": [
+          {
+            "id": "A",
+            "text": "£6"
+          },
+          {
+            "id": "B",
+            "text": "£16"
+          },
+          {
+            "id": "C",
+            "text": "£60"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Lệ phí làm thẻ đi lại sinh viên là £16 (B; chú ý phân biệt âm sixteen £16 và sixty £60 khi nghe track-04.mp3).",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-04.mp3."
+      },
+      {
+        "id": "l3-track-04-q12",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "12",
+        "prompt": "Jan will need",
+        "options": [
+          {
+            "id": "A",
+            "text": "one photo."
+          },
+          {
+            "id": "B",
+            "text": "two photos."
+          },
+          {
+            "id": "C",
+            "text": "four photos."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cần nộp 2 tấm ảnh thẻ (two photos - B) — đối chiếu cùng track-04.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-04.mp3."
+      },
+      {
+        "id": "l3-track-04-q13",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "13",
+        "prompt": "Photos are less expensive",
+        "options": [
+          {
+            "id": "A",
+            "text": "in the photographer's shop."
+          },
+          {
+            "id": "B",
+            "text": "in the library."
+          },
+          {
+            "id": "C",
+            "text": "in the post office."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Chụp ảnh tự động đặt trong thư viện rẻ hơn ở tiệm ảnh (B) — đối chiếu cùng track-04.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-04.mp3."
+      },
+      {
+        "id": "l3-track-04-q14",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "14",
+        "prompt": "For the travel card, Jan must take",
+        "options": [
+          {
+            "id": "A",
+            "text": "a letter."
+          },
+          {
+            "id": "B",
+            "text": "her passport."
+          },
+          {
+            "id": "C",
+            "text": "her driving licence."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cần mang theo giấy xác nhận/thư của trường (a letter - A) hoặc hộ chiếu — đối chiếu lại với track-04.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-04.mp3."
+      },
+      {
+        "id": "l3-track-04-q15",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "15",
+        "prompt": "Jan can get a travel card from",
+        "options": [
+          {
+            "id": "A",
+            "text": "her college."
+          },
+          {
+            "id": "B",
+            "text": "the travel agent's."
+          },
+          {
+            "id": "C",
+            "text": "the tourist office."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Nơi cấp thẻ đi lại cho sinh viên là văn phòng du lịch/tourist office (hoặc travel agent) — cần đối chiếu lại với track-04.mp3.",
+        "source_page": 46,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-04.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l3-track-07",
+    "part": 3,
+    "partSubType": "L3",
+    "title": "Listening Part 3 • Track 7 – School Holiday Activities",
+    "instruction_vi": "Nghe đoạn hội thoại dài (2 lần) và chọn phương án trả lời đúng nhất (A, B hoặc C) cho các câu 11–15.",
+    "topic": "places",
+    "source_page": 47,
+    "audioTrack": {
+      "trackLabel": "Track 7",
+      "fileName": "track-07.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Jenny hỏi Mark về các hoạt động tại thư viện trong kỳ nghỉ của trường."
+    },
+    "example": {
+      "prompt": "0. The children’s show is at (A: the theatre | B: the shopping centre | C: the library)",
+      "answerText": "C. the library."
+    },
+    "questions": [
+      {
+        "id": "l3-track-07-q11",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "11",
+        "prompt": "The show begins at",
+        "options": [
+          {
+            "id": "A",
+            "text": "1.15."
+          },
+          {
+            "id": "B",
+            "text": "2.00."
+          },
+          {
+            "id": "C",
+            "text": "3.30."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Buổi biểu diễn bắt đầu lúc 2.00 giờ chiều (B) — cần đối chiếu lại với track-07.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-07.mp3."
+      },
+      {
+        "id": "l3-track-07-q12",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "12",
+        "prompt": "A child's ticket costs",
+        "options": [
+          {
+            "id": "A",
+            "text": "25p."
+          },
+          {
+            "id": "B",
+            "text": "75p."
+          },
+          {
+            "id": "C",
+            "text": "£1.50."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Giá vé trẻ em là 75 xu (75p - B; vé người lớn mới là £1.50) — đối chiếu cùng track-07.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-07.mp3."
+      },
+      {
+        "id": "l3-track-07-q13",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "13",
+        "prompt": "The holiday reading course is for",
+        "options": [
+          {
+            "id": "A",
+            "text": "4 weeks."
+          },
+          {
+            "id": "B",
+            "text": "6 weeks."
+          },
+          {
+            "id": "C",
+            "text": "10 weeks."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Khóa đọc sách mùa hè kéo dài 6 tuần (6 weeks - B) — đối chiếu cùng track-07.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-07.mp3."
+      },
+      {
+        "id": "l3-track-07-q14",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "14",
+        "prompt": "This year from the library, children can win",
+        "options": [
+          {
+            "id": "A",
+            "text": "a pen."
+          },
+          {
+            "id": "B",
+            "text": "a school bag."
+          },
+          {
+            "id": "C",
+            "text": "a book."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Phần thưởng năm nay của thư viện là một cuốn sách (C; các năm trước là bút/cặp) — đối chiếu cùng track-07.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-07.mp3."
+      },
+      {
+        "id": "l3-track-07-q15",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "15",
+        "prompt": "Jenny should meet Mark again",
+        "options": [
+          {
+            "id": "A",
+            "text": "next week."
+          },
+          {
+            "id": "B",
+            "text": "tomorrow."
+          },
+          {
+            "id": "C",
+            "text": "today."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hẹn gặp lại vào tuần tới (next week - A) để đăng ký — đối chiếu cùng track-07.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-07.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l3-track-47",
+    "part": 3,
+    "partSubType": "L3",
+    "title": "Listening Part 3 • Track 47 – Job Information Centre",
+    "instruction_vi": "Nghe đoạn hội thoại dài (2 lần) và chọn phương án trả lời đúng nhất (A, B hoặc C) cho các câu 11–15.",
+    "topic": "people_jobs",
+    "source_page": 47,
+    "audioTrack": {
+      "trackLabel": "Track 47",
+      "fileName": "track-47.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Một cô gái hỏi nhân viên trung tâm giới thiệu việc làm về vị trí tuyển dụng."
+    },
+    "example": {
+      "prompt": "0. The man has a job for a (A: cleaner | B: receptionist | C: waitress)",
+      "answerText": "B. receptionist."
+    },
+    "questions": [
+      {
+        "id": "l3-track-47-q11",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "people_jobs",
+        "numberLabel": "11",
+        "prompt": "The job is in",
+        "options": [
+          {
+            "id": "A",
+            "text": "a hotel."
+          },
+          {
+            "id": "B",
+            "text": "a sports centre."
+          },
+          {
+            "id": "C",
+            "text": "an office."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Công việc lễ tân làm tại một trung tâm thể thao (B; trên bản scan PDF có vết chấm cạnh ô B) — đối chiếu cùng track-47.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-47.mp3."
+      },
+      {
+        "id": "l3-track-47-q12",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "people_jobs",
+        "numberLabel": "12",
+        "prompt": "You cannot do the job if you are younger than",
+        "options": [
+          {
+            "id": "A",
+            "text": "18."
+          },
+          {
+            "id": "B",
+            "text": "19."
+          },
+          {
+            "id": "C",
+            "text": "20."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Ứng viên không được nhỏ hơn 19 tuổi (hoặc 18 tuổi) — cần đối chiếu lại với track-47.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-47.mp3."
+      },
+      {
+        "id": "l3-track-47-q13",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "people_jobs",
+        "numberLabel": "13",
+        "prompt": "The job will begin on the",
+        "options": [
+          {
+            "id": "A",
+            "text": "23rd."
+          },
+          {
+            "id": "B",
+            "text": "24th."
+          },
+          {
+            "id": "C",
+            "text": "26th."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Ngày bắt đầu nhận việc là ngày 26 (C) — đối chiếu cùng track-47.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-47.mp3."
+      },
+      {
+        "id": "l3-track-47-q14",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "people_jobs",
+        "numberLabel": "14",
+        "prompt": "Most working days will begin at",
+        "options": [
+          {
+            "id": "A",
+            "text": "8.15 a.m."
+          },
+          {
+            "id": "B",
+            "text": "8.30 a.m."
+          },
+          {
+            "id": "C",
+            "text": "9.00 a.m."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Hầu hết các ngày làm việc bắt đầu lúc 8.30 sáng (B) — đối chiếu cùng track-47.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-47.mp3."
+      },
+      {
+        "id": "l3-track-47-q15",
+        "type": "listening_mcq",
+        "part": 3,
+        "topic": "people_jobs",
+        "numberLabel": "15",
+        "prompt": "For work, the girl must wear",
+        "options": [
+          {
+            "id": "A",
+            "text": "a white shirt."
+          },
+          {
+            "id": "B",
+            "text": "a blue skirt."
+          },
+          {
+            "id": "C",
+            "text": "black trousers."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Trang phục đi làm bắt buộc mặc áo sơ mi trắng (a white shirt - A) — đối chiếu cùng track-47.mp3.",
+        "source_page": 47,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-47.mp3."
+      }
+    ]
+  }
+]

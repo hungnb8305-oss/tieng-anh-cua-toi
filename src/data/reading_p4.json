@@ -1,0 +1,802 @@
+[
+  {
+    "id": "p4-ex-01",
+    "part": 4,
+    "title": "Bài 1 – A great idea!",
+    "instruction_vi": "Đọc bài báo về hai cậu bé người Canada. Chọn A (Right - Đúng), B (Wrong - Sai) hoặc C (Doesn't say - Bài không đề cập).",
+    "topic": "people_jobs",
+    "source_page": 18,
+    "passage": {
+      "title": "A great idea!",
+      "paragraphs": [
+        "Frazer and Peter are two 14-year-old boys who grew up in the same small Canadian town. They have always been friends and classmates. Like all their other friends, they enjoy going fishing or swimming at weekends. But for the last few months, they've spent every weekend in Peter's room working on his laptop. This isn't because they have a lot of homework. They have made a new computer word game.",
+        "The idea for the game came from Frazer's little brother, Kevin, who had problems with his reading. Kevin learns words more easily by seeing pictures and hearing information than he does by reading. His brother wanted to help. Frazer and Peter worked together for over 200 hours to make a computer game and now it's ready to use. It's a speaking and picture game. For example, if you look at the word 'hat', there's a drawing of a hat next to it and you can hear Peter saying 'Hat! Hat!' at the same time.",
+        "The two boys have won a lot of prizes for their computer game and it will soon be on sale around the world. Many schools are interested in buying it."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p4-ex-01-q21",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "21",
+        "prompt": "Peter and Frazer go to the same school in Canada.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 1 nêu hai bạn lớn lên ở cùng một thị trấn tại Canada và luôn là bạn cùng lớp (\"friends and classmates\").",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-01-q22",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "22",
+        "prompt": "Peter and Frazer like doing different sports to their friends.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 1 viết \"Like all their other friends, they enjoy going fishing or swimming\" (thích cùng môn với bạn bè, không phải khác).",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-01-q23",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "23",
+        "prompt": "For the past few months, the boys have spent most of their time outside.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 1 viết mấy tháng gần đây cuối tuần nào họ cũng ở trong phòng Peter làm việc trên laptop.",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-01-q24",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "24",
+        "prompt": "Peter and Frazer prefer playing computer games to doing their homework.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Bài chỉ nói họ ngồi máy tính không phải vì nhiều bài tập về nhà mà để tự tạo trò chơi mới, không so sánh sở thích chơi game với làm bài tập.",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-01-q25",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "25",
+        "prompt": "It took less than 200 hours to finish the new computer game.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 2 viết \"worked together for over 200 hours\" (hơn 200 giờ, trái với \"less than 200 hours\").",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-01-q26",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "26",
+        "prompt": "In the computer game, you see a picture of a word and hear it spoken.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 2 mô tả bên cạnh từ \"hat\" có hình vẽ chiếc mũ và đồng thời nghe tiếng Peter đọc \"Hat! Hat!\".",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-01-q27",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "27",
+        "prompt": "Students in other countries have said they would like to use the computer game.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đoạn 3 chỉ nói trò chơi sắp bán trên toàn thế giới và nhiều trường học quan tâm mua, không nhắc việc học sinh nước ngoài đã nói muốn dùng.",
+        "source_page": 18,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p4-ex-02",
+    "part": 4,
+    "title": "Bài 2 – World traveller",
+    "instruction_vi": "Đọc bài viết về diễn viên Nick Barlow. Chọn A (Right - Đúng), B (Wrong - Sai) hoặc C (Doesn't say - Bài không đề cập).",
+    "topic": "travel",
+    "source_page": 18,
+    "passage": {
+      "title": "World traveller",
+      "paragraphs": [
+        "Nick Barlow loves his work. He's a British actor and he travels around the world making TV programmes. 'People welcome me everywhere I go and when I get home I remember all the wonderful things that happened in each country.' Nick has travelled to many places but there are a few trips that he would still like to make. 'I'd love to visit South America and go back to Australia one day,' he says.",
+        "On each trip, Nick travels with a team of people. They bring the cameras and other filming equipment needed to make the programme. Nick doesn't take a lot of things for himself, just a few shirts and trousers, but he always makes sure he has some books in his suitcase.",
+        "Nick's wife, Helen, doesn't mind him travelling for his work. She has a lot of friends and keeps busy. When he gets back, she likes to listen to all his travel stories. But sometimes there are problems. When he was in the Malaysian rain forest, Nick heard that his wife was ill in hospital. 'I felt terrible because I couldn't help, but she didn't want me to come home. I was so happy when I heard she was better.'"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p4-ex-02-q21",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "21",
+        "prompt": "Nick says that people in the places he visits are very friendly.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 1 Nick nói: \"People welcome me everywhere I go\" (Mọi người chào đón tôi ở khắp mọi nơi tôi đến).",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-02-q22",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "22",
+        "prompt": "Nick buys something to take home from every country he visits.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Bài chỉ nói khi về nhà ông nhớ lại những kỷ niệm đẹp ở mỗi nước, không đề cập chuyện mua đồ mang về.",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-02-q23",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "23",
+        "prompt": "On some trips, Nick travels alone.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 2 khẳng định: \"On each trip, Nick travels with a team of people\" (Chuyến nào cũng đi cùng cả đoàn làm phim).",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-02-q24",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "24",
+        "prompt": "There are often problems with the television cameras.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đoạn 2 chỉ nói đoàn mang theo máy quay và thiết bị, không nói máy quay hay gặp trục trặc.",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-02-q25",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "25",
+        "prompt": "Every time Nick goes away, he packs something to read.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 2 viết: \"he always makes sure he has some books in his suitcase\" (luôn mang theo sách trong va-li).",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-02-q26",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "26",
+        "prompt": "Helen is unhappy when he's away from home.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 3 viết: \"Nick's wife, Helen, doesn't mind him travelling for his work\" (bà không phiền lòng và luôn bận rộn với bạn bè).",
+        "source_page": 18,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-02-q27",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "travel",
+        "numberLabel": "27",
+        "prompt": "When Helen was sick, Nick returned home.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 3 viết vợ ông không muốn ông quay về giữa chừng và sau đó ông nghe tin bà đã khỏe lại.",
+        "source_page": 18,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p4-ex-03",
+    "part": 4,
+    "title": "Bài 3 – Bollywood",
+    "instruction_vi": "Đọc bài giới thiệu về nền điện ảnh Bollywood. Chọn A (Right - Đúng), B (Wrong - Sai) hoặc C (Doesn't say - Bài không đề cập).",
+    "topic": "places",
+    "source_page": 19,
+    "passage": {
+      "title": "Bollywood",
+      "paragraphs": [
+        "'Bollywood', which is the name of the film industry in Mumbai, India, makes almost 1,000 films a year. Since making its first film in 1913, Bollywood has made over 29,000 films. This is a much higher number than the USA and means it is the biggest film industry in the world. Most Indians like watching films better than any other free-time activity and ten million of them go to the cinema every day. Bollywood films tell romantic love stories, and singing and dancing are an important part of every film. Indian films are also enjoyed outside India. Last year, Bollywood made over $500 million by selling its films to other countries.",
+        "Indian actors make more films each year than American actors in Hollywood, but they are not paid as much. This is why most Bollywood films only cost about $2 million to make. A Hollywood film is never made for under $5 million.",
+        "Most Bollywood actors are young. They work hard but only for a few years. Amitabh Bachchan, who some people say is India's greatest actor, is different. He has been the star of more than 140 films during an acting career of almost 40 years."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p4-ex-03-q21",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "21",
+        "prompt": "Since 1913, Bollywood has made just under 29,000 films.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 1 ghi \"over 29,000 films\" (hơn 29.000 phim), trái với \"just under\" (dưới 29.000).",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-03-q22",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "22",
+        "prompt": "A lot more films are made in India than in the USA.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 1 viết: \"This is a much higher number than the USA\".",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-03-q23",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "23",
+        "prompt": "Going to the cinema is most Indians' favourite hobby.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 1 viết: \"Most Indians like watching films better than any other free-time activity\".",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-03-q24",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "24",
+        "prompt": "Bollywood spends a lot of money on advertisements to sell its films.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Bài chỉ nói thu hơn 500 triệu đô nhờ bán phim ra nước ngoài, không nhắc chi phí quảng cáo.",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-03-q25",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "25",
+        "prompt": "Films are cheaper to make in Bollywood than in Hollywood.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đoạn 2 nêu phim Bollywood tốn khoảng 2 triệu đô, trong khi phim Hollywood không bao giờ dưới 5 triệu đô.",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-03-q26",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "26",
+        "prompt": "Most Bollywood actors work in films until they are quite old.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đoạn 3 viết phần lớn diễn viên Bollywood còn trẻ và chỉ đóng phim trong vài năm (\"only for a few years\").",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-03-q27",
+        "type": "true_false_ns",
+        "part": 4,
+        "topic": "places",
+        "numberLabel": "27",
+        "prompt": "Many young Indian actors would like to work with the Bollywood star Amitabh Bachchan.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Right"
+          },
+          {
+            "id": "B",
+            "text": "Wrong"
+          },
+          {
+            "id": "C",
+            "text": "Doesn't say"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đoạn 3 chỉ nêu sự nghiệp gần 40 năm với hơn 140 bộ phim của ông, không nói diễn viên trẻ mong được đóng cùng ông.",
+        "source_page": 19,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p4-ex-04",
+    "part": 4,
+    "title": "Bài 4 – Piano players – when they were young",
+    "instruction_vi": "Đọc thông tin thời thơ ấu của 3 nghệ sĩ dương cầm và chọn người tương ứng với từng câu hỏi (A. Ivan, B. Oleg hoặc C. Josef).",
+    "topic": "people_jobs",
+    "source_page": 19,
+    "passage": {
+      "title": "Piano players – when they were young",
+      "paragraphs": [
+        "Ivan Petrov: Ivan was born on a farm in Russia, but from the age of twelve to eighteen he studied in Poland. His first music teacher couldn't play the piano but taught him and his sister songs from the opera. His mother began to teach him the piano when he was six. At ten, he decided that he wanted to write music too, and he soon started on his first song.",
+        "Oleg Gagarin: Oleg was the youngest of five children and when he was four years old his father, who liked playing the piano, taught him some traditional Russian music. When he was six, he started having lessons with a piano teacher who lived in the same city. Oleg soon began to win prizes for his piano playing. At the age of fourteen, he went to a music college in Austria for two years. Later, he returned home to Russia.",
+        "Josef Heptmann: Josef's father was German but he taught music in Poland where Josef was born. The family moved to Germany when Josef was two, and a year later he started playing the piano. He gave his first concert when he was six. At ten, he gave fifty-two concerts in two months during a trip to England! Josef always liked music but he was also interested in physics and languages. He is too busy now but one day he would like to write his own music."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p4-ex-04-q21",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "21",
+        "prompt": "Who had more than one sister or brother?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Oleg là con út trong gia đình có 5 anh chị em (\"the youngest of five children\").",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-04-q22",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "22",
+        "prompt": "Who enjoyed other subjects as well as music?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Josef ngoài âm nhạc còn yêu thích vật lý và ngôn ngữ (\"also interested in physics and languages\").",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-04-q23",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "23",
+        "prompt": "Who studied in another country for two years?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Năm 14 tuổi Oleg sang Áo học nhạc viện trong 2 năm (\"went to a music college in Austria for two years\").",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-04-q24",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "24",
+        "prompt": "Who was the youngest to begin playing the piano?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Josef chuyển tới Đức lúc 2 tuổi và 1 năm sau (3 tuổi) đã bắt đầu chơi piano — sớm hơn Oleg (4 tuổi) và Ivan (6 tuổi).",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-04-q25",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "25",
+        "prompt": "Who had music lessons with someone who wasn't a piano player?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Giáo viên âm nhạc đầu tiên của Ivan không biết chơi piano (\"His first music teacher couldn't play the piano\").",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-04-q26",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "26",
+        "prompt": "Who did well in music competitions?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Oleg sớm giành được nhiều giải thưởng chơi piano (\"soon began to win prizes for his piano playing\").",
+        "source_page": 19,
+        "verified": false
+      },
+      {
+        "id": "p4-ex-04-q27",
+        "type": "who_mcq",
+        "part": 4,
+        "topic": "people_jobs",
+        "numberLabel": "27",
+        "prompt": "Who also wrote music?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Ivan"
+          },
+          {
+            "id": "B",
+            "text": "Oleg"
+          },
+          {
+            "id": "C",
+            "text": "Josef"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Năm 10 tuổi Ivan bắt đầu sáng tác bài hát đầu tiên (\"soon started on his first song\"); còn Josef hiện quá bận nên chưa sáng tác.",
+        "source_page": 19,
+        "verified": false
+      }
+    ]
+  }
+]

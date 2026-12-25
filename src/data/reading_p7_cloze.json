@@ -1,0 +1,1815 @@
+[
+  {
+    "id": "p7-ex-01",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 1 – Thư Sunniya gửi Giulia (Quà sinh nhật)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "family",
+    "source_page": 28,
+    "example": {
+      "prompt": "Thank you (0) .......... the lovely birthday present.",
+      "answerText": "for"
+    },
+    "passage": {
+      "paragraphs": [
+        "Dear Giulia,",
+        "Thank you (0) [for] the lovely birthday present. I already had some CDs by the same singer but I didn't have (41) .......... one. I like it (42) .......... much.",
+        "I (43) .......... a lovely time on my birthday. My parents took me (44) .......... a Japanese restaurant for lunch. The food was excellent and (45) .......... all enjoyed it. (46) .......... were some famous actors sitting near to (47) .......... table. I asked (48) .......... to write their names on my menu. They wrote: 'To Sunniya with love on your birthday'. It was (49) .......... great day. I'll (50) .......... forget meeting them.",
+        "Love,\nSunniya"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-01-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": [
+          "this",
+          "that"
+        ],
+        "explanation_vi": "\"this one / that one\": chiếc đĩa CD này (tránh lặp lại danh từ CD).",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": [
+          "very",
+          "so"
+        ],
+        "explanation_vi": "\"I like it very / so much\": mình thích nó rất nhiều.",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "had",
+        "explanation_vi": "Quá khứ đơn của cụm \"have a lovely time\": đã có khoảng thời gian tuyệt vời.",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "to",
+        "explanation_vi": "Cấu trúc \"take sb to + địa điểm\": đưa tôi tới nhà hàng Nhật.",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "we",
+        "explanation_vi": "Đại từ nhân xưng chủ ngữ \"we\" (tôi và bố mẹ): tất cả chúng tôi đều thích món ăn.",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "there",
+        "explanation_vi": "Cấu trúc \"There were + danh từ số nhiều\": Có một vài diễn viên nổi tiếng...",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": [
+          "our",
+          "my"
+        ],
+        "explanation_vi": "Tính từ sở hữu \"our table\" (bàn của gia đình chúng tôi) hoặc \"my table\".",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "them",
+        "explanation_vi": "Tân ngữ số nhiều \"them\" thay cho \"some famous actors\".",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "a",
+        "explanation_vi": "Mạo từ bất định \"a\" trước cụm danh từ số ít đếm được \"great day\".",
+        "source_page": 28,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-01-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "never",
+        "explanation_vi": "\"I'll never forget...\": Mình sẽ không bao giờ quên lần gặp họ.",
+        "source_page": 28,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-02",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 2 – Email Margaret gửi Lidija (Kỳ nghỉ ở Slovenia)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "travel",
+    "source_page": 29,
+    "example": {
+      "prompt": "Thank you (0) .......... letting me stay...",
+      "answerText": "for"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Margaret",
+        "to": "Lidija"
+      },
+      "paragraphs": [
+        "Thank you (0) [for] letting me stay (41) .......... you in Ljubljana last week. Slovenia's a great country and (42) .......... was really nice to spend a (43) .......... days with you and your family. I learned so (44) .......... about Slovenian cooking from your mother!",
+        "I really enjoyed meeting your friends (45) .......... the university too. Please say hello to all of (46) .......... .",
+        "I (47) .......... like to come back to Slovenia. If I do that, I'll make sure I can speak more (48) .......... your language. What (49) .......... the best Slovene textbook?",
+        "I (50) .......... everyone in your family is well."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-02-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "with",
+        "explanation_vi": "Cấu trúc \"stay with sb\": ở lại nhà ai.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "it",
+        "explanation_vi": "Chủ ngữ giả \"it was really nice to V\": thật tuyệt khi được dành vài ngày...",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "few",
+        "explanation_vi": "Cụm \"a few days\": một vài ngày (đi với danh từ đếm được số nhiều days).",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "much",
+        "explanation_vi": "\"learned so much about...\": học được rất nhiều điều về ẩm thực.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": [
+          "at",
+          "from"
+        ],
+        "explanation_vi": "\"your friends at / from the university\": những người bạn của bạn ở trường đại học.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "them",
+        "explanation_vi": "Tân ngữ \"them\" thay cho \"your friends\" sau giới từ \"of\".",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "would",
+        "explanation_vi": "Cấu trúc \"would like to V\": rất muốn quay lại Slovenia.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "of",
+        "explanation_vi": "\"speak more of your language\": nói được nhiều hơn ngôn ngữ của bạn.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "is",
+        "explanation_vi": "Câu hỏi hiện tại đơn \"What is the best Slovene textbook?\".",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-02-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "hope",
+        "explanation_vi": "Câu kết thư quen thuộc \"I hope everyone in your family is well\".",
+        "source_page": 29,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-03",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 3 – Email Danny & Ali (Mua xe đạp cũ)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "shopping",
+    "source_page": 29,
+    "example": {
+      "prompt": "I heard that (0) .......... want to sell your bike.",
+      "answerText": "you"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Danny ⇄ Ali",
+        "to": "Trao đổi 2 chiều"
+      },
+      "paragraphs": [
+        "[Danny → Ali] I heard that (0) [you] want to sell your bike.",
+        "Is it OK (41) .......... come and see the bike after college on Thursday? I don't know (42) .......... you live. (43) .......... you give me your address? I'd also like to know why you (44) .......... selling it.",
+        "[Ali → Danny] I decided to sell the old bike (45) .......... I got a motorbike for (46) .......... birthday. The bike is (47) .......... few years old but I'm sure you'll like (48) .......... .",
+        "I won't be at home on Thursday – I play football then and I don't get back until late. What about coming on Friday instead? (49) .......... that a good day for you?",
+        "I live at 35 Portland Road, (50) .......... to the library."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-03-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "to",
+        "explanation_vi": "Cấu trúc \"Is it OK to V?\": Mình qua xem xe có ổn không?",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "where",
+        "explanation_vi": "\"I don't know where you live\": Mình không biết bạn sống ở đâu.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": [
+          "can",
+          "could",
+          "will",
+          "would"
+        ],
+        "explanation_vi": "Câu yêu cầu lịch sự \"Can / Could you give me your address?\".",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "are",
+        "explanation_vi": "Thì hiện tại tiếp diễn trong mệnh đề danh ngữ: \"why you are selling it\".",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": [
+          "because",
+          "as",
+          "since"
+        ],
+        "explanation_vi": "Liên từ chỉ nguyên nhân bán xe đạp cũ: vì mới được tặng xe máy.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "my",
+        "explanation_vi": "\"for my birthday\": nhân dịp sinh nhật của mình.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "a",
+        "explanation_vi": "Cụm \"a few years old\": đã vài năm tuổi.",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "it",
+        "explanation_vi": "Tân ngữ số ít \"it\" thay cho \"the bike\".",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "is",
+        "explanation_vi": "Câu hỏi Yes/No với danh từ số ít: \"Is that a good day for you?\".",
+        "source_page": 29,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-03-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": [
+          "next",
+          "close"
+        ],
+        "explanation_vi": "Phía sau có giới từ \"to\" chỉ vị trí cạnh thư viện -> \"next to / close to\".",
+        "source_page": 29,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-04",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 4 – Email Jan gửi Monica (Chuyển sang nhà mới)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "places",
+    "source_page": 30,
+    "example": {
+      "prompt": "I (0) .......... writing to give you my new address.",
+      "answerText": "am"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Jan",
+        "to": "Monica"
+      },
+      "paragraphs": [
+        "Hi Monica,",
+        "I (0) [am] writing to give you my new address – it's 24 Clifton Road. We still live in the same city but we have just moved (41) .......... a new house. We are (42) .......... too far from the old house so I can still see a (43) .......... of my friends. And it's easy to go to the shops (44) .......... bus.",
+        "The new house is bigger (45) .......... the old one and everyone likes (46) .......... . There are three bedrooms – mine is (47) .......... largest. From the window I can just (48) .......... the river.",
+        "(49) .......... you have time, please come and visit us. Everyone will (50) .......... happy to see you."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-04-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": [
+          "into",
+          "to"
+        ],
+        "explanation_vi": "\"moved into / to a new house\": vừa chuyển vào một ngôi nhà mới.",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "not",
+        "explanation_vi": "\"We are not too far from...\": Nhà không quá xa nhà cũ nên vẫn gặp được bạn bè.",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "lot",
+        "explanation_vi": "Cụm định lượng \"a lot of my friends\": nhiều người bạn của mình.",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "by",
+        "explanation_vi": "\"by bus\": đi bằng xe buýt (by + phương tiện không có mạo từ).",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "than",
+        "explanation_vi": "So sánh hơn \"bigger than the old one\".",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "it",
+        "explanation_vi": "Tân ngữ \"it\" thay cho \"the new house\".",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "the",
+        "explanation_vi": "Mạo từ xác định \"the\" trước tính từ so sánh nhất \"largest\".",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "see",
+        "explanation_vi": "Sau động từ khuyết thiếu \"can\" dùng động từ nguyên mẫu \"see\" (nhìn thấy dòng sông).",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": [
+          "if",
+          "when",
+          "whenever"
+        ],
+        "explanation_vi": "\"If / When you have time...\": Nếu/Khi nào bạn có thời gian, hãy ghé thăm nhé.",
+        "source_page": 30,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-04-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "be",
+        "explanation_vi": "Sau \"will\" cần động từ nguyên mẫu \"be\" đứng trước tính từ \"happy\".",
+        "source_page": 30,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-05",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 5 – Email Greg gửi Anna (Một tuần không may mắn)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "family",
+    "source_page": 31,
+    "example": {
+      "prompt": "I'm (0) .......... having a very good week!",
+      "answerText": "not"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Greg",
+        "to": "Anna"
+      },
+      "paragraphs": [
+        "Hi Anna,",
+        "I'm (0) [not] having a very good week!",
+        "Yesterday my team had (41) .......... volleyball match, but we lost. The other team played much better (42) .......... we did! Then my friend Jeff, who lives in Australia, telephoned with bad news. He can't come to stay (43) .......... us during the holidays because he's got a summer job. We can't (44) .......... camping together now. And this morning, my sister got (45) .......... late so she rode my bike (46) .......... school! She didn't tell (47) .......... she needed to use (48) .......... . I'm really angry with (49) .......... .",
+        "I hope you have some good news! Write back today (50) .......... you can.\nGreg"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-05-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "a",
+        "explanation_vi": "Mạo từ \"a\" trước danh từ đếm được số ít \"volleyball match\".",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "than",
+        "explanation_vi": "So sánh hơn \"played much better than we did\".",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "with",
+        "explanation_vi": "\"come to stay with us\": tới ở cùng gia đình chúng tôi.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "go",
+        "explanation_vi": "Cụm \"go camping\": đi cắm trại (sau can't dùng nguyên mẫu go).",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "up",
+        "explanation_vi": "Cụm động từ \"got up late\": thức dậy muộn vào sáng nay.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "to",
+        "explanation_vi": "\"rode my bike to school\": đạp xe của tôi tới trường.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "me",
+        "explanation_vi": "\"She didn't tell me...\": Em/chị ấy không bảo với tôi.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "it",
+        "explanation_vi": "Tân ngữ \"it\" thay cho \"my bike\".",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "her",
+        "explanation_vi": "\"angry with her\": rất giận cô ấy (tân ngữ chỉ \"my sister\").",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-05-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "if",
+        "explanation_vi": "\"Write back today if you can\": Hãy viết thư lại ngay hôm nay nếu bạn có thể nhé.",
+        "source_page": 31,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-06",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 6 – Thư Sarika gửi Indre (Mua đồ dự sinh nhật bà)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "clothes",
+    "source_page": 31,
+    "example": {
+      "prompt": "I have (0) .......... problem and I need your help.",
+      "answerText": "a"
+    },
+    "passage": {
+      "paragraphs": [
+        "Indre,",
+        "I have (0) [a] problem and I need your help. Can you come shopping (41) .......... me tomorrow? My grandmother is going to (42) .......... 80 next month and she is having a party (43) .......... Saturday.",
+        "The problem is I don't have anything to wear. I (44) .......... grown so much that all my trousers (45) .......... too short for me now! I want (46) .......... buy some new ones and maybe a pair (47) .......... boots. I haven't got a (48) .......... of money to spend but I think it will be enough.",
+        "(49) .......... you like to meet me in the morning (50) .......... the afternoon? Let me know.\nSarika"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-06-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "with",
+        "explanation_vi": "\"come shopping with me\": đi mua sắm cùng mình.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": [
+          "be",
+          "turn"
+        ],
+        "explanation_vi": "\"is going to be / turn 80\": sẽ tròn 80 tuổi vào tháng tới.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": [
+          "on",
+          "next",
+          "this"
+        ],
+        "explanation_vi": "Giới từ chỉ thứ trong tuần dùng \"on Saturday\" (hoặc next/this Saturday).",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "have",
+        "explanation_vi": "Thì hiện tại hoàn thành \"I have grown so much\" (diễn tả kết quả ở hiện tại quần bị ngắn).",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "are",
+        "explanation_vi": "\"trousers\" luôn là danh từ số nhiều nên chia động từ to be là \"are\".",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "to",
+        "explanation_vi": "Cấu trúc \"want to V\": \"I want to buy...\".",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "of",
+        "explanation_vi": "Cụm \"a pair of boots\": một đôi bốt.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "lot",
+        "explanation_vi": "Cụm \"haven't got a lot of money\": không có nhiều tiền.",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "would",
+        "explanation_vi": "Câu mời/hỏi ý lịch sự \"Would you like to meet me...?\".",
+        "source_page": 31,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-06-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "clothes",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "or",
+        "explanation_vi": "Câu hỏi lựa chọn giữa buổi sáng hoặc buổi chiều: \"in the morning or the afternoon?\".",
+        "source_page": 31,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-07",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 7 – Thư Tom gửi Deshini (Làm quen bạn qua thư)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "people_jobs",
+    "source_page": 32,
+    "example": {
+      "prompt": "It's great that (0) .......... are my new penfriend.",
+      "answerText": "you"
+    },
+    "passage": {
+      "paragraphs": [
+        "Dear Deshini,",
+        "It's great that (0) [you] are my new penfriend. My name is Tom and I (41) .......... fifteen years old. I (42) .......... born in Canada but I live in England now. Please write and tell me all (43) .......... your life in India. I (44) .......... love to go there one day.",
+        "Do you live in a small village (45) .......... in a big town? (46) .......... is your school like? (47) .......... you got any pictures of your school you could send me? I'm sending you (48) .......... few photos of my family. I'll send more the (49) .......... time I write.",
+        "I hope you'll write (50) .......... me soon.\nTom"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-07-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "am",
+        "explanation_vi": "Nói về tuổi với chủ ngữ \"I\": \"I am fifteen years old\".",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "was",
+        "explanation_vi": "Cấu trúc bị động chỉ nơi sinh trong quá khứ: \"I was born in Canada\".",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "about",
+        "explanation_vi": "\"tell me all about your life\": kể cho mình nghe mọi điều về cuộc sống của bạn.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "would",
+        "explanation_vi": "Cụm \"I would love to V\": Mình rất mong được tới đó một ngày nào đó.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "or",
+        "explanation_vi": "Câu hỏi lựa chọn: sống ở ngôi làng nhỏ hay (or) thị trấn lớn?",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "what",
+        "explanation_vi": "Mẫu câu hỏi đặc điểm/mô tả: \"What is your school like?\".",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "have",
+        "explanation_vi": "Cấu trúc sở hữu Anh-Anh: \"Have you got any pictures...?\".",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "a",
+        "explanation_vi": "Cụm \"a few photos\": một vài bức ảnh.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "next",
+        "explanation_vi": "\"the next time I write\": vào lần viết thư kế tiếp.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-07-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "to",
+        "explanation_vi": "Cấu trúc \"write to sb\": viết thư cho tôi sớm nhé.",
+        "source_page": 32,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-08",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 8 – Thư Hester gửi Keira (Ngày đầu ở trường mới)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "places",
+    "source_page": 32,
+    "example": {
+      "prompt": "Thank you (0) .......... your letter.",
+      "answerText": "for"
+    },
+    "passage": {
+      "paragraphs": [
+        "Dear Keira,",
+        "Thank you (0) [for] your letter. I had my first day (41) .......... my new school today. A girl (42) .......... Nicole looked after me and showed me (43) .......... my classrooms were. She is very nice and I (44) .......... going to visit her this weekend.",
+        "My favourite lesson today was Maths and I was happy because I knew more (45) .......... the other girls. I also played hockey for (46) .......... first time. I really enjoyed it.",
+        "Most of the teachers seem friendly but I'm afraid (47) .......... the head teacher. No one likes (48) .......... because he shouts (49) .......... lot.",
+        "I must go now because I have (50) .......... do my homework.\nHester"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-08-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": [
+          "at",
+          "in"
+        ],
+        "explanation_vi": "\"at my new school\": ngày đầu tiên tại ngôi trường mới.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": [
+          "called",
+          "named"
+        ],
+        "explanation_vi": "Rút gọn mệnh đề bị động \"A girl called Nicole\": một bạn gái tên là Nicole.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "where",
+        "explanation_vi": "\"showed me where my classrooms were\": chỉ cho mình chỗ các phòng học.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "am",
+        "explanation_vi": "Tương lai gần \"I am going to visit her\".",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "than",
+        "explanation_vi": "So sánh hơn \"knew more than the other girls\".",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "the",
+        "explanation_vi": "Cụm cố định \"for the first time\": lần đầu tiên.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "of",
+        "explanation_vi": "Cấu trúc tính từ \"be afraid of sb/sth\": sợ thầy hiệu trưởng.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "him",
+        "explanation_vi": "Tân ngữ \"him\" chỉ thầy hiệu trưởng (phía sau dùng \"because he shouts\").",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "a",
+        "explanation_vi": "Trạng ngữ chỉ mức độ \"shouts a lot\": quát mắng rất nhiều.",
+        "source_page": 32,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-08-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "to",
+        "explanation_vi": "Cấu trúc bắt buộc \"have to + V\": phải làm bài tập về nhà.",
+        "source_page": 32,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-09",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 9 – Thư Daniel gửi dì Fabienne (Trở về từ Pháp)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "travel",
+    "source_page": 33,
+    "example": {
+      "prompt": "Mum asked (0) .......... to let you know...",
+      "answerText": "me"
+    },
+    "passage": {
+      "paragraphs": [
+        "Dear Aunt Fabienne,",
+        "Mum asked (0) [me] to let you know that I arrived home okay. I enjoyed travelling back (41) .......... train, and I was surprised that (42) .......... only took me three hours to get home. Thank you very (43) .......... for looking after me (44) .......... I was in France. I'm going back to school (45) .......... week. My French is a lot better (46) .......... it was before, so I hope my marks will improve!",
+        "I (47) .......... like to keep practising French and I'm looking (48) .......... a pen friend. I thought of your friend's son Elian. We can send emails once a week. Let me know (49) .......... you think.",
+        "I (50) .......... we can see each other soon.\nDaniel"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-09-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "by",
+        "explanation_vi": "\"travelling back by train\": đi tàu hỏa trở về.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "it",
+        "explanation_vi": "Cấu trúc thời gian \"it only took me three hours to get home\".",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "much",
+        "explanation_vi": "\"Thank you very much\": Cảm ơn dì rất nhiều.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": [
+          "when",
+          "while"
+        ],
+        "explanation_vi": "\"when / while I was in France\": trong thời gian cháu ở Pháp.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": [
+          "next",
+          "this"
+        ],
+        "explanation_vi": "\"going back to school next / this week\": đi học trở lại vào tuần tới / tuần này.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "than",
+        "explanation_vi": "So sánh hơn \"a lot better than it was before\".",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "would",
+        "explanation_vi": "\"I would like to keep practising...\": Cháu muốn tiếp tục luyện tiếng Pháp.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "for",
+        "explanation_vi": "Cụm động từ \"looking for a pen friend\": đang tìm kiếm một người bạn qua thư.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "what",
+        "explanation_vi": "\"Let me know what you think\": Cho cháu biết dì nghĩ sao nhé.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-09-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "hope",
+        "explanation_vi": "\"I hope we can see each other soon\": Cháu hy vọng sớm gặp lại dì.",
+        "source_page": 33,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-10",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 10 – Email Parveen gửi Marta (Mời dự tiệc sinh nhật muộn)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "family",
+    "source_page": 33,
+    "example": {
+      "prompt": "I hope (0) .......... are well.",
+      "answerText": "you"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Parveen",
+        "to": "Marta"
+      },
+      "paragraphs": [
+        "Hi Marta,",
+        "I hope (0) [you] are well. I was trying (41) .......... call you yesterday but you didn't answer. Is your phone broken, (42) .......... have you lost it again? Anyway, I wanted to ask (43) .......... you can come to my birthday party next Saturday. My birthday was actually two weeks (44) .......... , but I couldn't have the party then (45) .......... lots of people were (46) .......... holiday.",
+        "I've invited (47) .......... few people from our swimming club, as well as my friends from school. (48) .......... you think your brother (49) .......... free that day? Please invite (50) .......... to come too. The party's at my house and starts at 8 p.m."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-10-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "to",
+        "explanation_vi": "Cấu trúc \"try to V\": cố gắng gọi điện cho bạn hôm qua.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "or",
+        "explanation_vi": "Liên từ \"or\" nối 2 khả năng: điện thoại bị hỏng hay bạn lại làm mất rồi?",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": [
+          "if",
+          "whether"
+        ],
+        "explanation_vi": "Câu tường thuật nghi vấn Yes/No: \"ask if / whether you can come\".",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "ago",
+        "explanation_vi": "\"two weeks ago\": cách đây 2 tuần (đi với quá khứ đơn was).",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": [
+          "because",
+          "as",
+          "since"
+        ],
+        "explanation_vi": "Chỉ lý do không thể tổ chức tiệc lúc đó: vì nhiều người đi nghỉ mát.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "on",
+        "explanation_vi": "Cụm cố định \"on holiday\": đang đi nghỉ.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "a",
+        "explanation_vi": "Cụm \"a few people\": một vài người bạn ở câu lạc bộ bơi.",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "do",
+        "explanation_vi": "Trợ động từ đầu câu hỏi hiện tại đơn: \"Do you think...?\".",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "is",
+        "explanation_vi": "\"your brother\" số ít đi với động từ to be \"is free that day\".",
+        "source_page": 33,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-10-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "him",
+        "explanation_vi": "Tân ngữ \"him\" thay cho \"your brother\".",
+        "source_page": 33,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-11",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 11 – Email Conny gửi Marcia (Tiệc nướng BBQ sân vườn)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "food",
+    "source_page": 34,
+    "example": {
+      "prompt": "Do you remember I wanted (0) .......... invite you...",
+      "answerText": "to"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Conny",
+        "to": "Marcia"
+      },
+      "paragraphs": [
+        "Hi Marcia,",
+        "Do you remember I wanted (0) [to] invite you, Sasha and John to my new house? Well, (41) .......... about next Saturday evening? We (42) .......... a beautiful garden with lots (43) .......... trees. We may have a barbeque outside (44) .......... it doesn't rain. My mother is (45) .......... really good cook and I (46) .......... going to help her make the food.",
+        "Afterwards, (47) .......... don't we watch a film? (48) .......... you bring a DVD with you as I haven't got many here?",
+        "John's coming (49) .......... bike and Sasha is getting a lift (50) .......... her father. I hope you'll be able to come too."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-11-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": [
+          "how",
+          "what"
+        ],
+        "explanation_vi": "Mẫu câu gợi ý thời gian: \"How / What about next Saturday evening?\".",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "have",
+        "explanation_vi": "\"We have a beautiful garden\": Nhà mình có một khu vườn đẹp.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "of",
+        "explanation_vi": "Cụm định lượng \"lots of trees\": rất nhiều cây xanh.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "if",
+        "explanation_vi": "Câu điều kiện: tổ chức tiệc nướng ngoài trời nếu trời không mưa (\"if it doesn't rain\").",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "a",
+        "explanation_vi": "Mạo từ \"a\" trước cụm danh từ số ít \"really good cook\" (một đầu bếp giỏi).",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "am",
+        "explanation_vi": "Tương lai gần \"I am going to help her\".",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "why",
+        "explanation_vi": "Mẫu câu rủ rê quen thuộc: \"Why don't we watch a film?\".",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": [
+          "can",
+          "could",
+          "will",
+          "would"
+        ],
+        "explanation_vi": "Câu nhờ mang theo đĩa DVD: \"Can / Could you bring a DVD with you...?\".",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "by",
+        "explanation_vi": "\"coming by bike\": tới bằng xe đạp.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-11-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "food",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": [
+          "from",
+          "with"
+        ],
+        "explanation_vi": "\"getting a lift from / with her father\": được bố cho đi nhờ xe.",
+        "source_page": 34,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7-ex-12",
+    "part": 7,
+    "partSubType": "7_cloze",
+    "title": "Bài 12 – Email Rosario gửi Melissa (Cảm ơn sau chuyến ở London)",
+    "instruction_vi": "Đọc bức thư/email và điền ĐÚNG 1 TỪ thích hợp vào mỗi chỗ trống từ (41) đến (50).",
+    "topic": "travel",
+    "source_page": 34,
+    "example": {
+      "prompt": "How are things (0) .......... London?",
+      "answerText": "in"
+    },
+    "passage": {
+      "headerMeta": {
+        "from": "Rosario",
+        "to": "Melissa"
+      },
+      "paragraphs": [
+        "Dear Melissa",
+        "How are things (0) [in] London? I had a great time staying with you. Thank you for looking after (41) .......... . You are (42) .......... great cook and your family were really kind to me. And my English is much better now (43) .......... it was before.",
+        "My flight home was fine – there were (44) .......... delays at all. It's good to be back, but I miss you all very (45) .......... !",
+        "(46) .......... you remember my friend Jenny? I think she came (47) .......... visit me at your house once (48) .......... twice. Well, she took some great photos (49) .......... us on our last day at the language school. I'm sending you one with this email. I hope you like (50) .......... ."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7-ex-12-q41",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "41",
+        "prompt": "Điền 1 từ vào chỗ trống (41)",
+        "answer": "me",
+        "explanation_vi": "\"Thank you for looking after me\": Cảm ơn bạn đã chăm sóc mình.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q42",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "42",
+        "prompt": "Điền 1 từ vào chỗ trống (42)",
+        "answer": "a",
+        "explanation_vi": "\"You are a great cook\": Bạn là một người nấu ăn tuyệt vời.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q43",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "43",
+        "prompt": "Điền 1 từ vào chỗ trống (43)",
+        "answer": "than",
+        "explanation_vi": "So sánh hơn \"much better now than it was before\".",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q44",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "44",
+        "prompt": "Điền 1 từ vào chỗ trống (44)",
+        "answer": "no",
+        "explanation_vi": "Cụm nhấn mạnh phủ định với danh từ số nhiều: \"there were no delays at all\" (không bị trễ chuyến chút nào).",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q45",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "45",
+        "prompt": "Điền 1 từ vào chỗ trống (45)",
+        "answer": "much",
+        "explanation_vi": "\"miss you all very much\": nhớ mọi người rất nhiều.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q46",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "46",
+        "prompt": "Điền 1 từ vào chỗ trống (46)",
+        "answer": "do",
+        "explanation_vi": "Câu hỏi hiện tại đơn: \"Do you remember my friend Jenny?\".",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q47",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "47",
+        "prompt": "Điền 1 từ vào chỗ trống (47)",
+        "answer": "to",
+        "explanation_vi": "\"came to visit me\": đã tới thăm mình.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q48",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "48",
+        "prompt": "Điền 1 từ vào chỗ trống (48)",
+        "answer": "or",
+        "explanation_vi": "Cụm thành ngữ \"once or twice\": một hoặc hai lần.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q49",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "49",
+        "prompt": "Điền 1 từ vào chỗ trống (49)",
+        "answer": "of",
+        "explanation_vi": "\"took some great photos of us\": chụp vài bức ảnh tuyệt đẹp của chúng mình.",
+        "source_page": 34,
+        "verified": false
+      },
+      {
+        "id": "p7-ex-12-q50",
+        "type": "open_cloze",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "50",
+        "prompt": "Điền 1 từ vào chỗ trống (50)",
+        "answer": "it",
+        "explanation_vi": "Tân ngữ số ít \"it\" thay cho bức ảnh (\"one\") gửi kèm email.",
+        "source_page": 34,
+        "verified": false
+      }
+    ]
+  }
+]

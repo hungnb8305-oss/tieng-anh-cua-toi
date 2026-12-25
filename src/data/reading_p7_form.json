@@ -1,0 +1,2407 @@
+[
+  {
+    "id": "p7f-ex-01",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 01 – Andy's Notes: Film Club with Sheila",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "shopping",
+    "source_page": 35,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "WALTON COLLEGE FILM CLUB",
+        "lines": [
+          "Every Tuesday 8 p.m. • In the DRAMA STUDIO",
+          "2 April: City Lights",
+          "9 April: The Last King",
+          "Tickets: Students £3.50 | Visitors £5.00"
+        ]
+      },
+      {
+        "kind": "note",
+        "from": "Sheila",
+        "to": "Andy",
+        "date": "2 April",
+        "lines": [
+          "Let's go to the Film Club next week. Can you get the tickets from the college office? Remember we pay the cheaper price. I must study at home for our exam on 8 April. Thanks!",
+          "See you next Tuesday in the Coffee Bar at 7.45, before it starts!"
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Andy's Notes – Film Club with Sheila",
+      "prefilledRows": [
+        {
+          "label": "Day:",
+          "value": "Tuesday"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-01-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "51",
+        "fieldLabel": "Date:",
+        "prompt": "Date:",
+        "answer": [
+          "9 April",
+          "9th April",
+          "April 9"
+        ],
+        "explanation_vi": "Ghi chú viết ngày 2 April rủ đi tuần sau (\"next week\") -> thứ Ba tuần sau là 9 April (8 April là ngày thi).",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-01-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "52",
+        "fieldLabel": "Name of film:",
+        "prompt": "Name of film:",
+        "answer": [
+          "The Last King"
+        ],
+        "explanation_vi": "Phim chiếu vào ngày 9 April là \"The Last King\".",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-01-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "53",
+        "fieldLabel": "Starting time:",
+        "prompt": "Starting time:",
+        "answer": [
+          "8 p.m.",
+          "8 pm",
+          "8.00 p.m.",
+          "8:00 pm",
+          "20.00",
+          "20:00"
+        ],
+        "explanation_vi": "Câu lạc bộ phim bắt đầu lúc 8 p.m. (7.45 là giờ hẹn gặp trước giờ chiếu).",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-01-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "54",
+        "fieldLabel": "Ticket price:",
+        "prefixUnit": "£",
+        "prompt": "Ticket price:",
+        "answer": [
+          "3.50",
+          "£3.50"
+        ],
+        "explanation_vi": "\"we pay the cheaper price\" (sinh viên trường) -> £3.50.",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-01-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "55",
+        "fieldLabel": "Meet Sheila in:",
+        "prompt": "Meet Sheila in:",
+        "answer": [
+          "Coffee Bar",
+          "the Coffee Bar"
+        ],
+        "explanation_vi": "\"See you next Tuesday in the Coffee Bar at 7.45\".",
+        "source_page": 35,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-02",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 02 – Trip to Hong Kong",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 35,
+    "sourceDocs": [
+      {
+        "kind": "email",
+        "from": "Cathy, Asia Travel",
+        "to": "Mrs Jones",
+        "lines": [
+          "Here is the latest information about your trip to Hong Kong.",
+          "You will fly from London Airport on 13th September at 10.15 a.m. Terminal 4 is closed so please go to Terminal 3 at 8 a.m.",
+          "You will get back to the UK a day earlier than we first said, on 19th September (not 20th) at 21.45. I have booked a taxi because the last airport bus goes at 21.30."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Trip to Hong Kong",
+      "prefilledRows": [
+        {
+          "label": "On:",
+          "value": "13th September"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-02-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Leave from:",
+        "suffixUnit": ", London Airport",
+        "prompt": "Leave from:",
+        "answer": [
+          "Terminal 3"
+        ],
+        "explanation_vi": "Nhà ga số 4 đóng cửa nên chuyển sang khởi hành từ Terminal 3.",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-02-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Be there at:",
+        "prompt": "Be there at:",
+        "answer": [
+          "8 a.m.",
+          "8 am",
+          "8.00 a.m.",
+          "8:00 am",
+          "08:00"
+        ],
+        "explanation_vi": "\"please go to Terminal 3 at 8 a.m.\" (10.15 a.m. là giờ máy bay cất cánh).",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-02-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Date of return flight:",
+        "prompt": "Date of return flight:",
+        "answer": [
+          "19th September",
+          "19 September",
+          "September 19"
+        ],
+        "explanation_vi": "Bay về sớm hơn 1 ngày: ngày 19 tháng 9 (không phải ngày 20).",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-02-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "UK arrival time:",
+        "prompt": "UK arrival time:",
+        "answer": [
+          "21.45",
+          "21:45",
+          "9.45 p.m.",
+          "9:45 pm"
+        ],
+        "explanation_vi": "Hạ cánh về tới Anh lúc 21.45.",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-02-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "Travel home from airport by:",
+        "prompt": "Travel home from airport by:",
+        "answer": [
+          "taxi"
+        ],
+        "explanation_vi": "Đã đặt sẵn taxi vì chuyến xe buýt sân bay cuối cùng chạy lúc 21.30.",
+        "source_page": 35,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-03",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 03 – Young People's Camp Application Form",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 35,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "Young People's Camp",
+        "lines": [
+          "3–9 August or 10–16 August • Ages 12–16",
+          "Activities: Horse-riding • Swimming • Sports",
+          "Write to: Mrs Smith, Sunnysands Campsite, Westsea"
+        ]
+      },
+      {
+        "kind": "letter",
+        "from": "Linda and Derek Drake (Crow Cottage, Bradley)",
+        "to": "Mrs Smith",
+        "lines": [
+          "We would like our daughter, Claire, to have a place at the camp at the beginning of August. She is thirteen years old. She likes swimming and playing the piano. Her best friend, Rosie Brown, wants to come to the camp, too."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "YOUNG PEOPLE'S CAMP APPLICATION FORM",
+      "prefilledRows": [
+        {
+          "label": "Name:",
+          "value": "Claire Drake"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-03-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Age next birthday:",
+        "prompt": "Age next birthday:",
+        "answer": [
+          "14",
+          "fourteen"
+        ],
+        "explanation_vi": "Hiện Claire 13 tuổi (\"thirteen years old\") -> tuổi vào sinh nhật tới (\"Age next birthday\") là 14!",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-03-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Address:",
+        "prompt": "Address:",
+        "answer": [
+          "Crow Cottage, Bradley",
+          "Crow Cottage Bradley"
+        ],
+        "explanation_vi": "Địa chỉ của gia đình Claire ở góc trên bức thư (Sunnysands Campsite là địa chỉ trại hè).",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-03-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Hobbies:",
+        "prompt": "Hobbies:",
+        "answer": [
+          "swimming and playing the piano",
+          "swimming, playing the piano",
+          "swimming and piano"
+        ],
+        "explanation_vi": "\"She likes swimming and playing the piano\".",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-03-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "Dates:",
+        "prompt": "Dates:",
+        "answer": [
+          "3–9 August",
+          "3-9 August",
+          "3 to 9 August"
+        ],
+        "explanation_vi": "Đầu tháng Tám (\"at the beginning of August\") ứng với đợt 3–9 August.",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-03-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "I would like to be in the same tent as:",
+        "prompt": "I would like to be in the same tent as:",
+        "answer": [
+          "Rosie Brown"
+        ],
+        "explanation_vi": "Bạn thân cùng tham gia trại hè là Rosie Brown.",
+        "source_page": 35,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-04",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 04 – University Student Rooms Application Form",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "places",
+    "source_page": 35,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "Can you help? – Student Rooms Needed",
+        "lines": [
+          "We need rooms for students (maximum 10 km from university).",
+          "Rooms needed from 30 September or 1 January.",
+          "Sam Byers, Student Rooms Officer, West Street, Newcastle"
+        ]
+      },
+      {
+        "kind": "letter",
+        "from": "Jane Forrest (3 Bridge Avenue, Newcastle)",
+        "to": "Mr Byers",
+        "lines": [
+          "My house is 8 km from the university and has four bedrooms and two bathrooms for students. I am out at work all day, so I can cook breakfast and dinner for them, but not lunch. My rooms are free at the beginning of next year."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "UNIVERSITY STUDENT ROOMS – Application Form",
+      "prefilledRows": [
+        {
+          "label": "Name:",
+          "value": "Jane Forrest"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-04-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "51",
+        "fieldLabel": "Address:",
+        "prompt": "Address:",
+        "answer": [
+          "3 Bridge Avenue, Newcastle",
+          "3 Bridge Avenue"
+        ],
+        "explanation_vi": "Địa chỉ nhà của bà Jane Forrest là 3 Bridge Avenue, Newcastle.",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-04-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "52",
+        "fieldLabel": "Number of student bedrooms:",
+        "prompt": "Number of student bedrooms:",
+        "answer": [
+          "4",
+          "four"
+        ],
+        "explanation_vi": "Nhà có 4 phòng ngủ cho sinh viên (\"four bedrooms\").",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-04-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "53",
+        "fieldLabel": "How far from University:",
+        "prompt": "How far from University:",
+        "answer": [
+          "8 km",
+          "8 kilometres",
+          "8 kilometers"
+        ],
+        "explanation_vi": "Nhà cách trường đại học 8 km (\"8 km from the university\").",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-04-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "54",
+        "fieldLabel": "Number of meals per day:",
+        "prompt": "Number of meals per day:",
+        "answer": [
+          "2",
+          "two"
+        ],
+        "explanation_vi": "Nấu bữa sáng và bữa tối (không nấu bữa trưa) = 2 bữa/ngày.",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-04-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "places",
+        "numberLabel": "55",
+        "fieldLabel": "Starting date:",
+        "prompt": "Starting date:",
+        "answer": [
+          "1 January",
+          "1st January",
+          "January 1"
+        ],
+        "explanation_vi": "Phòng trống vào đầu năm mới (\"beginning of next year\") -> khớp đợt 1 January trên thông báo.",
+        "source_page": 35,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-05",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 05 – International Language School Booking Form",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "people_jobs",
+    "source_page": 35,
+    "sourceDocs": [
+      {
+        "kind": "schedule",
+        "title": "Language Courses",
+        "lines": [
+          "French: Monday evening | German: Thursday evening",
+          "Portuguese: Tuesday afternoon | Spanish: Wednesday evening",
+          "Afternoon Classes: 2.30–4.30 p.m. | Evening Classes: 6.30–8.30 p.m."
+        ]
+      },
+      {
+        "kind": "letter",
+        "from": "Cheryl Harvey",
+        "to": "International Language School",
+        "lines": [
+          "I come from Australia and I teach French to businessmen. I want to start learning Portuguese because next year I am going to work in Brazil. I am free after 1 p.m. on Tuesdays and Thursdays. Can I book a place on one of your courses?"
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "International Language School – Course Booking Form",
+      "prefilledRows": [
+        {
+          "label": "Full name:",
+          "value": "Cheryl Harvey"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-05-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "51",
+        "fieldLabel": "Nationality:",
+        "prompt": "Nationality:",
+        "answer": [
+          "Australian"
+        ],
+        "explanation_vi": "Đến từ Australia (\"come from Australia\") -> Quốc tịch (Nationality) là Australian!",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-05-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "52",
+        "fieldLabel": "Occupation:",
+        "prompt": "Occupation:",
+        "answer": [
+          "teacher",
+          "French teacher"
+        ],
+        "explanation_vi": "Nghề nghiệp: giáo viên tiếng Pháp (\"I teach French\").",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-05-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "53",
+        "fieldLabel": "Name of course:",
+        "prompt": "Name of course:",
+        "answer": [
+          "Portuguese"
+        ],
+        "explanation_vi": "Muốn đăng ký học tiếng Bồ Đào Nha (\"start learning Portuguese\").",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-05-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "54",
+        "fieldLabel": "Day:",
+        "prompt": "Day:",
+        "answer": [
+          "Tuesday",
+          "Tuesdays"
+        ],
+        "explanation_vi": "Lớp Portuguese học vào chiều thứ Ba (Tuesday afternoon).",
+        "source_page": 35,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-05-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "55",
+        "fieldLabel": "Starting time:",
+        "prompt": "Starting time:",
+        "answer": [
+          "2.30 p.m.",
+          "2.30 pm",
+          "2:30 p.m.",
+          "2:30 pm",
+          "14:30"
+        ],
+        "explanation_vi": "Ca chiều (Afternoon Classes) bắt đầu lúc 2.30 p.m.",
+        "source_page": 35,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-06",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 06 – Hotel Registration Form (Toshi Ando)",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 36,
+    "sourceDocs": [
+      {
+        "kind": "letter",
+        "from": "Toshi (at Orange Hotel, Leeds)",
+        "to": "Joe",
+        "date": "Sunday 14 April",
+        "lines": [
+          "We like Oxford and I love my job there. We're renting a nice house at 23 Mount Road. We arrived in Leeds yesterday and will go back to Oxford tomorrow. I am here for a meeting and my wife, Keiko, has come too. She has a job as a teacher in Oxford. We will return to Japan next year."
+        ]
+      },
+      {
+        "kind": "notice",
+        "title": "Business Card – OXFORD WORLD COMPUTERS",
+        "lines": [
+          "Toshi Ando – Engineer",
+          "Date and place of birth: 12.03.76, Tokyo, Japan",
+          "Married, no children"
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "HOTEL REGISTRATION FORM",
+      "prefilledRows": [
+        {
+          "label": "Name:",
+          "value": "Toshi Ando"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-06-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "UK address:",
+        "prompt": "UK address:",
+        "answer": [
+          "23 Mount Road, Oxford",
+          "23 Mount Road"
+        ],
+        "explanation_vi": "Địa chỉ nhà đang thuê tại Anh: 23 Mount Road, Oxford.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-06-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Nationality:",
+        "prompt": "Nationality:",
+        "answer": [
+          "Japanese"
+        ],
+        "explanation_vi": "Sinh tại Tokyo, Japan -> Quốc tịch Japanese.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-06-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Occupation:",
+        "prompt": "Occupation:",
+        "answer": [
+          "engineer"
+        ],
+        "explanation_vi": "Trên danh thiếp của Toshi ghi nghề nghiệp là Engineer (còn teacher là nghề của vợ ông).",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-06-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "Name of wife/husband:",
+        "prompt": "Name of wife/husband:",
+        "answer": [
+          "Keiko",
+          "Keiko Ando"
+        ],
+        "explanation_vi": "\"my wife, Keiko\".",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-06-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "Leaving date:",
+        "prompt": "Leaving date:",
+        "answer": [
+          "15 April",
+          "15th April",
+          "Monday 15 April"
+        ],
+        "explanation_vi": "Thư viết Chủ nhật 14 April, ngày mai trả phòng về Oxford -> 15 April.",
+        "source_page": 36,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-07",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 07 – Luggage Report Form (Kevin Brown)",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 36,
+    "sourceDocs": [
+      {
+        "kind": "schedule",
+        "title": "Travel Information for Kevin Brown – Air America",
+        "lines": [
+          "14 May: Leave Boston 21.45 → Arrive Paris 22.05",
+          "21 May: Leave Paris 14.15 → Arrive Boston 18.25",
+          "Luggage: not more than 20 kilos"
+        ]
+      },
+      {
+        "kind": "letter",
+        "from": "Kevin Brown",
+        "to": "Air America, Boston Airport",
+        "date": "22 May",
+        "lines": [
+          "Yesterday I returned from Paris. When I got my suitcase back at the airport it was broken and there is black oil on my clothes. I should like some money for a new suitcase and some new clothes."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "LUGGAGE REPORT FORM",
+      "prefilledRows": [
+        {
+          "label": "Passenger's name:",
+          "value": "Kevin Brown"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-07-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Date of journey:",
+        "prompt": "Date of journey:",
+        "answer": [
+          "21 May",
+          "21st May",
+          "May 21"
+        ],
+        "explanation_vi": "Thư viết ngày 22 May nói hôm qua bay từ Paris về -> chuyến ngày 21 May.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-07-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Flying from:",
+        "prompt": "Flying from:",
+        "answer": [
+          "Paris"
+        ],
+        "explanation_vi": "Chuyến bay ngày 21 May khởi hành từ Paris về Boston.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-07-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Time flight arrived:",
+        "prompt": "Time flight arrived:",
+        "answer": [
+          "18.25",
+          "18:25",
+          "6.25 p.m.",
+          "6:25 pm"
+        ],
+        "explanation_vi": "Giờ hạ cánh xuống Boston ngày 21 May là 18.25.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-07-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "How much luggage did you have?",
+        "prompt": "How much luggage did you have?",
+        "answer": [
+          "1 suitcase",
+          "one suitcase",
+          "a suitcase"
+        ],
+        "explanation_vi": "Ông mang 1 chiếc va-li (\"my suitcase\"); lưu ý \"20 kilos\" trên vé là mức cân tối đa cho phép.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-07-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "What was in it?",
+        "prompt": "What was in it?",
+        "answer": [
+          "clothes",
+          "his clothes"
+        ],
+        "explanation_vi": "Bên trong va-li đựng quần áo (\"black oil on my clothes\").",
+        "source_page": 36,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-08",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 08 – Visa Application Form (Alice Silveiro)",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 36,
+    "sourceDocs": [
+      {
+        "kind": "email",
+        "from": "Alice Silveiro",
+        "to": "Churchill Language School, Oxford",
+        "lines": [
+          "I would like to study at your school. I work in the reception of a hotel in my home town, Sao Paulo, Brazil, and English is important for my job.",
+          "Where can I stay in Oxford? I shall spend two months in Britain."
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Churchill Language School, Oxford",
+        "to": "Alice Silveiro",
+        "lines": [
+          "We have six-week courses for people who want to study English. There is a house for students next to the school, in Park Road, at number 26. You will need a visa."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "VISA APPLICATION FORM",
+      "prefilledRows": [
+        {
+          "label": "Name:",
+          "value": "Alice Silveiro"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-08-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Nationality:",
+        "prompt": "Nationality:",
+        "answer": [
+          "Brazilian"
+        ],
+        "explanation_vi": "Quê ở Sao Paulo, Brazil -> Quốc tịch là Brazilian.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-08-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Job:",
+        "prompt": "Job:",
+        "answer": [
+          "hotel receptionist",
+          "receptionist"
+        ],
+        "explanation_vi": "Làm việc ở quầy lễ tân khách sạn (\"work in the reception of a hotel\").",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-08-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Address in Britain:",
+        "prompt": "Address in Britain:",
+        "answer": [
+          "26 Park Road, Oxford",
+          "26 Park Road"
+        ],
+        "explanation_vi": "Nhà cho học viên ở số 26 đường Park Road, Oxford.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-08-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "Why are you visiting Britain?",
+        "prompt": "Why are you visiting Britain?",
+        "answer": [
+          "to study English",
+          "study English",
+          "to learn English"
+        ],
+        "explanation_vi": "Mục đích sang Anh là để học tiếng Anh (\"to study English\").",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-08-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "How long will you stay?",
+        "prompt": "How long will you stay?",
+        "answer": [
+          "2 months",
+          "two months"
+        ],
+        "explanation_vi": "Alice sẽ ở lại Anh 2 tháng (\"spend two months in Britain\"; lưu ý 6 tuần là thời lượng khóa học).",
+        "source_page": 36,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-09",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 09 – Summer Job Application Form (Helen Becker)",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "people_jobs",
+    "source_page": 36,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "GRANTON UNIVERSITY STUDENT JOBS – AUGUST",
+        "lines": [
+          "Europe Computers: Cleaner, start next month.",
+          "Mill Farm: Fruit pickers, until end of this month.",
+          "Brown's Hotel: Receptionist needed now, for 4 weeks, must speak a foreign language."
+        ]
+      },
+      {
+        "kind": "note",
+        "from": "Helen",
+        "to": "J & S Becker (Mum and Dad)",
+        "lines": [
+          "My history course finishes on 28 July. I want to find a job for a month where I can practise my French and German and perhaps use a computer. I'll come back home to Canada in September."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "SUMMER JOB APPLICATION FORM",
+      "prefilledRows": [
+        {
+          "label": "Name:",
+          "value": "Helen Becker"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-09-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "51",
+        "fieldLabel": "Nationality:",
+        "prompt": "Nationality:",
+        "answer": [
+          "Canadian"
+        ],
+        "explanation_vi": "Về thăm nhà ở Canada (\"come back home to Canada\") -> Quốc tịch Canadian.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-09-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "52",
+        "fieldLabel": "University course:",
+        "prompt": "University course:",
+        "answer": [
+          "History"
+        ],
+        "explanation_vi": "Đang theo học ngành Lịch sử (\"My history course\").",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-09-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "53",
+        "fieldLabel": "Foreign languages:",
+        "prompt": "Foreign languages:",
+        "answer": [
+          "French and German",
+          "French, German"
+        ],
+        "explanation_vi": "Thực hành tiếng Pháp và tiếng Đức (\"French and German\").",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-09-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "54",
+        "fieldLabel": "Job wanted at:",
+        "prompt": "Job wanted at:",
+        "answer": [
+          "Brown's Hotel",
+          "Browns Hotel"
+        ],
+        "explanation_vi": "Chỉ có vị trí lễ tân tại Brown's Hotel mới yêu cầu ngoại ngữ và làm trong 4 tuần.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-09-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "55",
+        "fieldLabel": "Which month can you work?",
+        "prompt": "Which month can you work?",
+        "answer": [
+          "August"
+        ],
+        "explanation_vi": "Học xong ngày 28/7 và tháng 9 về Canada -> làm việc trong tháng Tám (August).",
+        "source_page": 36,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-10",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 10 – Garden Gate Flowers Order Form",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "family",
+    "source_page": 36,
+    "sourceDocs": [
+      {
+        "kind": "note",
+        "from": "Mother",
+        "to": "Stephen Jones",
+        "date": "21 August",
+        "lines": [
+          "Stephen! Remember it's your sister's birthday tomorrow. She'll be 16. Have you got her new address in York? She lives in Shirley Road now, at number 47."
+        ]
+      },
+      {
+        "kind": "note",
+        "from": "Stephen",
+        "to": "Mary Jones (Mum)",
+        "date": "21 August",
+        "lines": [
+          "Don't worry Mum! I won't forget Lulu's special day tomorrow! I'm getting her some flowers – Garden Gate Flowers will send them for £15 or £20. I'll choose the cheaper ones, of course, with a nice card saying 'Happy Birthday!'"
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Garden Gate Flowers – Flower Order Form",
+      "prefilledRows": [
+        {
+          "label": "From:",
+          "value": "Stephen Jones"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-10-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "51",
+        "fieldLabel": "To:",
+        "prompt": "To:",
+        "answer": [
+          "Lulu Jones",
+          "Lulu"
+        ],
+        "explanation_vi": "Người nhận hoa là em gái Lulu (Lulu Jones).",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-10-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "52",
+        "fieldLabel": "Date:",
+        "prompt": "Date:",
+        "answer": [
+          "22 August",
+          "22nd August",
+          "August 22"
+        ],
+        "explanation_vi": "Tin nhắn ngày 21 August nói sinh nhật vào ngày mai -> 22 August.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-10-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "53",
+        "fieldLabel": "Address:",
+        "prompt": "Address:",
+        "answer": [
+          "47 Shirley Road, York",
+          "47 Shirley Road"
+        ],
+        "explanation_vi": "Địa chỉ mới tại số 47 đường Shirley Road, thành phố York.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-10-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "54",
+        "fieldLabel": "Price:",
+        "prompt": "Price:",
+        "answer": [
+          "£15",
+          "15"
+        ],
+        "explanation_vi": "Stephen chọn bó hoa rẻ hơn trong hai mức £15 và £20 -> £15.",
+        "source_page": 36,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-10-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "family",
+        "numberLabel": "55",
+        "fieldLabel": "Message on card:",
+        "prompt": "Message on card:",
+        "answer": [
+          "Happy Birthday!",
+          "Happy Birthday"
+        ],
+        "explanation_vi": "Lời chúc ghi trên thiệp: 'Happy Birthday!'.",
+        "source_page": 36,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-11",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 11 – College Music Lessons Application Form",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "shopping",
+    "source_page": 37,
+    "sourceDocs": [
+      {
+        "kind": "letter",
+        "from": "Maria Gomez",
+        "to": "Mrs Bell",
+        "lines": [
+          "I would like to join your piano class. I can play some classical music, but now I'd like to learn to play modern music. I have English classes with Mr Smith every morning, but I am free in the afternoons."
+        ]
+      },
+      {
+        "kind": "schedule",
+        "title": "MUSIC LESSONS – Mrs Bell",
+        "lines": [
+          "Wednesday: 10 am Piano | 2 pm Guitar",
+          "Thursday: 9.30 am Guitar | 3.30 pm Piano"
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "College Music Lessons – Application Form",
+      "prefilledRows": [
+        {
+          "label": "Name:",
+          "value": "Maria Gomez"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-11-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "51",
+        "fieldLabel": "Teacher:",
+        "prompt": "Teacher:",
+        "answer": [
+          "Mrs Bell"
+        ],
+        "explanation_vi": "Giáo viên dạy nhạc là Mrs Bell (Mr Smith là giáo viên tiếng Anh).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-11-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "52",
+        "fieldLabel": "Musical instrument:",
+        "prompt": "Musical instrument:",
+        "answer": [
+          "piano"
+        ],
+        "explanation_vi": "Đăng ký học lớp đàn dương cầm (\"join your piano class\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-11-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "53",
+        "fieldLabel": "What kind of music do you want to learn?",
+        "prompt": "What kind of music do you want to learn?",
+        "answer": [
+          "modern",
+          "modern music"
+        ],
+        "explanation_vi": "Đã biết nhạc cổ điển, nay muốn học nhạc hiện đại (\"modern music\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-11-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "54",
+        "fieldLabel": "Day of class:",
+        "prompt": "Day of class:",
+        "answer": [
+          "Thursday",
+          "Thursdays"
+        ],
+        "explanation_vi": "Rảnh buổi chiều + học Piano -> chỉ có lớp chiều thứ Năm (Thursday 3.30 pm).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-11-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "55",
+        "fieldLabel": "Time of class:",
+        "prompt": "Time of class:",
+        "answer": [
+          "3.30 p.m.",
+          "3.30 pm",
+          "3:30 pm",
+          "15:30"
+        ],
+        "explanation_vi": "Lớp Piano chiều thứ Năm bắt đầu lúc 3.30 pm.",
+        "source_page": 37,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-12",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 12 – Lost Property Report Form (Jane Harvey)",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 37,
+    "sourceDocs": [
+      {
+        "kind": "letter",
+        "from": "Jane Harvey",
+        "to": "The Manager, North Line Trains, London",
+        "date": "16 March",
+        "lines": [
+          "On 14 March, I got on the 12.45 train to London at Manchester station. I had a suitcase and a handbag with me. When I got off the train at 14.50, I did not have my handbag.",
+          "Has anyone found it? Please phone me on 723419 or, after 6 p.m., on 796327."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "LOST PROPERTY REPORT FORM",
+      "prefilledRows": [
+        {
+          "label": "Name of passenger:",
+          "value": "Jane Harvey"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-12-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Travelling from:",
+        "prompt": "Travelling from:",
+        "answer": [
+          "Manchester",
+          "Manchester station"
+        ],
+        "explanation_vi": "Lên tàu đi London từ nhà ga Manchester (\"at Manchester station\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-12-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Date of journey:",
+        "prompt": "Date of journey:",
+        "answer": [
+          "14 March",
+          "14th March",
+          "March 14"
+        ],
+        "explanation_vi": "Chuyến đi diễn ra ngày 14 March (16 March là ngày viết thư báo mất đồ).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-12-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Time journey started:",
+        "prompt": "Time journey started:",
+        "answer": [
+          "12.45",
+          "12:45",
+          "12.45 p.m.",
+          "12:45 pm"
+        ],
+        "explanation_vi": "Chuyến tàu khởi hành lúc 12.45 (14.50 là giờ xuống tàu).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-12-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "What did you lose?",
+        "prompt": "What did you lose?",
+        "answer": [
+          "handbag",
+          "a handbag"
+        ],
+        "explanation_vi": "Bị thất lạc chiếc túi xách tay (\"did not have my handbag\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-12-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "Daytime phone number:",
+        "prompt": "Daytime phone number:",
+        "answer": [
+          "723419"
+        ],
+        "explanation_vi": "Số điện thoại ban ngày là 723419 (số 796327 dùng sau 6 giờ tối).",
+        "source_page": 37,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-13",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 13 – Anna's Notes: Cinema visit",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "shopping",
+    "source_page": 37,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "Cinemax Cinema (Monday 8 – Sunday 14 June)",
+        "lines": [
+          "BLUE JUICE: 4.30 pm | 7.15 pm | 8.30 pm",
+          "Moon Race: 3.45 pm | 8.45 pm",
+          "Tickets: £4.75 (£5.50 for films after 6 pm)"
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Jed",
+        "to": "Anna",
+        "lines": [
+          "Can you book our tickets? I'm working Friday evening but can go on Saturday. I don't want to see Blue Juice – I think the other film is better. Shall we go at the later time? Then we can eat before it starts. I'll wait for you in the café opposite at 7.30."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Anna's notes – Cinema visit",
+      "prefilledRows": [
+        {
+          "label": "Name of cinema:",
+          "value": "Cinemax"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-13-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "51",
+        "fieldLabel": "Name of film:",
+        "prompt": "Name of film:",
+        "answer": [
+          "Moon Race"
+        ],
+        "explanation_vi": "Jed không muốn xem Blue Juice mà chọn bộ phim còn lại -> Moon Race.",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-13-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "52",
+        "fieldLabel": "Day:",
+        "prompt": "Day:",
+        "answer": [
+          "Saturday"
+        ],
+        "explanation_vi": "Tối thứ Sáu bận làm việc nên đi vào thứ Bảy (Saturday).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-13-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "53",
+        "fieldLabel": "Start time:",
+        "suffixUnit": "p.m.",
+        "prompt": "Start time:",
+        "answer": [
+          "8.45",
+          "8:45"
+        ],
+        "explanation_vi": "Suất chiếu muộn hơn (\"at the later time\") của phim Moon Race là 8.45 pm.",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-13-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "54",
+        "fieldLabel": "Cost per person:",
+        "prefixUnit": "£",
+        "prompt": "Cost per person:",
+        "answer": [
+          "5.50",
+          "£5.50"
+        ],
+        "explanation_vi": "Phim chiếu sau 6 giờ tối có giá vé £5.50/người.",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-13-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "55",
+        "fieldLabel": "Place to meet Jed:",
+        "prompt": "Place to meet Jed:",
+        "answer": [
+          "café opposite",
+          "cafe opposite",
+          "the café opposite",
+          "café",
+          "cafe"
+        ],
+        "explanation_vi": "Đợi ở quán cà phê đối diện rạp (\"in the café opposite\").",
+        "source_page": 37,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-14",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 14 – Marco's Notes: Spring activities",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 37,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "CAMP BELLAMY – SPRING ACTIVITIES",
+        "lines": [
+          "Climbing (Ages 13–16): £60 | Sailing (Ages 17–19): £80",
+          "Times: 8.30 am or 2.30 pm",
+          "Courses begin: 14 April and 21 April"
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Connor",
+        "to": "Marco",
+        "lines": [
+          "I've booked us on the climbing course in the afternoon at Camp Bellamy because we're not old enough to go sailing.",
+          "I know you're on holiday until 15 April, so we will start on 21 April. You need to bring some food with you but we are given special shoes when we arrive."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Marco's notes – Spring activities",
+      "prefilledRows": [
+        {
+          "label": "Name of camp:",
+          "value": "Camp Bellamy"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-14-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Activity booked:",
+        "prompt": "Activity booked:",
+        "answer": [
+          "climbing"
+        ],
+        "explanation_vi": "Connor đã đặt khóa leo núi (\"booked us on the climbing course\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-14-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Start date:",
+        "prompt": "Start date:",
+        "answer": [
+          "21 April",
+          "21st April",
+          "April 21"
+        ],
+        "explanation_vi": "Bắt đầu vào đợt 21 April (vì Marco đi nghỉ tới 15 April).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-14-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Time:",
+        "prompt": "Time:",
+        "answer": [
+          "2.30 p.m.",
+          "2.30 pm",
+          "2:30 pm",
+          "14:30"
+        ],
+        "explanation_vi": "Khóa học buổi chiều (\"in the afternoon\") diễn ra lúc 2.30 pm.",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-14-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "Price per person:",
+        "prefixUnit": "£",
+        "prompt": "Price per person:",
+        "answer": [
+          "60",
+          "£60"
+        ],
+        "explanation_vi": "Học phí khóa Climbing là £60/người.",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-14-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "Take:",
+        "prompt": "Take:",
+        "answer": [
+          "food",
+          "some food"
+        ],
+        "explanation_vi": "Cần tự mang theo đồ ăn (\"bring some food\"; giày chuyên dụng được phát khi tới nơi).",
+        "source_page": 37,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-15",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 15 – Joan's Notes: Weekend Job at Forest Café",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "people_jobs",
+    "source_page": 37,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "STUDENTS WANTED",
+        "lines": [
+          "For weekend work – up to £24 per day",
+          "Forest Café, telephone: 357550"
+        ]
+      },
+      {
+        "kind": "note",
+        "from": "Karen",
+        "to": "Joan",
+        "lines": [
+          "Joan – I've seen a job for you. The Forest Café needs a waitress. It's six hours' work on Saturday evening, starting at 7 pm. They pay £4 an hour. They need a cleaner too, for 3 hours on Sunday. But it's only £3.50 per hour and you won't like the work. Phone the manager on Monday at the café – or phone me on 354120 for more information."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Joan's Notes",
+      "prefilledRows": [
+        {
+          "label": "Work at:",
+          "value": "Forest Café"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-15-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "51",
+        "fieldLabel": "Job:",
+        "prompt": "Job:",
+        "answer": [
+          "waitress"
+        ],
+        "explanation_vi": "Công việc phù hợp với Joan là nhân viên phục vụ bàn nữ (\"waitress\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-15-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "52",
+        "fieldLabel": "Day:",
+        "prompt": "Day:",
+        "answer": [
+          "Saturday",
+          "Saturday evening"
+        ],
+        "explanation_vi": "Làm ca tối thứ Bảy (\"on Saturday evening\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-15-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "53",
+        "fieldLabel": "Number of hours:",
+        "prompt": "Number of hours:",
+        "answer": [
+          "6",
+          "six",
+          "6 hours"
+        ],
+        "explanation_vi": "Làm việc 6 tiếng (\"six hours' work\").",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-15-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "54",
+        "fieldLabel": "Manager's phone no:",
+        "prompt": "Manager's phone no:",
+        "answer": [
+          "357550"
+        ],
+        "explanation_vi": "Gọi cho quản lý tại số máy của quán Forest Café là 357550 (354120 là số của Karen).",
+        "source_page": 37,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-15-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "55",
+        "fieldLabel": "Money per hour:",
+        "prompt": "Money per hour:",
+        "answer": [
+          "£4",
+          "4",
+          "£4.00"
+        ],
+        "explanation_vi": "Mức lương phục vụ bàn là £4 một giờ.",
+        "source_page": 37,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-16",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 16 – David's Notes: Shopping Trip",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "shopping",
+    "source_page": 38,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "CRESSWELL'S DEPARTMENT STORE",
+        "lines": [
+          "London, Manchester, Edinburgh",
+          "SALE: 5 – 10 January",
+          "Computers £550 – were £850!"
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Robert",
+        "to": "David",
+        "lines": [
+          "I know you wanted to buy a computer so let's go to Cresswell's on the first day of the sale. Computers are £300 cheaper at the moment. There's a train to London at 7.10 a.m. Wait for me at the bus stop at 6.30 a.m. and we'll walk to the station together."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "David's Notes – Shopping Trip",
+      "prefilledRows": [
+        {
+          "label": "Name of shop:",
+          "value": "Cresswell's"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-16-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "51",
+        "fieldLabel": "In which city:",
+        "prompt": "In which city:",
+        "answer": [
+          "London"
+        ],
+        "explanation_vi": "Hai bạn bắt tàu đi tới chi nhánh ở London (\"train to London\").",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-16-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "52",
+        "fieldLabel": "Date of trip:",
+        "prompt": "Date of trip:",
+        "answer": [
+          "5 January",
+          "5th January",
+          "January 5"
+        ],
+        "explanation_vi": "Đi vào ngày đầu tiên của đợt giảm giá (\"first day of the sale\") -> 5 January.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-16-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "53",
+        "fieldLabel": "Where to meet Robert:",
+        "prompt": "Where to meet Robert:",
+        "answer": [
+          "bus stop",
+          "the bus stop",
+          "at the bus stop"
+        ],
+        "explanation_vi": "Đợi nhau ở trạm xe buýt lúc 6.30 sáng rồi đi bộ ra ga tàu.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-16-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "54",
+        "fieldLabel": "Train leaves at:",
+        "suffixUnit": "a.m.",
+        "prompt": "Train leaves at:",
+        "answer": [
+          "7.10",
+          "7:10"
+        ],
+        "explanation_vi": "Tàu đi London khởi hành lúc 7.10 a.m.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-16-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "55",
+        "fieldLabel": "Cost of computer:",
+        "prefixUnit": "£",
+        "prompt": "Cost of computer:",
+        "answer": [
+          "550",
+          "£550"
+        ],
+        "explanation_vi": "Giá máy tính sau khi giảm £300 còn £550.",
+        "source_page": 38,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-17",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 17 – Hannah's Notes: Football Practice",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "people_jobs",
+    "source_page": 38,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "SOUTHSIDE FOOTBALL TEAM",
+        "lines": [
+          "Weekly practice starts Wednesday, 7 May.",
+          "11 – 14 years: Wednesday, 3 p.m.",
+          "15 – 17 years: Friday, 4 p.m.",
+          "Parents should wait for children in the car park.",
+          "First match at City College 20 May. Call Sue Harris on 977886 for other dates."
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Hannah Jones",
+        "to": "Miss Harris",
+        "lines": [
+          "I am 13 and I want to join the football team. I am on holiday until 9 May so I will come on 14 May. My phone number is 886655."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "HANNAH'S NOTES – FOOTBALL PRACTICE",
+      "prefilledRows": [
+        {
+          "label": "Name of team:",
+          "value": "Southside"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-17-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "51",
+        "fieldLabel": "Phone no. for more information:",
+        "prompt": "Phone no. for more information:",
+        "answer": [
+          "977886"
+        ],
+        "explanation_vi": "Số điện thoại liên hệ hỏi thông tin của cô Sue Harris là 977886 (886655 là số của Hannah).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-17-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "52",
+        "fieldLabel": "My practice day:",
+        "prompt": "My practice day:",
+        "answer": [
+          "Wednesday",
+          "Wednesdays"
+        ],
+        "explanation_vi": "Hannah 13 tuổi (thuộc nhóm 11–14 tuổi) -> tập vào thứ Tư (Wednesday).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-17-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "53",
+        "fieldLabel": "My start date:",
+        "prompt": "My start date:",
+        "answer": [
+          "14 May",
+          "14th May",
+          "May 14"
+        ],
+        "explanation_vi": "Hannah bận đi nghỉ tới 9 May nên buổi đầu đi tập là 14 May.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-17-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "54",
+        "fieldLabel": "Time:",
+        "suffixUnit": "p.m.",
+        "prompt": "Time:",
+        "answer": [
+          "3",
+          "3.00",
+          "3:00"
+        ],
+        "explanation_vi": "Nhóm 11–14 tuổi tập lúc 3 p.m.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-17-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "55",
+        "fieldLabel": "Place to meet Dad:",
+        "prompt": "Place to meet Dad:",
+        "answer": [
+          "car park",
+          "the car park",
+          "in the car park"
+        ],
+        "explanation_vi": "Phụ huynh đợi đón con tại bãi đỗ xe (\"in the car park\").",
+        "source_page": 38,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-18",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 18 – School Trip Booking Form (Suzanna Taylor)",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "travel",
+    "source_page": 38,
+    "sourceDocs": [
+      {
+        "kind": "letter",
+        "from": "Lois Jones",
+        "to": "Mr Taylor",
+        "date": "8 December",
+        "lines": [
+          "On 6th January there is a trip for classes 3A and 4A to Blackfort Castle or Walton Zoo. The cost is only £10 – last year it was £15!",
+          "We could go by train or by bus. Please tell us which you prefer by 15th December."
+        ]
+      },
+      {
+        "kind": "note",
+        "from": "Suzanna",
+        "to": "Dad",
+        "lines": [
+          "Please fill in my form. I don't want to visit a castle, but the zoo sounds great. Remember, I'm not in 3A now! I don't want to travel by bus – it takes too long!"
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "School Trip Booking Form",
+      "prefilledRows": [
+        {
+          "label": "Student's name:",
+          "value": "Suzanna Taylor"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-18-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "51",
+        "fieldLabel": "Class:",
+        "prompt": "Class:",
+        "answer": [
+          "4A"
+        ],
+        "explanation_vi": "Chuyến đi dành cho lớp 3A và 4A; Suzanna nhắc bố \"Con không còn học lớp 3A nữa!\" -> lớp 4A.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-18-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "52",
+        "fieldLabel": "Trip to:",
+        "prompt": "Trip to:",
+        "answer": [
+          "Walton Zoo"
+        ],
+        "explanation_vi": "Không muốn thăm lâu đài mà thích sở thú -> Walton Zoo.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-18-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "53",
+        "fieldLabel": "Travel by:",
+        "prompt": "Travel by:",
+        "answer": [
+          "train"
+        ],
+        "explanation_vi": "Không muốn đi xe buýt vì quá lâu -> chọn đi bằng tàu hỏa (train).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-18-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "54",
+        "fieldLabel": "Date of trip:",
+        "prompt": "Date of trip:",
+        "answer": [
+          "6th January",
+          "6 January",
+          "January 6"
+        ],
+        "explanation_vi": "Chuyến tham quan diễn ra ngày 6th January (15th December là hạn chót nộp phiếu).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-18-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "travel",
+        "numberLabel": "55",
+        "fieldLabel": "Cost:",
+        "prefixUnit": "£",
+        "prompt": "Cost:",
+        "answer": [
+          "10",
+          "£10"
+        ],
+        "explanation_vi": "Chi phí năm nay là £10 (năm ngoái mới là £15).",
+        "source_page": 38,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-19",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 19 – Sophie's Notes: Trip to bookshop",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "shopping",
+    "source_page": 38,
+    "sourceDocs": [
+      {
+        "kind": "notice",
+        "title": "Hill's bookshop – Just arrived!",
+        "lines": [
+          "'Better Photos', by David Fox, writer of last year's best-selling book 'Learn Photography'",
+          "Usual price – £15.00 | Buy here for £12.50",
+          "'This book's great!' – said fashion photographer Jonny Clarke."
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Ben",
+        "to": "Sophie",
+        "lines": [
+          "My mum wants David Fox's latest book for her birthday. Can you get it from the bookshop near you because it's cheaper there? Her birthday's on June 11, so I need it on June 10 please. If there's a problem, call me at the office on 786 861. My new mobile number is 07920 3449."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Sophie's Notes – Trip to bookshop",
+      "prefilledRows": [
+        {
+          "label": "Name of bookshop:",
+          "value": "Hill's bookshop"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-19-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "51",
+        "fieldLabel": "Name of book to buy:",
+        "prompt": "Name of book to buy:",
+        "answer": [
+          "Better Photos"
+        ],
+        "explanation_vi": "Cuốn sách mới nhất (\"latest book\") của David Fox là \"Better Photos\" (\"Learn Photography\" là sách năm ngoái).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-19-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "52",
+        "fieldLabel": "Price I'll pay:",
+        "prefixUnit": "£",
+        "prompt": "Price I'll pay:",
+        "answer": [
+          "12.50",
+          "£12.50"
+        ],
+        "explanation_vi": "Giá ưu đãi tại hiệu sách Hill là £12.50.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-19-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "53",
+        "fieldLabel": "Writer of book:",
+        "prompt": "Writer of book:",
+        "answer": [
+          "David Fox"
+        ],
+        "explanation_vi": "Tác giả sách là David Fox (Jonny Clarke chỉ là người nhận xét khen cuốn sách).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-19-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "54",
+        "fieldLabel": "Ben's work number:",
+        "prompt": "Ben's work number:",
+        "answer": [
+          "786 861",
+          "786861"
+        ],
+        "explanation_vi": "Số điện thoại cơ quan (\"at the office\") của Ben là 786 861.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-19-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "shopping",
+        "numberLabel": "55",
+        "fieldLabel": "Date Ben wants the book:",
+        "prompt": "Date Ben wants the book:",
+        "answer": [
+          "June 10",
+          "10 June",
+          "10th June",
+          "June 10th"
+        ],
+        "explanation_vi": "Sinh nhật mẹ ngày 11/6 nên Ben cần nhận sách vào ngày 10/6 (\"need it on June 10\").",
+        "source_page": 38,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p7f-ex-20",
+    "part": 7,
+    "partSubType": "7_form",
+    "title": "Form 20 – Paulo's Notes: Swimming Course",
+    "instruction_vi": "Đọc kỹ thông báo/quảng cáo và bức thư/tin nhắn, sau đó điền thông tin chính xác vào các ô từ (51) đến (55) trên biểu mẫu.",
+    "topic": "people_jobs",
+    "source_page": 38,
+    "sourceDocs": [
+      {
+        "kind": "schedule",
+        "title": "Liston Sports Centre – After-school swimming lessons",
+        "lines": [
+          "4 p.m. to 5 p.m. daily",
+          "Tom is teaching the over 18s this term so Julie is teaching these classes:",
+          "Level 1: Monday | Level 2: Tuesday | Level 3: Wednesday | Level 4: Thursday | Level 5: Friday",
+          "Prices: Ages 11–14: £65 | Ages 15–18: £85"
+        ]
+      },
+      {
+        "kind": "email",
+        "from": "Suli",
+        "to": "Paulo",
+        "lines": [
+          "Thanks for booking our swimming lessons! We were level 3 last term so we'll be level 4 now, and we've both turned 15, which means it's a bit more expensive. Don't forget Lena can't come this time, so there'll be two of us instead of three."
+        ]
+      }
+    ],
+    "formMeta": {
+      "formTitle": "Paulo's Notes – Swimming Course",
+      "prefilledRows": [
+        {
+          "label": "Place:",
+          "value": "Liston Sports Centre"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "p7f-ex-20-q51",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "51",
+        "fieldLabel": "Time lesson starts:",
+        "suffixUnit": "p.m.",
+        "prompt": "Time lesson starts:",
+        "answer": [
+          "4",
+          "4.00",
+          "4:00"
+        ],
+        "explanation_vi": "Lớp bơi sau giờ học bắt đầu lúc 4 p.m. hằng ngày.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-20-q52",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "52",
+        "fieldLabel": "Price:",
+        "prefixUnit": "£",
+        "prompt": "Price:",
+        "answer": [
+          "85",
+          "£85"
+        ],
+        "explanation_vi": "Cả hai vừa bước sang tuổi 15 -> thuộc khung giá Ages 15–18 là £85.",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-20-q53",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "53",
+        "fieldLabel": "Day:",
+        "prompt": "Day:",
+        "answer": [
+          "Thursday",
+          "Thursdays"
+        ],
+        "explanation_vi": "Học kỳ này lên Level 4 -> học vào thứ Năm (Thursday).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-20-q54",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "54",
+        "fieldLabel": "Name of our teacher:",
+        "prompt": "Name of our teacher:",
+        "answer": [
+          "Julie"
+        ],
+        "explanation_vi": "Julie dạy các lớp lứa tuổi 11–18 (còn Tom dạy người trên 18 tuổi).",
+        "source_page": 38,
+        "verified": false
+      },
+      {
+        "id": "p7f-ex-20-q55",
+        "type": "form_fill",
+        "part": 7,
+        "topic": "people_jobs",
+        "numberLabel": "55",
+        "fieldLabel": "Number of people:",
+        "prompt": "Number of people:",
+        "answer": [
+          "2",
+          "two"
+        ],
+        "explanation_vi": "Lena không tham gia được nên chỉ có 2 người (\"two of us instead of three\").",
+        "source_page": 38,
+        "verified": false
+      }
+    ]
+  }
+]

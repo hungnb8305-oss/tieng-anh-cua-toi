@@ -1,0 +1,1980 @@
+[
+  {
+    "id": "p3a-test-01",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 01",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "shopping",
+    "source_page": 9,
+    "example": {
+      "prompt": "0. How old are you?",
+      "answerText": "A. Fourteen."
+    },
+    "questions": [
+      {
+        "id": "p3a-test-01-q1",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "Would you like to go to the cinema?",
+        "options": [
+          {
+            "id": "A",
+            "text": "What's on?"
+          },
+          {
+            "id": "B",
+            "text": "Sometimes, with my friends."
+          },
+          {
+            "id": "C",
+            "text": "Do you think so?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Khi được rủ đi xem phim, hỏi lại \"What's on?\" (Rạp đang chiếu phim gì vậy?).",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-01-q2",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "Have you got another pencil?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Whose is it?"
+          },
+          {
+            "id": "B",
+            "text": "I haven't written anything."
+          },
+          {
+            "id": "C",
+            "text": "I'm afraid not."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"I'm afraid not\": Mình e là không còn chiếc nào khác.",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-01-q3",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "What's the new student like?",
+        "options": [
+          {
+            "id": "A",
+            "text": "She's very friendly."
+          },
+          {
+            "id": "B",
+            "text": "Listening to music."
+          },
+          {
+            "id": "C",
+            "text": "I hope so."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"What's sb like?\" hỏi về tính cách/đặc điểm -> \"Cô ấy rất thân thiện.\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-01-q4",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "I can't open the window.",
+        "options": [
+          {
+            "id": "A",
+            "text": "I think so."
+          },
+          {
+            "id": "B",
+            "text": "I'll help you."
+          },
+          {
+            "id": "C",
+            "text": "It isn't open."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đề nghị giúp đỡ khi người khác không mở được cửa sổ: \"Để mình giúp bạn.\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-01-q5",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "I like playing tennis at the weekend.",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'm busy on Saturday."
+          },
+          {
+            "id": "B",
+            "text": "So do I."
+          },
+          {
+            "id": "C",
+            "text": "Not very often."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đồng tình với câu khẳng định ở hiện tại đơn: \"So do I\" (Mình cũng thích vậy).",
+        "source_page": 9,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-02",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 02",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "shopping",
+    "source_page": 9,
+    "questions": [
+      {
+        "id": "p3a-test-02-q11",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "11",
+        "prompt": "Hello. This is 245-6780.",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'll call again later."
+          },
+          {
+            "id": "B",
+            "text": "Thank you for your help."
+          },
+          {
+            "id": "C",
+            "text": "I'd like to speak to John, please."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Giao tiếp khi gọi điện thoại tới một số máy: \"Xin cho tôi nói chuyện với John.\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-02-q12",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "12",
+        "prompt": "I'm going to have a party on Saturday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Who will come?"
+          },
+          {
+            "id": "B",
+            "text": "Where to?"
+          },
+          {
+            "id": "C",
+            "text": "How often is it?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hỏi thông tin tự nhiên về bữa tiệc sắp mở: \"Những ai sẽ đến dự vậy?\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-02-q13",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "13",
+        "prompt": "What do I do at the traffic lights?",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right."
+          },
+          {
+            "id": "B",
+            "text": "Turn left."
+          },
+          {
+            "id": "C",
+            "text": "You can't."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Chỉ dẫn đường đi tại đèn giao thông: \"Rẽ trái (Turn left).\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-02-q14",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "14",
+        "prompt": "I'll take these grapes, please.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Can I help you?"
+          },
+          {
+            "id": "B",
+            "text": "They're over there."
+          },
+          {
+            "id": "C",
+            "text": "Would you like a bag?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Khách chốt mua nho -> người bán hỏi \"Bạn có cần túi đựng không?\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-02-q15",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "15",
+        "prompt": "What colour will you paint the room?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I hope it was right."
+          },
+          {
+            "id": "B",
+            "text": "We can't decide."
+          },
+          {
+            "id": "C",
+            "text": "It wasn't very difficult."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Hỏi dự định tương lai (will) -> \"Tụi mình vẫn chưa quyết định được màu nào.\"",
+        "source_page": 9,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-03",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 03",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "shopping",
+    "source_page": 9,
+    "questions": [
+      {
+        "id": "p3a-test-03-q11",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "11",
+        "prompt": "Please answer the phone.",
+        "options": [
+          {
+            "id": "A",
+            "text": "How are you?"
+          },
+          {
+            "id": "B",
+            "text": "Why can't you?"
+          },
+          {
+            "id": "C",
+            "text": "When did he call?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Khi được nhờ nghe điện thoại hộ, hỏi lại \"Sao bạn không nghe được?\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-03-q12",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "12",
+        "prompt": "Would you prefer lemonade or orange juice?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Have you got anything else?"
+          },
+          {
+            "id": "B",
+            "text": "If you like."
+          },
+          {
+            "id": "C",
+            "text": "Are you sure about that?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hỏi xem có lựa chọn đồ uống nào khác ngoài 2 món trên không.",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-03-q13",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "13",
+        "prompt": "The 9.15 train's late again.",
+        "options": [
+          {
+            "id": "A",
+            "text": "It was never there."
+          },
+          {
+            "id": "B",
+            "text": "It often is."
+          },
+          {
+            "id": "C",
+            "text": "Will it ever be?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"It often is [late]\": Chuyến tàu đó thường xuyên bị trễ mà.",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-03-q14",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "14",
+        "prompt": "Can you help me with my homework?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I don't understand it."
+          },
+          {
+            "id": "B",
+            "text": "It's not ready."
+          },
+          {
+            "id": "C",
+            "text": "I can't help it."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Bài đó mình cũng không hiểu\" (lưu ý \"I can't help it\" nghĩa là không kiềm chế được, không dùng để từ chối giúp đỡ).",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-03-q15",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "15",
+        "prompt": "I thought the play was very boring.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Yes, I'd like to."
+          },
+          {
+            "id": "B",
+            "text": "Which did you think?"
+          },
+          {
+            "id": "C",
+            "text": "I enjoyed it."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Nêu cảm nhận trái ngược về vở kịch vừa xem: \"Mình lại thấy thích nó.\"",
+        "source_page": 9,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-04",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 04",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "clothes",
+    "source_page": 9,
+    "questions": [
+      {
+        "id": "p3a-test-04-q11",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "11",
+        "prompt": "Which shirt do you prefer?",
+        "options": [
+          {
+            "id": "A",
+            "text": "They're both great."
+          },
+          {
+            "id": "B",
+            "text": "Not so much."
+          },
+          {
+            "id": "C",
+            "text": "It's too big."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "So sánh lựa chọn giữa 2 chiếc áo -> \"Cả hai chiếc đều đẹp.\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-04-q12",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "12",
+        "prompt": "David isn't very well.",
+        "options": [
+          {
+            "id": "A",
+            "text": "What's the matter with him?"
+          },
+          {
+            "id": "B",
+            "text": "How long does he take?"
+          },
+          {
+            "id": "C",
+            "text": "Why did he do it?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Nghe tin ai không khỏe -> hỏi thăm \"Cậu ấy bị làm sao vậy?\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-04-q13",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "13",
+        "prompt": "How do you know my sister?",
+        "options": [
+          {
+            "id": "A",
+            "text": "We'll meet outside the cinema."
+          },
+          {
+            "id": "B",
+            "text": "We're in the same class."
+          },
+          {
+            "id": "C",
+            "text": "She's got blue eyes."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Giải thích lý do quen biết: \"Tụi mình học cùng lớp.\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-04-q14",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "14",
+        "prompt": "I hope Andrew will get here soon.",
+        "options": [
+          {
+            "id": "A",
+            "text": "I hope he hasn't."
+          },
+          {
+            "id": "B",
+            "text": "He usually gets it."
+          },
+          {
+            "id": "C",
+            "text": "I'm sure he will."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Trấn an người nói: \"Mình chắc chắn cậu ấy sẽ tới sớm thôi (I'm sure he will).\"",
+        "source_page": 9,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-04-q15",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "15",
+        "prompt": "Who phoned me?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's Anne speaking."
+          },
+          {
+            "id": "B",
+            "text": "Sorry, I forgot to ask."
+          },
+          {
+            "id": "C",
+            "text": "I don't know your name."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Nghe điện thoại hộ nhưng quên hỏi tên người gọi: \"Xin lỗi, mình quên hỏi mất.\"",
+        "source_page": 9,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-05",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 05",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "family",
+    "source_page": 10,
+    "questions": [
+      {
+        "id": "p3a-test-05-q11",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "11",
+        "prompt": "Are you going to get up soon?",
+        "options": [
+          {
+            "id": "A",
+            "text": "In a minute."
+          },
+          {
+            "id": "B",
+            "text": "Not long."
+          },
+          {
+            "id": "C",
+            "text": "For ever."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"In a minute\": Mình dậy ngay trong một lát nữa thôi.",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-05-q12",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "12",
+        "prompt": "My aunt is going to stay with me.",
+        "options": [
+          {
+            "id": "A",
+            "text": "How do you do?"
+          },
+          {
+            "id": "B",
+            "text": "How long for?"
+          },
+          {
+            "id": "C",
+            "text": "How was it?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"How long for?\": Bà ấy dự định ở lại trong bao lâu?",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-05-q13",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "13",
+        "prompt": "Did you understand what she was saying?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's not enough."
+          },
+          {
+            "id": "B",
+            "text": "I'm sure she wasn't."
+          },
+          {
+            "id": "C",
+            "text": "Not really."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"Not really\": Không hiểu rõ lắm.",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-05-q14",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "14",
+        "prompt": "Nice to meet you, Suzanna.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Yes, and you."
+          },
+          {
+            "id": "B",
+            "text": "Yes, I have."
+          },
+          {
+            "id": "C",
+            "text": "I think so."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đáp lại lời chào làm quen: \"Vâng, tôi cũng rất vui được gặp bạn (and [nice to meet] you).\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-05-q15",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "15",
+        "prompt": "Are you free this Tuesday?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I can be, if it's important."
+          },
+          {
+            "id": "B",
+            "text": "Sorry I'm late."
+          },
+          {
+            "id": "C",
+            "text": "Not very often."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Mình có thể thu xếp rảnh được, nếu có việc quan trọng.\"",
+        "source_page": 10,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-06",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 06",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "shopping",
+    "source_page": 10,
+    "questions": [
+      {
+        "id": "p3a-test-06-q11",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "11",
+        "prompt": "Can I help you?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Not at all."
+          },
+          {
+            "id": "B",
+            "text": "You're welcome."
+          },
+          {
+            "id": "C",
+            "text": "Yes, can I pay for this here?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Nhân viên hỏi cần giúp gì không -> Khách đáp: \"Vâng, tôi thanh toán món này ở quầy này được không?\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-06-q12",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "12",
+        "prompt": "Are you ready?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I agree."
+          },
+          {
+            "id": "B",
+            "text": "Not yet!"
+          },
+          {
+            "id": "C",
+            "text": "Here it is!"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Not yet!\": Vẫn chưa sẵn sàng!",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-06-q13",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "13",
+        "prompt": "Where's the bus stop?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's over there."
+          },
+          {
+            "id": "B",
+            "text": "Nowhere."
+          },
+          {
+            "id": "C",
+            "text": "I don't mind."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Chỉ vị trí trạm xe buýt: \"Nó ở ngay đằng kia.\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-06-q14",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "14",
+        "prompt": "It's hot in here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's fine."
+          },
+          {
+            "id": "B",
+            "text": "Yes, isn't it?"
+          },
+          {
+            "id": "C",
+            "text": "Let's open it."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Yes, isn't it?\": Ừ, nóng thật nhỉ?",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-06-q15",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "15",
+        "prompt": "That'll be £3.98, please.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Here you are."
+          },
+          {
+            "id": "B",
+            "text": "I'm afraid I can't."
+          },
+          {
+            "id": "C",
+            "text": "That's nice."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đưa tiền thanh toán cho thu ngân: \"Của bạn đây (Here you are).\"",
+        "source_page": 10,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-07",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 07",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "travel",
+    "source_page": 10,
+    "questions": [
+      {
+        "id": "p3a-test-07-q16",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "16",
+        "prompt": "Would you check Sam's homework?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Can I do it later?"
+          },
+          {
+            "id": "B",
+            "text": "When did it finish?"
+          },
+          {
+            "id": "C",
+            "text": "He's wrong."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Xin khất lại việc kiểm tra bài tập: \"Lát nữa mình làm được không?\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-07-q17",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "17",
+        "prompt": "What time did the bus arrive?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's 3 o'clock."
+          },
+          {
+            "id": "B",
+            "text": "About 20 minutes ago."
+          },
+          {
+            "id": "C",
+            "text": "For half an hour."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Câu hỏi quá khứ đơn (did... arrive) -> \"Khoảng 20 phút trước.\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-07-q18",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "18",
+        "prompt": "Dan's got a new bicycle, hasn't he?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's his brother's."
+          },
+          {
+            "id": "B",
+            "text": "He's a good driver."
+          },
+          {
+            "id": "C",
+            "text": "It's too old."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đính chính thông tin: \"Chiếc xe đó là của anh trai cậu ấy đấy.\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-07-q19",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "19",
+        "prompt": "I'd like to try on these shoes, please.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Would you like them?"
+          },
+          {
+            "id": "B",
+            "text": "What colour are they?"
+          },
+          {
+            "id": "C",
+            "text": "Are they the right size?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Khách muốn thử giày -> Nhân viên hỏi \"Đôi đó có đúng cỡ của bạn không?\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-07-q20",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "20",
+        "prompt": "Here's my ticket.",
+        "options": [
+          {
+            "id": "A",
+            "text": "How much does it cost?"
+          },
+          {
+            "id": "B",
+            "text": "Can I see your passport too?"
+          },
+          {
+            "id": "C",
+            "text": "Where do you go?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Nhân viên kiểm tra vé và hỏi xem thêm hộ chiếu.",
+        "source_page": 10,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-08",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 08",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "weather",
+    "source_page": 10,
+    "questions": [
+      {
+        "id": "p3a-test-08-q16",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "16",
+        "prompt": "Have you got any free time later?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's almost ten o'clock."
+          },
+          {
+            "id": "B",
+            "text": "Sorry, I'm busy all day."
+          },
+          {
+            "id": "C",
+            "text": "You'll be late."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Từ chối vì bận suốt cả ngày: \"Sorry, I'm busy all day.\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-08-q17",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "17",
+        "prompt": "Why not come to the pool with me?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I haven't got one."
+          },
+          {
+            "id": "B",
+            "text": "Twenty minutes ago."
+          },
+          {
+            "id": "C",
+            "text": "That's a good idea."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Hưởng ứng lời rủ đi bơi: \"Ý hay đấy!\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-08-q18",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "18",
+        "prompt": "Look at the sky!",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's going to rain."
+          },
+          {
+            "id": "B",
+            "text": "Do you need to?"
+          },
+          {
+            "id": "C",
+            "text": "Of course it has."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Nhìn bầu trời đầy mây đen để dự đoán: \"Trời sắp mưa rồi!\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-08-q19",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "19",
+        "prompt": "Mike's booked the restaurant.",
+        "options": [
+          {
+            "id": "A",
+            "text": "How does it open?"
+          },
+          {
+            "id": "B",
+            "text": "For eight of us?"
+          },
+          {
+            "id": "C",
+            "text": "Has he filled it in?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Hỏi xác nhận số chỗ đặt nhà hàng: \"Đặt bàn cho 8 người tụi mình hả?\"",
+        "source_page": 10,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-08-q20",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "20",
+        "prompt": "Whose seat is this?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'm not sure."
+          },
+          {
+            "id": "B",
+            "text": "Yes, you can."
+          },
+          {
+            "id": "C",
+            "text": "Jenny's done it."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Ghế này của ai vậy?\" -> \"Mình không chắc nữa.\"",
+        "source_page": 10,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-09",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 09",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "shopping",
+    "source_page": 11,
+    "questions": [
+      {
+        "id": "p3a-test-09-q16",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "16",
+        "prompt": "I've lost my glasses.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Did you break it?"
+          },
+          {
+            "id": "B",
+            "text": "Have you looked for them?"
+          },
+          {
+            "id": "C",
+            "text": "How much are they?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Glasses\" là số nhiều nên dùng đại từ \"them\": \"Bạn đã tìm chúng chưa?\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-09-q17",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "17",
+        "prompt": "I'd like a kilo of those apples please.",
+        "options": [
+          {
+            "id": "A",
+            "text": "They aren't enough."
+          },
+          {
+            "id": "B",
+            "text": "It's very heavy."
+          },
+          {
+            "id": "C",
+            "text": "The red ones?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Người bán hỏi xác nhận loại táo khách chỉ: \"Loại màu đỏ kia hả?\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-09-q18",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "18",
+        "prompt": "Who's calling please?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Here I am."
+          },
+          {
+            "id": "B",
+            "text": "It's Martin."
+          },
+          {
+            "id": "C",
+            "text": "I'd rather not."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cách xưng tên chuẩn trên điện thoại: \"It's Martin.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-09-q19",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "19",
+        "prompt": "Where will you spend the weekend?",
+        "options": [
+          {
+            "id": "A",
+            "text": "We haven't decided yet."
+          },
+          {
+            "id": "B",
+            "text": "I haven't been anywhere."
+          },
+          {
+            "id": "C",
+            "text": "Next week will be fine."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hỏi kế hoạch cuối tuần -> \"Tụi mình vẫn chưa quyết định.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-09-q20",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "20",
+        "prompt": "When's your birthday?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Congratulations!"
+          },
+          {
+            "id": "B",
+            "text": "I'm 14."
+          },
+          {
+            "id": "C",
+            "text": "Next month."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Hỏi thời điểm sinh nhật -> \"Tháng sau (Next month).\"",
+        "source_page": 11,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-10",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 10",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "travel",
+    "source_page": 11,
+    "questions": [
+      {
+        "id": "p3a-test-10-q16",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "16",
+        "prompt": "I feel really cold.",
+        "options": [
+          {
+            "id": "A",
+            "text": "It must be easy."
+          },
+          {
+            "id": "B",
+            "text": "There's more in the fridge."
+          },
+          {
+            "id": "C",
+            "text": "Turn on the heating then."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Thấy lạnh -> khuyên \"Vậy thì bật hệ thống sưởi (heating) lên đi.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-10-q17",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "17",
+        "prompt": "How did you get here?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I can come on the bus."
+          },
+          {
+            "id": "B",
+            "text": "Sally brought me."
+          },
+          {
+            "id": "C",
+            "text": "Is it far from here?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Hỏi quá khứ đơn (How did you get here?) -> \"Sally chở mình tới.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-10-q18",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "18",
+        "prompt": "Do you have a big garden?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Not like yours."
+          },
+          {
+            "id": "B",
+            "text": "There isn't."
+          },
+          {
+            "id": "C",
+            "text": "I won't like it."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Không to đẹp như khu vườn nhà bạn đâu.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-10-q19",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "19",
+        "prompt": "We can't stay very long.",
+        "options": [
+          {
+            "id": "A",
+            "text": "If you want to."
+          },
+          {
+            "id": "B",
+            "text": "It doesn't matter."
+          },
+          {
+            "id": "C",
+            "text": "Only £32 per night."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Khách cáo lỗi không ở lâu được -> Chủ nhà đáp \"Không sao đâu (It doesn't matter).\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-10-q20",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "20",
+        "prompt": "They closed the library last year.",
+        "options": [
+          {
+            "id": "A",
+            "text": "It can't open."
+          },
+          {
+            "id": "B",
+            "text": "Which days?"
+          },
+          {
+            "id": "C",
+            "text": "I thought so."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"I thought so\": Mình cũng nghĩ/ngờ là vậy.",
+        "source_page": 11,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-11",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 11",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "places",
+    "source_page": 11,
+    "questions": [
+      {
+        "id": "p3a-test-11-q11",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "11",
+        "prompt": "Where's the skatepark?",
+        "options": [
+          {
+            "id": "A",
+            "text": "There you are."
+          },
+          {
+            "id": "B",
+            "text": "I'll take it."
+          },
+          {
+            "id": "C",
+            "text": "Not far from here."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Hỏi vị trí công viên trượt ván -> \"Không xa đây đâu.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-11-q12",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "12",
+        "prompt": "The museum's closed today.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Why is it open?"
+          },
+          {
+            "id": "B",
+            "text": "That's a good idea."
+          },
+          {
+            "id": "C",
+            "text": "How about tomorrow?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Bảo tàng đóng cửa hôm nay -> gợi ý \"Vậy để ngày mai đi thì sao?\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-11-q13",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "13",
+        "prompt": "Have a sweet.",
+        "options": [
+          {
+            "id": "A",
+            "text": "I don't like it."
+          },
+          {
+            "id": "B",
+            "text": "No thanks."
+          },
+          {
+            "id": "C",
+            "text": "You're welcome."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Từ chối lịch sự khi được mời ăn kẹo: \"Không, cảm ơn bạn (No thanks).\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-11-q14",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "14",
+        "prompt": "Sorry I'm late.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Did you miss the bus?"
+          },
+          {
+            "id": "B",
+            "text": "Where are you going?"
+          },
+          {
+            "id": "C",
+            "text": "How long is it?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hỏi thăm lý do đến trễ: \"Bạn bị lỡ xe buýt à?\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-11-q15",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "15",
+        "prompt": "What would you like for your birthday?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I don't like it."
+          },
+          {
+            "id": "B",
+            "text": "That's not right."
+          },
+          {
+            "id": "C",
+            "text": "I'm not sure."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"Mình cũng chưa biết thích quà gì nữa (I'm not sure).\"",
+        "source_page": 11,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-12",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 12",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "food",
+    "source_page": 11,
+    "questions": [
+      {
+        "id": "p3a-test-12-q1",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "food",
+        "numberLabel": "1",
+        "prompt": "Do you like sharing a bedroom with your sister?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'd love to."
+          },
+          {
+            "id": "B",
+            "text": "It's usually OK."
+          },
+          {
+            "id": "C",
+            "text": "We've got purple walls!"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Hỏi cảm nhận việc ở chung phòng hằng ngày -> \"Thường thì cũng ổn.\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-12-q2",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "food",
+        "numberLabel": "2",
+        "prompt": "When can we practise together for the concert?",
+        "options": [
+          {
+            "id": "A",
+            "text": "All right, what time?"
+          },
+          {
+            "id": "B",
+            "text": "For an hour and a half."
+          },
+          {
+            "id": "C",
+            "text": "Are you busy on Thursday?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đề xuất ngày tập nhạc chung: \"Thứ Năm bạn có bận không?\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-12-q3",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "food",
+        "numberLabel": "3",
+        "prompt": "We'd like some chips with our burgers, please.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Really? I don't."
+          },
+          {
+            "id": "B",
+            "text": "Are they large ones?"
+          },
+          {
+            "id": "C",
+            "text": "And some salad?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Nhân viên nhận món và gợi ý gọi thêm: \"Các bạn có dùng thêm salad không?\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-12-q4",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "food",
+        "numberLabel": "4",
+        "prompt": "Are you coming to Tennis Club with us on Friday?",
+        "options": [
+          {
+            "id": "A",
+            "text": "What a pity!"
+          },
+          {
+            "id": "B",
+            "text": "I'm afraid not."
+          },
+          {
+            "id": "C",
+            "text": "Not bad, thank you."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Báo không tham gia được: \"Mình e là không đi được (I'm afraid not).\"",
+        "source_page": 11,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-12-q5",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "food",
+        "numberLabel": "5",
+        "prompt": "Let's go swimming as soon as we get to the lake.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Great idea!"
+          },
+          {
+            "id": "B",
+            "text": "How about the beach?"
+          },
+          {
+            "id": "C",
+            "text": "There you are."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đồng tình hào hứng với lời đề nghị: \"Ý tưởng tuyệt đấy!\"",
+        "source_page": 11,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-13",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 13",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "body",
+    "source_page": 12,
+    "questions": [
+      {
+        "id": "p3a-test-13-q1",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "body",
+        "numberLabel": "1",
+        "prompt": "What's the matter?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's a kind of tooth."
+          },
+          {
+            "id": "B",
+            "text": "Is it my tooth?"
+          },
+          {
+            "id": "C",
+            "text": "My tooth hurts."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Hỏi thăm có chuyện gì/đau ở đâu -> \"Răng của mình bị đau.\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-13-q2",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "body",
+        "numberLabel": "2",
+        "prompt": "Has she seen the doctor?",
+        "options": [
+          {
+            "id": "A",
+            "text": "Not now."
+          },
+          {
+            "id": "B",
+            "text": "Not yet."
+          },
+          {
+            "id": "C",
+            "text": "Not then."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Câu hỏi hiện tại hoàn thành -> \"Vẫn chưa (Not yet).\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-13-q3",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "body",
+        "numberLabel": "3",
+        "prompt": "I've got a temperature and a headache.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Why don't you go and lie down?"
+          },
+          {
+            "id": "B",
+            "text": "Really? You're bored."
+          },
+          {
+            "id": "C",
+            "text": "Are you feeling better?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Khuyên người đang sốt và đau đầu: \"Sao bạn không đi nằm nghỉ một chút?\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-13-q4",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "body",
+        "numberLabel": "4",
+        "prompt": "How did Kate break her arm?",
+        "options": [
+          {
+            "id": "A",
+            "text": "She fell on some ice."
+          },
+          {
+            "id": "B",
+            "text": "After basketball practice."
+          },
+          {
+            "id": "C",
+            "text": "I know, it was terrible."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hỏi nguyên nhân gãy tay (How) -> \"Cô ấy bị trượt ngã trên băng.\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-13-q5",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "body",
+        "numberLabel": "5",
+        "prompt": "Thanks for looking after me when I was ill.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Never mind."
+          },
+          {
+            "id": "B",
+            "text": "Of course."
+          },
+          {
+            "id": "C",
+            "text": "You're welcome."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Đáp lại lời cảm ơn: \"Không có gì đâu (You're welcome).\"",
+        "source_page": 12,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3a-test-14",
+    "part": 3,
+    "partSubType": "3a",
+    "title": "Part 3a • Test 14",
+    "instruction_vi": "Hoàn thành các đoạn hội thoại ngắn bằng cách chọn câu đáp lại tự nhiên nhất (A, B hoặc C).",
+    "topic": "clothes",
+    "source_page": 12,
+    "questions": [
+      {
+        "id": "p3a-test-14-q1",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "1",
+        "prompt": "Do you have this dress in a smaller size?",
+        "options": [
+          {
+            "id": "A",
+            "text": "You can tell."
+          },
+          {
+            "id": "B",
+            "text": "Let me check."
+          },
+          {
+            "id": "C",
+            "text": "No, it doesn't."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Nhân viên cửa hàng quần áo đáp: \"Để tôi kiểm tra xem còn cỡ nhỏ hơn không.\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-14-q2",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "2",
+        "prompt": "You're wearing your T-shirt back to front!",
+        "options": [
+          {
+            "id": "A",
+            "text": "Take it back then."
+          },
+          {
+            "id": "B",
+            "text": "Yours is the best."
+          },
+          {
+            "id": "C",
+            "text": "I prefer it like that."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"Bạn mặc ngược mặt trước ra mặt sau kìa!\" -> \"Mình thích mặc kiểu vậy đấy!\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-14-q3",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "3",
+        "prompt": "Is it OK to wear jeans to Sam's party?",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'm not certain."
+          },
+          {
+            "id": "B",
+            "text": "Are you sure?"
+          },
+          {
+            "id": "C",
+            "text": "He's OK, I think."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Mình cũng không chắc nữa (I'm not certain).\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-14-q4",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "4",
+        "prompt": "Good evening, can I take your coat?",
+        "options": [
+          {
+            "id": "A",
+            "text": "It's mine."
+          },
+          {
+            "id": "B",
+            "text": "Is this it?"
+          },
+          {
+            "id": "C",
+            "text": "Thank you."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Lời đề nghị lịch sự cất áo khoác giúp khách khi mới tới -> \"Cảm ơn bạn.\"",
+        "source_page": 12,
+        "verified": false
+      },
+      {
+        "id": "p3a-test-14-q5",
+        "type": "mcq_response",
+        "part": 3,
+        "topic": "clothes",
+        "numberLabel": "5",
+        "prompt": "Bring a warm sweater for later.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Is it always warm?"
+          },
+          {
+            "id": "B",
+            "text": "Do I really need one?"
+          },
+          {
+            "id": "C",
+            "text": "How much are they?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Mình có thực sự cần mang theo một chiếc không?\"",
+        "source_page": 12,
+        "verified": false
+      }
+    ]
+  }
+]

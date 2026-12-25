@@ -1,0 +1,2104 @@
+[
+  {
+    "id": "p3b-ex-01",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 1 – Sửa xe ô tô tại Ga-ra",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "travel",
+    "source_page": 13,
+    "example": {
+      "prompt": "Mechanic: Good morning, Madam. What’s the problem? → Woman: (0)",
+      "answerText": "B. I'm not sure. The brakes aren't working very well."
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Mechanic: Good morning, Madam. What's the problem?",
+        "Woman: (0) [B]",
+        "Mechanic: What do you mean?",
+        "Woman: (16) ..........",
+        "Mechanic: I see. We can probably repair that easily. Can you leave the car now?",
+        "Woman: (17) ..........",
+        "Mechanic: I'm sorry. We're completely full on Saturday.",
+        "Woman: (18) ..........",
+        "Mechanic: Yes, all right. Could you come in the morning?",
+        "Woman: (19) ..........",
+        "Mechanic: OK.",
+        "Woman: (20) ..........",
+        "Mechanic: I'm not sure, but probably about $30.",
+        "Woman: That's fine. I'll see you on Monday."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-01-q16",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "16",
+        "prompt": "Chọn lời thoại cho vị trí (16)",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'd prefer the afternoon."
+          },
+          {
+            "id": "B",
+            "text": "I'm not sure. The brakes aren't working very well."
+          },
+          {
+            "id": "C",
+            "text": "Oh! One other thing, how much will it cost?"
+          },
+          {
+            "id": "D",
+            "text": "The engine is hard to start in the morning."
+          },
+          {
+            "id": "E",
+            "text": "I work on Mondays."
+          },
+          {
+            "id": "F",
+            "text": "I'm afraid I need it today. How about the weekend?"
+          },
+          {
+            "id": "G",
+            "text": "When I brake, the car goes to the left."
+          },
+          {
+            "id": "H",
+            "text": "Oh. Could you do it on Monday?"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Thợ hỏi \"Ý bà cụ thể là sao?\" cho lỗi phanh ở câu mẫu -> Bà giải thích: \"Khi tôi đạp phanh, xe bị lệch sang trái.\"",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-01-q17",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "17",
+        "prompt": "Chọn lời thoại cho vị trí (17)",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'd prefer the afternoon."
+          },
+          {
+            "id": "B",
+            "text": "I'm not sure. The brakes aren't working very well."
+          },
+          {
+            "id": "C",
+            "text": "Oh! One other thing, how much will it cost?"
+          },
+          {
+            "id": "D",
+            "text": "The engine is hard to start in the morning."
+          },
+          {
+            "id": "E",
+            "text": "I work on Mondays."
+          },
+          {
+            "id": "F",
+            "text": "I'm afraid I need it today. How about the weekend?"
+          },
+          {
+            "id": "G",
+            "text": "When I brake, the car goes to the left."
+          },
+          {
+            "id": "H",
+            "text": "Oh. Could you do it on Monday?"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Thợ hỏi có để xe lại ngay bây giờ được không; câu sau thợ xin lỗi thứ Bảy đã kín lịch -> Bà xin hẹn cuối tuần (\"How about the weekend?\").",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-01-q18",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "18",
+        "prompt": "Chọn lời thoại cho vị trí (18)",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'd prefer the afternoon."
+          },
+          {
+            "id": "B",
+            "text": "I'm not sure. The brakes aren't working very well."
+          },
+          {
+            "id": "C",
+            "text": "Oh! One other thing, how much will it cost?"
+          },
+          {
+            "id": "D",
+            "text": "The engine is hard to start in the morning."
+          },
+          {
+            "id": "E",
+            "text": "I work on Mondays."
+          },
+          {
+            "id": "F",
+            "text": "I'm afraid I need it today. How about the weekend?"
+          },
+          {
+            "id": "G",
+            "text": "When I brake, the car goes to the left."
+          },
+          {
+            "id": "H",
+            "text": "Oh. Could you do it on Monday?"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Thứ Bảy kín lịch -> Bà chuyển sang hỏi thứ Hai (\"Could you do it on Monday?\"), khớp câu kết \"I'll see you on Monday\".",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-01-q19",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "19",
+        "prompt": "Chọn lời thoại cho vị trí (19)",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'd prefer the afternoon."
+          },
+          {
+            "id": "B",
+            "text": "I'm not sure. The brakes aren't working very well."
+          },
+          {
+            "id": "C",
+            "text": "Oh! One other thing, how much will it cost?"
+          },
+          {
+            "id": "D",
+            "text": "The engine is hard to start in the morning."
+          },
+          {
+            "id": "E",
+            "text": "I work on Mondays."
+          },
+          {
+            "id": "F",
+            "text": "I'm afraid I need it today. How about the weekend?"
+          },
+          {
+            "id": "G",
+            "text": "When I brake, the car goes to the left."
+          },
+          {
+            "id": "H",
+            "text": "Oh. Could you do it on Monday?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Thợ hỏi đến buổi sáng được không -> Bà đáp muốn buổi chiều hơn (\"I'd prefer the afternoon\").",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-01-q20",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "20",
+        "prompt": "Chọn lời thoại cho vị trí (20)",
+        "options": [
+          {
+            "id": "A",
+            "text": "I'd prefer the afternoon."
+          },
+          {
+            "id": "B",
+            "text": "I'm not sure. The brakes aren't working very well."
+          },
+          {
+            "id": "C",
+            "text": "Oh! One other thing, how much will it cost?"
+          },
+          {
+            "id": "D",
+            "text": "The engine is hard to start in the morning."
+          },
+          {
+            "id": "E",
+            "text": "I work on Mondays."
+          },
+          {
+            "id": "F",
+            "text": "I'm afraid I need it today. How about the weekend?"
+          },
+          {
+            "id": "G",
+            "text": "When I brake, the car goes to the left."
+          },
+          {
+            "id": "H",
+            "text": "Oh. Could you do it on Monday?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Câu sau thợ báo giá khoảng $30 -> Bà hỏi chi phí sửa chữa (\"how much will it cost?\").",
+        "source_page": 13,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-02",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 2 – Rủ nhau đi tiệc sinh nhật Lizzie",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "family",
+    "source_page": 13,
+    "example": {
+      "prompt": "Amy: Hi, Jack. How are you? → Jack: (0)",
+      "answerText": "D. Not bad, thanks. And you?"
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Amy: Hi, Jack. How are you?",
+        "Jack: (0) [D]",
+        "Amy: Fine. Lizzie's having a party tonight. Would you like to go?",
+        "Jack: (1) ..........",
+        "Amy: Very near the park. Let's go by train, it's better than the bus.",
+        "Jack: (2) ..........",
+        "Amy: Good idea! How about at 6.00 p.m.?",
+        "Jack: (3) ..........",
+        "Amy: Because I want to buy Lizzie a present on the way.",
+        "Jack: (4) ..........",
+        "Amy: Yes! She was fourteen yesterday.",
+        "Jack: (5) ..........",
+        "Amy: Don't be late Jack!"
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-02-q1",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "1",
+        "prompt": "Chọn lời thoại cho vị trí (1)",
+        "options": [
+          {
+            "id": "A",
+            "text": "OK, but why so early?"
+          },
+          {
+            "id": "B",
+            "text": "Yes, I'd love to. Where does she live?"
+          },
+          {
+            "id": "C",
+            "text": "Why did you buy her a T-shirt?"
+          },
+          {
+            "id": "D",
+            "text": "Not bad, thanks. And you?"
+          },
+          {
+            "id": "E",
+            "text": "Really? She's older than me. Anyway, see you at 6.00 p.m."
+          },
+          {
+            "id": "F",
+            "text": "All right! Shall we meet at the station?"
+          },
+          {
+            "id": "G",
+            "text": "Because the train is slower than the bus."
+          },
+          {
+            "id": "H",
+            "text": "Oh! Is it her birthday?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Amy rủ đi tiệc và câu sau trả lời địa điểm \"Very near the park\" -> Jack nhận lời và hỏi nhà cô ấy ở đâu.",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-02-q2",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "2",
+        "prompt": "Chọn lời thoại cho vị trí (2)",
+        "options": [
+          {
+            "id": "A",
+            "text": "OK, but why so early?"
+          },
+          {
+            "id": "B",
+            "text": "Yes, I'd love to. Where does she live?"
+          },
+          {
+            "id": "C",
+            "text": "Why did you buy her a T-shirt?"
+          },
+          {
+            "id": "D",
+            "text": "Not bad, thanks. And you?"
+          },
+          {
+            "id": "E",
+            "text": "Really? She's older than me. Anyway, see you at 6.00 p.m."
+          },
+          {
+            "id": "F",
+            "text": "All right! Shall we meet at the station?"
+          },
+          {
+            "id": "G",
+            "text": "Because the train is slower than the bus."
+          },
+          {
+            "id": "H",
+            "text": "Oh! Is it her birthday?"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Amy rủ đi bằng tàu hỏa -> Jack đồng ý và đề xuất hẹn gặp ở nhà ga (\"Shall we meet at the station?\").",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-02-q3",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "3",
+        "prompt": "Chọn lời thoại cho vị trí (3)",
+        "options": [
+          {
+            "id": "A",
+            "text": "OK, but why so early?"
+          },
+          {
+            "id": "B",
+            "text": "Yes, I'd love to. Where does she live?"
+          },
+          {
+            "id": "C",
+            "text": "Why did you buy her a T-shirt?"
+          },
+          {
+            "id": "D",
+            "text": "Not bad, thanks. And you?"
+          },
+          {
+            "id": "E",
+            "text": "Really? She's older than me. Anyway, see you at 6.00 p.m."
+          },
+          {
+            "id": "F",
+            "text": "All right! Shall we meet at the station?"
+          },
+          {
+            "id": "G",
+            "text": "Because the train is slower than the bus."
+          },
+          {
+            "id": "H",
+            "text": "Oh! Is it her birthday?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Amy trả lời bắt đầu bằng \"Because...\" -> Jack hỏi lý do sao hẹn sớm lúc 6 giờ tối vậy (\"why so early?\").",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-02-q4",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "4",
+        "prompt": "Chọn lời thoại cho vị trí (4)",
+        "options": [
+          {
+            "id": "A",
+            "text": "OK, but why so early?"
+          },
+          {
+            "id": "B",
+            "text": "Yes, I'd love to. Where does she live?"
+          },
+          {
+            "id": "C",
+            "text": "Why did you buy her a T-shirt?"
+          },
+          {
+            "id": "D",
+            "text": "Not bad, thanks. And you?"
+          },
+          {
+            "id": "E",
+            "text": "Really? She's older than me. Anyway, see you at 6.00 p.m."
+          },
+          {
+            "id": "F",
+            "text": "All right! Shall we meet at the station?"
+          },
+          {
+            "id": "G",
+            "text": "Because the train is slower than the bus."
+          },
+          {
+            "id": "H",
+            "text": "Oh! Is it her birthday?"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Nghe nói mua quà cho Lizzie và câu sau Amy xác nhận hôm qua cô ấy tròn 14 tuổi -> Jack hỏi \"Có phải sinh nhật cô ấy không?\".",
+        "source_page": 13,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-02-q5",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "family",
+        "numberLabel": "5",
+        "prompt": "Chọn lời thoại cho vị trí (5)",
+        "options": [
+          {
+            "id": "A",
+            "text": "OK, but why so early?"
+          },
+          {
+            "id": "B",
+            "text": "Yes, I'd love to. Where does she live?"
+          },
+          {
+            "id": "C",
+            "text": "Why did you buy her a T-shirt?"
+          },
+          {
+            "id": "D",
+            "text": "Not bad, thanks. And you?"
+          },
+          {
+            "id": "E",
+            "text": "Really? She's older than me. Anyway, see you at 6.00 p.m."
+          },
+          {
+            "id": "F",
+            "text": "All right! Shall we meet at the station?"
+          },
+          {
+            "id": "G",
+            "text": "Because the train is slower than the bus."
+          },
+          {
+            "id": "H",
+            "text": "Oh! Is it her birthday?"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Nghe tuổi 14, Jack ngạc nhiên vì cô ấy lớn tuổi hơn mình và chốt hẹn gặp lúc 6 giờ tối.",
+        "source_page": 13,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-03",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 3 – Hẹn đi xem phim chiều thứ Bảy",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "shopping",
+    "source_page": 14,
+    "example": {
+      "prompt": "Robbie: Hi Ashley. Are you doing anything on Saturday afternoon? → Ashley: (0)",
+      "answerText": "C. No, I'm not. Why?"
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Robbie: Hi Ashley. Are you doing anything on Saturday afternoon?",
+        "Ashley: (0) [C]",
+        "Robbie: I'm going to go to the cinema. Would you like to come?",
+        "Ashley: (1) ..........",
+        "Robbie: A new film about some children who go to the moon.",
+        "Ashley: (2) ..........",
+        "Robbie: Really? What about the Japanese Cartoon, then?",
+        "Ashley: (3) ..........",
+        "Robbie: No, I'm going to stay with my aunt at the weekend.",
+        "Ashley: (4) ..........",
+        "Robbie: Because my parents are going to Paris.",
+        "Ashley: (5) .........."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-03-q1",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "Chọn lời thoại cho vị trí (1)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Really? Why's that?"
+          },
+          {
+            "id": "B",
+            "text": "Cool! Let's meet at 4.00 p.m. outside the cinema."
+          },
+          {
+            "id": "C",
+            "text": "No, I'm not. Why?"
+          },
+          {
+            "id": "D",
+            "text": "Good idea! Shall we meet at your house?"
+          },
+          {
+            "id": "E",
+            "text": "I'm not sure. I don't really like films about space."
+          },
+          {
+            "id": "F",
+            "text": "I'm sorry, I can't. I'm busy."
+          },
+          {
+            "id": "G",
+            "text": "Oh yes please. What's on?"
+          },
+          {
+            "id": "H",
+            "text": "That's good. Does your aunt like films too?"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Robbie rủ đi xem phim và câu sau kể nội dung phim mới -> Ashley đồng ý và hỏi rạp đang chiếu phim gì (\"What's on?\").",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-03-q2",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "Chọn lời thoại cho vị trí (2)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Really? Why's that?"
+          },
+          {
+            "id": "B",
+            "text": "Cool! Let's meet at 4.00 p.m. outside the cinema."
+          },
+          {
+            "id": "C",
+            "text": "No, I'm not. Why?"
+          },
+          {
+            "id": "D",
+            "text": "Good idea! Shall we meet at your house?"
+          },
+          {
+            "id": "E",
+            "text": "I'm not sure. I don't really like films about space."
+          },
+          {
+            "id": "F",
+            "text": "I'm sorry, I can't. I'm busy."
+          },
+          {
+            "id": "G",
+            "text": "Oh yes please. What's on?"
+          },
+          {
+            "id": "H",
+            "text": "That's good. Does your aunt like films too?"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Nghe phim về trẻ em lên mặt trăng -> Ashley bảo không thích phim về vũ trụ (\"films about space\") nên Robbie mới gợi ý phim hoạt hình Nhật.",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-03-q3",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "Chọn lời thoại cho vị trí (3)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Really? Why's that?"
+          },
+          {
+            "id": "B",
+            "text": "Cool! Let's meet at 4.00 p.m. outside the cinema."
+          },
+          {
+            "id": "C",
+            "text": "No, I'm not. Why?"
+          },
+          {
+            "id": "D",
+            "text": "Good idea! Shall we meet at your house?"
+          },
+          {
+            "id": "E",
+            "text": "I'm not sure. I don't really like films about space."
+          },
+          {
+            "id": "F",
+            "text": "I'm sorry, I can't. I'm busy."
+          },
+          {
+            "id": "G",
+            "text": "Oh yes please. What's on?"
+          },
+          {
+            "id": "H",
+            "text": "That's good. Does your aunt like films too?"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Ashley tán thành phim hoạt hình và hỏi gặp ở nhà Robbie nhé; Robbie đáp \"Không, cuối tuần mình sang nhà dì ở\".",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-03-q4",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "Chọn lời thoại cho vị trí (4)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Really? Why's that?"
+          },
+          {
+            "id": "B",
+            "text": "Cool! Let's meet at 4.00 p.m. outside the cinema."
+          },
+          {
+            "id": "C",
+            "text": "No, I'm not. Why?"
+          },
+          {
+            "id": "D",
+            "text": "Good idea! Shall we meet at your house?"
+          },
+          {
+            "id": "E",
+            "text": "I'm not sure. I don't really like films about space."
+          },
+          {
+            "id": "F",
+            "text": "I'm sorry, I can't. I'm busy."
+          },
+          {
+            "id": "G",
+            "text": "Oh yes please. What's on?"
+          },
+          {
+            "id": "H",
+            "text": "That's good. Does your aunt like films too?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Câu sau Robbie giải thích \"Because my parents are going to Paris\" -> Ashley hỏi tại sao lại sang nhà dì (\"Why's that?\").",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-03-q5",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "Chọn lời thoại cho vị trí (5)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Really? Why's that?"
+          },
+          {
+            "id": "B",
+            "text": "Cool! Let's meet at 4.00 p.m. outside the cinema."
+          },
+          {
+            "id": "C",
+            "text": "No, I'm not. Why?"
+          },
+          {
+            "id": "D",
+            "text": "Good idea! Shall we meet at your house?"
+          },
+          {
+            "id": "E",
+            "text": "I'm not sure. I don't really like films about space."
+          },
+          {
+            "id": "F",
+            "text": "I'm sorry, I can't. I'm busy."
+          },
+          {
+            "id": "G",
+            "text": "Oh yes please. What's on?"
+          },
+          {
+            "id": "H",
+            "text": "That's good. Does your aunt like films too?"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Không gặp ở nhà được nên Ashley chốt hẹn 4 giờ chiều bên ngoài rạp chiếu phim.",
+        "source_page": 14,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-04",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 4 – Tập lái xe ô tô của bố",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "travel",
+    "source_page": 14,
+    "example": {
+      "prompt": "Clare: Is this car yours, Frank? → Frank: (0)",
+      "answerText": "G. It's not mine. It's Dad's."
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Clare: Is this car yours, Frank?",
+        "Frank: (0) [G]",
+        "Clare: Can you drive it?",
+        "Frank: (16) ..........",
+        "Clare: Oh, I'd like to learn too, then I can get a car.",
+        "Frank: (17) ..........",
+        "Clare: Lessons are expensive, and then there’s insurance and petrol too. Mum says I can learn next year.",
+        "Frank: (18) ..........",
+        "Clare: I'd love to. Where are you going to go?",
+        "Frank: (19) ..........",
+        "Clare: But who's going to drive? It's dangerous if you are!",
+        "Frank: (20) .........."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-04-q16",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "16",
+        "prompt": "Chọn lời thoại cho vị trí (16)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right. There are so many things to do."
+          },
+          {
+            "id": "B",
+            "text": "Don't worry. My dad will be there."
+          },
+          {
+            "id": "C",
+            "text": "Yes. We can both go."
+          },
+          {
+            "id": "D",
+            "text": "Well, why don't you?"
+          },
+          {
+            "id": "E",
+            "text": "Not far, we'll be back in ten minutes."
+          },
+          {
+            "id": "F",
+            "text": "That's good. I'm going out in our car now. Do you want to come?"
+          },
+          {
+            "id": "G",
+            "text": "It's not mine. It's Dad's."
+          },
+          {
+            "id": "H",
+            "text": "I can, but I need more practice."
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Clare hỏi \"Bạn lái được không?\" -> Frank đáp \"Lái được, nhưng mình cần luyện thêm\".",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-04-q17",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "17",
+        "prompt": "Chọn lời thoại cho vị trí (17)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right. There are so many things to do."
+          },
+          {
+            "id": "B",
+            "text": "Don't worry. My dad will be there."
+          },
+          {
+            "id": "C",
+            "text": "Yes. We can both go."
+          },
+          {
+            "id": "D",
+            "text": "Well, why don't you?"
+          },
+          {
+            "id": "E",
+            "text": "Not far, we'll be back in ten minutes."
+          },
+          {
+            "id": "F",
+            "text": "That's good. I'm going out in our car now. Do you want to come?"
+          },
+          {
+            "id": "G",
+            "text": "It's not mine. It's Dad's."
+          },
+          {
+            "id": "H",
+            "text": "I can, but I need more practice."
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Clare nói cũng muốn học lái xe, câu sau nêu lý do học phí đắt chưa học ngay được -> Frank hỏi \"Vậy sao bạn không học đi?\".",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-04-q18",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "18",
+        "prompt": "Chọn lời thoại cho vị trí (18)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right. There are so many things to do."
+          },
+          {
+            "id": "B",
+            "text": "Don't worry. My dad will be there."
+          },
+          {
+            "id": "C",
+            "text": "Yes. We can both go."
+          },
+          {
+            "id": "D",
+            "text": "Well, why don't you?"
+          },
+          {
+            "id": "E",
+            "text": "Not far, we'll be back in ten minutes."
+          },
+          {
+            "id": "F",
+            "text": "That's good. I'm going out in our car now. Do you want to come?"
+          },
+          {
+            "id": "G",
+            "text": "It's not mine. It's Dad's."
+          },
+          {
+            "id": "H",
+            "text": "I can, but I need more practice."
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Câu sau Clare đáp \"I'd love to. Where are you going to go?\" -> Frank rủ đi xe cùng ngay bây giờ (\"Do you want to come?\").",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-04-q19",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "19",
+        "prompt": "Chọn lời thoại cho vị trí (19)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right. There are so many things to do."
+          },
+          {
+            "id": "B",
+            "text": "Don't worry. My dad will be there."
+          },
+          {
+            "id": "C",
+            "text": "Yes. We can both go."
+          },
+          {
+            "id": "D",
+            "text": "Well, why don't you?"
+          },
+          {
+            "id": "E",
+            "text": "Not far, we'll be back in ten minutes."
+          },
+          {
+            "id": "F",
+            "text": "That's good. I'm going out in our car now. Do you want to come?"
+          },
+          {
+            "id": "G",
+            "text": "It's not mine. It's Dad's."
+          },
+          {
+            "id": "H",
+            "text": "I can, but I need more practice."
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Trả lời câu hỏi đi đâu: \"Không xa đâu, tụi mình sẽ quay lại sau 10 phút.\"",
+        "source_page": 14,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-04-q20",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "20",
+        "prompt": "Chọn lời thoại cho vị trí (20)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right. There are so many things to do."
+          },
+          {
+            "id": "B",
+            "text": "Don't worry. My dad will be there."
+          },
+          {
+            "id": "C",
+            "text": "Yes. We can both go."
+          },
+          {
+            "id": "D",
+            "text": "Well, why don't you?"
+          },
+          {
+            "id": "E",
+            "text": "Not far, we'll be back in ten minutes."
+          },
+          {
+            "id": "F",
+            "text": "That's good. I'm going out in our car now. Do you want to come?"
+          },
+          {
+            "id": "G",
+            "text": "It's not mine. It's Dad's."
+          },
+          {
+            "id": "H",
+            "text": "I can, but I need more practice."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Clare lo lắng ai sẽ cầm lái -> Frank trấn an: \"Đừng lo, có bố mình đi cùng mà.\"",
+        "source_page": 14,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-05",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 5 – Xem phòng trọ cho thuê",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "places",
+    "source_page": 15,
+    "example": {
+      "prompt": "Mrs Brown: Good morning. Are you Jack Gomez? → Jack: (0)",
+      "answerText": "G. Yes, I've come about the room."
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Mrs Brown: Good morning. Are you Jack Gomez?",
+        "Jack: (0) [G]",
+        "Mrs Brown: Come this way. Here it is.",
+        "Jack: (16) ..........",
+        "Mrs Brown: And it's very warm. The rent is £400 a month.",
+        "Jack: (17) ..........",
+        "Mrs Brown: There's nothing more to pay. Are you a student?",
+        "Jack: (18) ..........",
+        "Mrs Brown: It's very quiet here during the day. And the station's not far away.",
+        "Jack: (19) ..........",
+        "Mrs Brown: Only in the road. I haven't got a garage.",
+        "Jack: (20) .........."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-05-q16",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "16",
+        "prompt": "Chọn lời thoại cho vị trí (16)",
+        "options": [
+          {
+            "id": "A",
+            "text": "What does the heating cost?"
+          },
+          {
+            "id": "B",
+            "text": "I can't decide about the room. Can I phone you later?"
+          },
+          {
+            "id": "C",
+            "text": "Can I use the kitchen and bathroom?"
+          },
+          {
+            "id": "D",
+            "text": "How near is the bus stop?"
+          },
+          {
+            "id": "E",
+            "text": "I like the big window – it's nice and sunny."
+          },
+          {
+            "id": "F",
+            "text": "But is there anywhere to park my car?"
+          },
+          {
+            "id": "G",
+            "text": "Yes, I've come about the room."
+          },
+          {
+            "id": "H",
+            "text": "A nurse, so I often have to work at night."
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Bà chủ dẫn vào xem phòng, câu sau bà nối tiếp \"Và phòng cũng rất ấm nữa\" -> Jack khen cửa sổ lớn nhiều nắng.",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-05-q17",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "17",
+        "prompt": "Chọn lời thoại cho vị trí (17)",
+        "options": [
+          {
+            "id": "A",
+            "text": "What does the heating cost?"
+          },
+          {
+            "id": "B",
+            "text": "I can't decide about the room. Can I phone you later?"
+          },
+          {
+            "id": "C",
+            "text": "Can I use the kitchen and bathroom?"
+          },
+          {
+            "id": "D",
+            "text": "How near is the bus stop?"
+          },
+          {
+            "id": "E",
+            "text": "I like the big window – it's nice and sunny."
+          },
+          {
+            "id": "F",
+            "text": "But is there anywhere to park my car?"
+          },
+          {
+            "id": "G",
+            "text": "Yes, I've come about the room."
+          },
+          {
+            "id": "H",
+            "text": "A nurse, so I often have to work at night."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Bà đáp \"Không phải trả thêm khoản nào nữa\" -> Jack hỏi chi phí sưởi ấm (\"What does the heating cost?\").",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-05-q18",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "18",
+        "prompt": "Chọn lời thoại cho vị trí (18)",
+        "options": [
+          {
+            "id": "A",
+            "text": "What does the heating cost?"
+          },
+          {
+            "id": "B",
+            "text": "I can't decide about the room. Can I phone you later?"
+          },
+          {
+            "id": "C",
+            "text": "Can I use the kitchen and bathroom?"
+          },
+          {
+            "id": "D",
+            "text": "How near is the bus stop?"
+          },
+          {
+            "id": "E",
+            "text": "I like the big window – it's nice and sunny."
+          },
+          {
+            "id": "F",
+            "text": "But is there anywhere to park my car?"
+          },
+          {
+            "id": "G",
+            "text": "Yes, I've come about the room."
+          },
+          {
+            "id": "H",
+            "text": "A nurse, so I often have to work at night."
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Bà hỏi có phải sinh viên không, và câu sau bà nói ban ngày ở đây rất yên tĩnh -> Jack đáp mình là y tá nên hay làm ca đêm (ngủ ban ngày).",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-05-q19",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "19",
+        "prompt": "Chọn lời thoại cho vị trí (19)",
+        "options": [
+          {
+            "id": "A",
+            "text": "What does the heating cost?"
+          },
+          {
+            "id": "B",
+            "text": "I can't decide about the room. Can I phone you later?"
+          },
+          {
+            "id": "C",
+            "text": "Can I use the kitchen and bathroom?"
+          },
+          {
+            "id": "D",
+            "text": "How near is the bus stop?"
+          },
+          {
+            "id": "E",
+            "text": "I like the big window – it's nice and sunny."
+          },
+          {
+            "id": "F",
+            "text": "But is there anywhere to park my car?"
+          },
+          {
+            "id": "G",
+            "text": "Yes, I've come about the room."
+          },
+          {
+            "id": "H",
+            "text": "A nurse, so I often have to work at night."
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Bà đáp \"Chỉ đỗ ngoài đường thôi, tôi không có ga-ra\" -> Jack hỏi chỗ đỗ ô tô.",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-05-q20",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "20",
+        "prompt": "Chọn lời thoại cho vị trí (20)",
+        "options": [
+          {
+            "id": "A",
+            "text": "What does the heating cost?"
+          },
+          {
+            "id": "B",
+            "text": "I can't decide about the room. Can I phone you later?"
+          },
+          {
+            "id": "C",
+            "text": "Can I use the kitchen and bathroom?"
+          },
+          {
+            "id": "D",
+            "text": "How near is the bus stop?"
+          },
+          {
+            "id": "E",
+            "text": "I like the big window – it's nice and sunny."
+          },
+          {
+            "id": "F",
+            "text": "But is there anywhere to park my car?"
+          },
+          {
+            "id": "G",
+            "text": "Yes, I've come about the room."
+          },
+          {
+            "id": "H",
+            "text": "A nurse, so I often have to work at night."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Kết thúc buổi xem phòng: Jack xin phép gọi điện trả lời sau vì chưa quyết định ngay được.",
+        "source_page": 15,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-06",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 6 – Chuyến đi cắm trại mùa hè",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "travel",
+    "source_page": 15,
+    "example": {
+      "prompt": "Steve: Hi, Mike. What are you doing for your summer holiday? → Mike: (0)",
+      "answerText": "D. I'm not sure yet. What about you?"
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Steve: Hi, Mike. What are you doing for your summer holiday?",
+        "Mike: (0) [D]",
+        "Steve: I'm going camping with some friends.",
+        "Mike: (16) ..........",
+        "Steve: Not this year. We're going to the forest.",
+        "Mike: (17) ..........",
+        "Steve: About a month, I think. Would you like to come with us?",
+        "Mike: (18) ..........",
+        "Steve: That doesn't matter, I have an extra one you can use.",
+        "Mike: (19) ..........",
+        "Steve: Have you ever been camping before?",
+        "Mike: (20) ..........",
+        "Steve: Well, I'm sure we'll have a great time."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-06-q16",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "16",
+        "prompt": "Chọn lời thoại cho vị trí (16)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Only once, when I was very young."
+          },
+          {
+            "id": "B",
+            "text": "It's a very long way to the forest."
+          },
+          {
+            "id": "C",
+            "text": "Thanks very much, Steve."
+          },
+          {
+            "id": "D",
+            "text": "I'm not sure yet. What about you?"
+          },
+          {
+            "id": "E",
+            "text": "I'd love to, but I haven't got a tent."
+          },
+          {
+            "id": "F",
+            "text": "How long are you going to stay?"
+          },
+          {
+            "id": "G",
+            "text": "I'm afraid I can't. I'm busy."
+          },
+          {
+            "id": "H",
+            "text": "Really? Are you going to the beach?"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Steve đáp \"Năm nay thì không. Tụi mình đi vào rừng\" -> Mike hỏi có phải đi cắm trại ở bãi biển không.",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-06-q17",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "17",
+        "prompt": "Chọn lời thoại cho vị trí (17)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Only once, when I was very young."
+          },
+          {
+            "id": "B",
+            "text": "It's a very long way to the forest."
+          },
+          {
+            "id": "C",
+            "text": "Thanks very much, Steve."
+          },
+          {
+            "id": "D",
+            "text": "I'm not sure yet. What about you?"
+          },
+          {
+            "id": "E",
+            "text": "I'd love to, but I haven't got a tent."
+          },
+          {
+            "id": "F",
+            "text": "How long are you going to stay?"
+          },
+          {
+            "id": "G",
+            "text": "I'm afraid I can't. I'm busy."
+          },
+          {
+            "id": "H",
+            "text": "Really? Are you going to the beach?"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Steve trả lời \"Khoảng 1 tháng\" -> Mike hỏi các bạn định ở lại bao lâu (\"How long are you going to stay?\").",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-06-q18",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "18",
+        "prompt": "Chọn lời thoại cho vị trí (18)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Only once, when I was very young."
+          },
+          {
+            "id": "B",
+            "text": "It's a very long way to the forest."
+          },
+          {
+            "id": "C",
+            "text": "Thanks very much, Steve."
+          },
+          {
+            "id": "D",
+            "text": "I'm not sure yet. What about you?"
+          },
+          {
+            "id": "E",
+            "text": "I'd love to, but I haven't got a tent."
+          },
+          {
+            "id": "F",
+            "text": "How long are you going to stay?"
+          },
+          {
+            "id": "G",
+            "text": "I'm afraid I can't. I'm busy."
+          },
+          {
+            "id": "H",
+            "text": "Really? Are you going to the beach?"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Steve bảo không sao, mình có dư 1 chiếc cho bạn mượn -> Mike nói rất muốn đi nhưng chưa có lều (\"haven't got a tent\").",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-06-q19",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "19",
+        "prompt": "Chọn lời thoại cho vị trí (19)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Only once, when I was very young."
+          },
+          {
+            "id": "B",
+            "text": "It's a very long way to the forest."
+          },
+          {
+            "id": "C",
+            "text": "Thanks very much, Steve."
+          },
+          {
+            "id": "D",
+            "text": "I'm not sure yet. What about you?"
+          },
+          {
+            "id": "E",
+            "text": "I'd love to, but I haven't got a tent."
+          },
+          {
+            "id": "F",
+            "text": "How long are you going to stay?"
+          },
+          {
+            "id": "G",
+            "text": "I'm afraid I can't. I'm busy."
+          },
+          {
+            "id": "H",
+            "text": "Really? Are you going to the beach?"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Được cho mượn lều -> Mike cảm ơn Steve.",
+        "source_page": 15,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-06-q20",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "travel",
+        "numberLabel": "20",
+        "prompt": "Chọn lời thoại cho vị trí (20)",
+        "options": [
+          {
+            "id": "A",
+            "text": "Only once, when I was very young."
+          },
+          {
+            "id": "B",
+            "text": "It's a very long way to the forest."
+          },
+          {
+            "id": "C",
+            "text": "Thanks very much, Steve."
+          },
+          {
+            "id": "D",
+            "text": "I'm not sure yet. What about you?"
+          },
+          {
+            "id": "E",
+            "text": "I'd love to, but I haven't got a tent."
+          },
+          {
+            "id": "F",
+            "text": "How long are you going to stay?"
+          },
+          {
+            "id": "G",
+            "text": "I'm afraid I can't. I'm busy."
+          },
+          {
+            "id": "H",
+            "text": "Really? Are you going to the beach?"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Steve hỏi \"Bạn đã từng đi cắm trại bao giờ chưa?\" -> \"Chỉ một lần hồi còn rất nhỏ.\"",
+        "source_page": 15,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-07",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 7 – Đợi bạn bên ngoài rạp chiếu phim",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "places",
+    "source_page": 16,
+    "example": {
+      "prompt": "Sarah: Hi, Mary. Sorry I'm late. → Mary: (0)",
+      "answerText": "E. Oh, that's all right."
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Sarah: Hi, Mary. Sorry I'm late.",
+        "Mary: (0) [E]",
+        "Sarah: Where's John?",
+        "Mary: (16) ..........",
+        "Sarah: The traffic is very bad.",
+        "Mary: (17) ..........",
+        "Sarah: Oh, that's right. He doesn't like driving at night. Well, let's phone him. Have you got his number?",
+        "Mary: (18) ..........",
+        "Sarah: Oh dear, that's a pity. We won't see the beginning of the film. It starts in five minutes.",
+        "Mary: (19) ..........",
+        "Sarah: I'll see you inside then.",
+        "Mary: (20) ..........",
+        "Sarah: Yes, and I'll get some chocolates too. See you in a minute."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-07-q16",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "16",
+        "prompt": "Chọn lời thoại cho vị trí (16)",
+        "options": [
+          {
+            "id": "A",
+            "text": "No, it's in my diary at work."
+          },
+          {
+            "id": "B",
+            "text": "Can you get me an orange juice?"
+          },
+          {
+            "id": "C",
+            "text": "Yes, I have. I'll phone him now."
+          },
+          {
+            "id": "D",
+            "text": "Why don't you go in? I've got John's ticket so I'll wait here."
+          },
+          {
+            "id": "E",
+            "text": "Oh, that's all right."
+          },
+          {
+            "id": "F",
+            "text": "If he doesn't come in five minutes, let's go in."
+          },
+          {
+            "id": "G",
+            "text": "He's late too. I told him to be here at seven."
+          },
+          {
+            "id": "H",
+            "text": "I think he's coming by train."
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Sarah hỏi John đâu rồi -> Mary đáp cậu ấy cũng đến muộn dù đã hẹn 7 giờ.",
+        "source_page": 16,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-07-q17",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "17",
+        "prompt": "Chọn lời thoại cho vị trí (17)",
+        "options": [
+          {
+            "id": "A",
+            "text": "No, it's in my diary at work."
+          },
+          {
+            "id": "B",
+            "text": "Can you get me an orange juice?"
+          },
+          {
+            "id": "C",
+            "text": "Yes, I have. I'll phone him now."
+          },
+          {
+            "id": "D",
+            "text": "Why don't you go in? I've got John's ticket so I'll wait here."
+          },
+          {
+            "id": "E",
+            "text": "Oh, that's all right."
+          },
+          {
+            "id": "F",
+            "text": "If he doesn't come in five minutes, let's go in."
+          },
+          {
+            "id": "G",
+            "text": "He's late too. I told him to be here at seven."
+          },
+          {
+            "id": "H",
+            "text": "I think he's coming by train."
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Sarah đoán kẹt xe, câu sau lại nói \"À đúng rồi, cậu ấy không thích lái xe buổi tối\" -> Mary nhắc là John đi bằng tàu hỏa.",
+        "source_page": 16,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-07-q18",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "18",
+        "prompt": "Chọn lời thoại cho vị trí (18)",
+        "options": [
+          {
+            "id": "A",
+            "text": "No, it's in my diary at work."
+          },
+          {
+            "id": "B",
+            "text": "Can you get me an orange juice?"
+          },
+          {
+            "id": "C",
+            "text": "Yes, I have. I'll phone him now."
+          },
+          {
+            "id": "D",
+            "text": "Why don't you go in? I've got John's ticket so I'll wait here."
+          },
+          {
+            "id": "E",
+            "text": "Oh, that's all right."
+          },
+          {
+            "id": "F",
+            "text": "If he doesn't come in five minutes, let's go in."
+          },
+          {
+            "id": "G",
+            "text": "He's late too. I told him to be here at seven."
+          },
+          {
+            "id": "H",
+            "text": "I think he's coming by train."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Sarah hỏi có số điện thoại của John không và câu sau tiếc nuối \"Oh dear, that's a pity\" -> Mary không mang theo số (để trong sổ ở chỗ làm).",
+        "source_page": 16,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-07-q19",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "19",
+        "prompt": "Chọn lời thoại cho vị trí (19)",
+        "options": [
+          {
+            "id": "A",
+            "text": "No, it's in my diary at work."
+          },
+          {
+            "id": "B",
+            "text": "Can you get me an orange juice?"
+          },
+          {
+            "id": "C",
+            "text": "Yes, I have. I'll phone him now."
+          },
+          {
+            "id": "D",
+            "text": "Why don't you go in? I've got John's ticket so I'll wait here."
+          },
+          {
+            "id": "E",
+            "text": "Oh, that's all right."
+          },
+          {
+            "id": "F",
+            "text": "If he doesn't come in five minutes, let's go in."
+          },
+          {
+            "id": "G",
+            "text": "He's late too. I told him to be here at seven."
+          },
+          {
+            "id": "H",
+            "text": "I think he's coming by train."
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Sarah nói \"Vậy hẹn gặp bạn bên trong rạp nhé\" -> Mary bảo Sarah cứ vào trước đi, Mary cầm vé của John nên sẽ đứng đợi ở ngoài.",
+        "source_page": 16,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-07-q20",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "places",
+        "numberLabel": "20",
+        "prompt": "Chọn lời thoại cho vị trí (20)",
+        "options": [
+          {
+            "id": "A",
+            "text": "No, it's in my diary at work."
+          },
+          {
+            "id": "B",
+            "text": "Can you get me an orange juice?"
+          },
+          {
+            "id": "C",
+            "text": "Yes, I have. I'll phone him now."
+          },
+          {
+            "id": "D",
+            "text": "Why don't you go in? I've got John's ticket so I'll wait here."
+          },
+          {
+            "id": "E",
+            "text": "Oh, that's all right."
+          },
+          {
+            "id": "F",
+            "text": "If he doesn't come in five minutes, let's go in."
+          },
+          {
+            "id": "G",
+            "text": "He's late too. I told him to be here at seven."
+          },
+          {
+            "id": "H",
+            "text": "I think he's coming by train."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Sarah đáp \"Được chứ, mình sẽ mua thêm cả sô-cô-la nữa\" -> Mary nhờ mua giùm một ly nước cam.",
+        "source_page": 16,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p3b-ex-08",
+    "part": 3,
+    "partSubType": "3b",
+    "title": "Hội thoại 8 – Phỏng vấn về cơn bão đêm qua",
+    "instruction_vi": "Đọc toàn bộ cuộc hội thoại và chọn lời thoại phù hợp nhất (A–H) cho từng chỗ trống. Có 2 câu thừa không dùng đến.",
+    "topic": "weather",
+    "source_page": 17,
+    "example": {
+      "prompt": "Journalist: Can you tell me what happened to you in the storm last night? → Sally: (0)",
+      "answerText": "D. If you like. What do you want to know?"
+    },
+    "passage": {
+      "title": "Kịch bản hội thoại",
+      "paragraphs": [
+        "Journalist: I'm from the Daily News. Can you tell me what happened to you in the storm last night?",
+        "Sally: (0) [D]",
+        "Journalist: When did the thunderstorm start?",
+        "Sally: (16) ..........",
+        "Journalist: And when do you usually go to bed?",
+        "Sally: (17) ..........",
+        "Journalist: So before you went to sleep, you heard a noise in the garden?",
+        "Sally: (18) ..........",
+        "Journalist: Were you afraid?",
+        "Sally: (19) ..........",
+        "Journalist: And how old was the tree?",
+        "Sally: (20) ..........",
+        "Journalist: Well, it's an interesting story. Thanks for talking to me."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p3b-ex-08-q16",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "16",
+        "prompt": "Chọn lời thoại cho vị trí (16)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right, I did. I ran out and saw a tree fall on the house."
+          },
+          {
+            "id": "B",
+            "text": "When I was tired, yes."
+          },
+          {
+            "id": "C",
+            "text": "At eleven most nights."
+          },
+          {
+            "id": "D",
+            "text": "If you like. What do you want to know?"
+          },
+          {
+            "id": "E",
+            "text": "That's the sad thing. It's been in the garden for about two hundred years and many birds lived in it."
+          },
+          {
+            "id": "F",
+            "text": "I'm not sure, but it was after I went to bed."
+          },
+          {
+            "id": "G",
+            "text": "I don't know. About ten minutes."
+          },
+          {
+            "id": "H",
+            "text": "I was at first, until I saw nobody was hurt."
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Nhà báo hỏi bão bắt đầu lúc nào, câu sau hỏi tiếp thường đi ngủ mấy giờ -> Sally đáp không chắc, nhưng là sau khi lên giường đi ngủ.",
+        "source_page": 17,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-08-q17",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "17",
+        "prompt": "Chọn lời thoại cho vị trí (17)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right, I did. I ran out and saw a tree fall on the house."
+          },
+          {
+            "id": "B",
+            "text": "When I was tired, yes."
+          },
+          {
+            "id": "C",
+            "text": "At eleven most nights."
+          },
+          {
+            "id": "D",
+            "text": "If you like. What do you want to know?"
+          },
+          {
+            "id": "E",
+            "text": "That's the sad thing. It's been in the garden for about two hundred years and many birds lived in it."
+          },
+          {
+            "id": "F",
+            "text": "I'm not sure, but it was after I went to bed."
+          },
+          {
+            "id": "G",
+            "text": "I don't know. About ten minutes."
+          },
+          {
+            "id": "H",
+            "text": "I was at first, until I saw nobody was hurt."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Trả lời giờ đi ngủ hằng ngày (\"usually go to bed\"): \"Khoảng 11 giờ hầu hết các tối.\"",
+        "source_page": 17,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-08-q18",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "18",
+        "prompt": "Chọn lời thoại cho vị trí (18)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right, I did. I ran out and saw a tree fall on the house."
+          },
+          {
+            "id": "B",
+            "text": "When I was tired, yes."
+          },
+          {
+            "id": "C",
+            "text": "At eleven most nights."
+          },
+          {
+            "id": "D",
+            "text": "If you like. What do you want to know?"
+          },
+          {
+            "id": "E",
+            "text": "That's the sad thing. It's been in the garden for about two hundred years and many birds lived in it."
+          },
+          {
+            "id": "F",
+            "text": "I'm not sure, but it was after I went to bed."
+          },
+          {
+            "id": "G",
+            "text": "I don't know. About ten minutes."
+          },
+          {
+            "id": "H",
+            "text": "I was at first, until I saw nobody was hurt."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Nhà báo xác nhận việc nghe tiếng động ngoài vườn -> Sally kể chạy ra và thấy một cái cây đổ vào nhà.",
+        "source_page": 17,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-08-q19",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "19",
+        "prompt": "Chọn lời thoại cho vị trí (19)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right, I did. I ran out and saw a tree fall on the house."
+          },
+          {
+            "id": "B",
+            "text": "When I was tired, yes."
+          },
+          {
+            "id": "C",
+            "text": "At eleven most nights."
+          },
+          {
+            "id": "D",
+            "text": "If you like. What do you want to know?"
+          },
+          {
+            "id": "E",
+            "text": "That's the sad thing. It's been in the garden for about two hundred years and many birds lived in it."
+          },
+          {
+            "id": "F",
+            "text": "I'm not sure, but it was after I went to bed."
+          },
+          {
+            "id": "G",
+            "text": "I don't know. About ten minutes."
+          },
+          {
+            "id": "H",
+            "text": "I was at first, until I saw nobody was hurt."
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Nhà báo hỏi \"Lúc đó cô có sợ không?\" -> \"Lúc đầu thì sợ, cho tới khi thấy không ai bị thương.\"",
+        "source_page": 17,
+        "verified": false
+      },
+      {
+        "id": "p3b-ex-08-q20",
+        "type": "dialogue_match",
+        "part": 3,
+        "topic": "weather",
+        "numberLabel": "20",
+        "prompt": "Chọn lời thoại cho vị trí (20)",
+        "options": [
+          {
+            "id": "A",
+            "text": "That's right, I did. I ran out and saw a tree fall on the house."
+          },
+          {
+            "id": "B",
+            "text": "When I was tired, yes."
+          },
+          {
+            "id": "C",
+            "text": "At eleven most nights."
+          },
+          {
+            "id": "D",
+            "text": "If you like. What do you want to know?"
+          },
+          {
+            "id": "E",
+            "text": "That's the sad thing. It's been in the garden for about two hundred years and many birds lived in it."
+          },
+          {
+            "id": "F",
+            "text": "I'm not sure, but it was after I went to bed."
+          },
+          {
+            "id": "G",
+            "text": "I don't know. About ten minutes."
+          },
+          {
+            "id": "H",
+            "text": "I was at first, until I saw nobody was hurt."
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Nhà báo hỏi tuổi của cái cây -> Sally tiếc nuối vì cây đã ở trong vườn khoảng 200 năm.",
+        "source_page": 17,
+        "verified": false
+      }
+    ]
+  }
+]

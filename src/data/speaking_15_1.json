@@ -1,0 +1,741 @@
+[
+  {
+    "id": "sp15-topic-01",
+    "topicNumber": 1,
+    "titleEn": "Name",
+    "titleVi": "Tên",
+    "unitNote": "Phỏng vấn mở đầu",
+    "sentences": [
+      {
+        "id": "sp15-01-1",
+        "examinerQuestion": "What's your name?",
+        "examinerPronVi": "/uót-xờ dio nêm?/",
+        "examinerVi": "Tên của bạn là gì?",
+        "english": "My name is Hung.",
+        "pronunciationVi": "/mai nêm iz hùng/",
+        "meaningVi": "Tên tôi là Hùng.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-01-2",
+        "examinerQuestion": "Can you spell your name?",
+        "examinerPronVi": "/ken diu xpeo dio nêm?/",
+        "examinerVi": "Bạn có thể đánh vần tên của mình không?",
+        "english": "Yes, I can. It is H-U-N-G.",
+        "pronunciationVi": "/dét-xờ, ai ken. ít iz ết-chờ – diu – en – gi/",
+        "meaningVi": "Vâng, tôi có thể. Đó là H-U-N-G.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-01-3",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What's your surname / family name?",
+        "examinerPronVi": "/uót-xờ dio xơ-nêm / pha-mi-li nêm?/",
+        "examinerVi": "Họ của bạn là gì?",
+        "english": "My surname is Nguyen.",
+        "pronunciationVi": "/mai xơ-nêm iz nguyễn/",
+        "meaningVi": "Họ của tôi là Nguyễn."
+      },
+      {
+        "id": "sp15-01-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How do you spell your surname?",
+        "examinerPronVi": "/hao đu diu xpeo dio xơ-nêm?/",
+        "examinerVi": "Bạn đánh vần họ của mình như thế nào?",
+        "english": "It is N-G-U-Y-E-N.",
+        "pronunciationVi": "/ít iz en – gi – diu – uai – i – en/",
+        "meaningVi": "Đó là N-G-U-Y-E-N."
+      },
+      {
+        "id": "sp15-01-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What do your family and friends call you?",
+        "examinerPronVi": "/uót đu dio pha-mi-li èn phren-zờ côl diu?/",
+        "examinerVi": "Gia đình và bạn bè thường gọi bạn là gì?",
+        "english": "My family and close friends just call me Hung.",
+        "pronunciationVi": "/mai pha-mi-li èn clâu-xờ phren-zờ giớt-xtờ côl mi hùng/",
+        "meaningVi": "Gia đình và bạn thân chỉ gọi tôi là Hùng."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-02",
+    "topicNumber": 2,
+    "titleEn": "Hometown",
+    "titleVi": "Quê quán",
+    "unitNote": "Giới thiệu quê hương & dự định tương lai",
+    "sentences": [
+      {
+        "id": "sp15-02-1",
+        "examinerQuestion": "Where do you come from?",
+        "examinerPronVi": "/ue-ờ đu diu căm phrom?/",
+        "examinerVi": "Bạn đến từ đâu?",
+        "english": "I come from Bac Ninh. It is a small city in the north of Vietnam.",
+        "pronunciationVi": "/ai căm phrom bắc-ninh. ít iz ờ xmôl xi-ti in đờ nót-thờ ờv việt-nam/",
+        "meaningVi": "Tôi đến từ Bắc Ninh. Đó là một thành phố nhỏ ở miền Bắc Việt Nam.",
+        "variants": [
+          {
+            "label": "Bắc Ninh",
+            "english": "I come from Bac Ninh. It is a small city in the north of Vietnam.",
+            "pronunciationVi": "/ai căm phrom bắc-ninh. ít iz ờ xmôl xi-ti in đờ nót-thờ ờv việt-nam/",
+            "meaningVi": "Tôi đến từ Bắc Ninh. Đó là một thành phố nhỏ ở miền Bắc Việt Nam."
+          },
+          {
+            "label": "Ninh Bình",
+            "english": "I come from Ninh Binh. It is a small city in the north of Vietnam.",
+            "pronunciationVi": "/ai căm phrom ninh-bình. ít iz ờ xmôl xi-ti in đờ nót-thờ ờv việt-nam/",
+            "meaningVi": "Tôi đến từ Ninh Bình. Đó là một thành phố nhỏ ở miền Bắc Việt Nam."
+          },
+          {
+            "label": "Hải Phòng",
+            "english": "I come from Hai Phong. It is a big city in the north of Vietnam.",
+            "pronunciationVi": "/ai căm phrom hải-phòng. ít iz ờ bíc xi-ti in đờ nót-thờ ờv việt-nam/",
+            "meaningVi": "Tôi đến từ Hải Phòng. Đó là một thành phố lớn ở miền Bắc Việt Nam."
+          }
+        ],
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-02-2",
+        "examinerQuestion": "What is your hometown famous for?",
+        "examinerPronVi": "/uót iz dio hôm-tao phây-mớt-xờ pho?/",
+        "examinerVi": "Quê của bạn nổi tiếng về điều gì?",
+        "english": "It is famous for Quan Ho. People are friendly and hard-working.",
+        "pronunciationVi": "/ít iz phây-mớt-xờ pho quan-họ. pi-pồ a phren-li èn hát uớc-kinh/",
+        "meaningVi": "Nơi đây nổi tiếng về dân ca Quan họ. Người dân thân thiện và chăm chỉ.",
+        "variants": [
+          {
+            "label": "Quan Ho",
+            "english": "It is famous for Quan Ho. People are friendly and hard-working.",
+            "pronunciationVi": "/ít iz phây-mớt-xờ pho quan-họ. pi-pồ a phren-li èn hát uớc-kinh/",
+            "meaningVi": "Nơi đây nổi tiếng về Quan họ. Người dân thân thiện và chăm chỉ."
+          },
+          {
+            "label": "Pho",
+            "english": "It is famous for Pho. People are friendly and hard-working.",
+            "pronunciationVi": "/ít iz phây-mớt-xờ pho phở. pi-pồ a phren-li èn hát uớc-kinh/",
+            "meaningVi": "Nơi đây nổi tiếng về món Phở. Người dân thân thiện và chăm chỉ."
+          },
+          {
+            "label": "Bun Cha",
+            "english": "It is famous for Bun Cha. People are friendly and hard-working.",
+            "pronunciationVi": "/ít iz phây-mớt-xờ pho bún-chả. pi-pồ a phren-li èn hát uớc-kinh/",
+            "meaningVi": "Nơi đây nổi tiếng về món Bún chả. Người dân thân thiện và chăm chỉ."
+          }
+        ],
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-02-3",
+        "examinerQuestion": "Do you want to live in your hometown in the future?",
+        "examinerPronVi": "/đu diu uon tu lív in dio hôm-tao in đờ phiu-chờ?/",
+        "examinerVi": "Trong tương lai bạn có muốn sống ở quê không? (Hướng trả lời: Có)",
+        "english": "Yes, I want to live near my parents.",
+        "pronunciationVi": "/dét-xờ, ai uon tu lív nia mai pe-rần-xờ/",
+        "meaningVi": "Có, tôi muốn sống gần bố mẹ.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-02-4",
+        "examinerQuestion": "Do you want to live in your hometown in the future?",
+        "examinerPronVi": "/đu diu uon tu lív in dio hôm-tao in đờ phiu-chờ?/",
+        "examinerVi": "Trong tương lai bạn có muốn sống ở quê không? (Hướng trả lời: Không)",
+        "english": "No, I want a better chance to get good jobs.",
+        "pronunciationVi": "/nô, ai uon ờ bé-tờ chan-xờ tu ghét gút gióp-xờ/",
+        "meaningVi": "Không, tôi muốn có cơ hội tốt hơn để tìm việc làm tốt.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-02-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Where do you live now?",
+        "examinerPronVi": "/ue-ờ đu diu lív nao?/",
+        "examinerVi": "Hiện tại bạn đang sống ở đâu?",
+        "english": "Now I live in Hanoi to study at my university.",
+        "pronunciationVi": "/nao ai lív in hà-nội tu xtă-đi ét mai diu-ni-vơ-xi-ti/",
+        "meaningVi": "Hiện nay tôi sống ở Hà Nội để theo học đại học."
+      },
+      {
+        "id": "sp15-02-6",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What do you like most about your hometown?",
+        "examinerPronVi": "/uót đu diu lai-kờ mốt-xtờ ờ-bao dio hôm-tao?/",
+        "examinerVi": "Bạn thích điều gì nhất ở quê hương mình?",
+        "english": "I like the fresh air, quiet streets and friendly people there.",
+        "pronunciationVi": "/ai lai-kờ đờ phrét-sờ e-ờ, kuai-ợt xtrít-xờ èn phren-li pi-pồ đe-ờ/",
+        "meaningVi": "Tôi thích bầu không khí trong lành, đường phố yên tĩnh và con người thân thiện ở đó."
+      },
+      {
+        "id": "sp15-02-7",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How far is your hometown from Hanoi?",
+        "examinerPronVi": "/hao pha iz dio hôm-tao phrom hà-nội?/",
+        "examinerVi": "Quê bạn cách Hà Nội bao xa?",
+        "english": "It is about 40 kilometers from Hanoi. It takes one hour by bus.",
+        "pronunciationVi": "/ít iz ờ-bao pho-ti ki-lô-mi-tơz phrom hà-nội. ít tếch-xờ uăn ao-ờ bai bắt-xờ/",
+        "meaningVi": "Quê tôi cách Hà Nội khoảng 40 km. Đi bằng xe buýt mất một tiếng."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-03",
+    "topicNumber": 3,
+    "titleEn": "Age",
+    "titleVi": "Tuổi",
+    "unitNote": "Năm sinh & tuổi hiện tại",
+    "sentences": [
+      {
+        "id": "sp15-03-1",
+        "examinerQuestion": "When were you born? How old are you?",
+        "examinerPronVi": "/uen uơ diu bon? hao ôl a diu?/",
+        "examinerVi": "Bạn sinh năm nào? Bạn bao nhiêu tuổi?",
+        "english": "I was born in 2006, so I am 20 years old now.",
+        "pronunciationVi": "/ai uơz bon in tu thao-zần èn xíc-xờ, xô ai em tuen-ti diaz ôl nao/",
+        "meaningVi": "Tôi sinh năm 2006, nên năm nay tôi 20 tuổi.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-03-2",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "When is your birthday?",
+        "examinerPronVi": "/uen iz dio bớt-đây?/",
+        "examinerVi": "Sinh nhật của bạn là khi nào?",
+        "english": "My birthday is on the 15th of October.",
+        "pronunciationVi": "/mai bớt-đây iz on đờ phíp-tin-thờ ờv óc-tâu-bờ/",
+        "meaningVi": "Sinh nhật của tôi là vào ngày 15 tháng 10."
+      },
+      {
+        "id": "sp15-03-3",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Where were you born?",
+        "examinerPronVi": "/ue-ờ uơ diu bon?/",
+        "examinerVi": "Bạn được sinh ra ở đâu?",
+        "english": "I was born in Bac Ninh, in the north of Vietnam.",
+        "pronunciationVi": "/ai uơz bon in bắc-ninh, in đờ nót-thờ ờv việt-nam/",
+        "meaningVi": "Tôi sinh ra ở Bắc Ninh, thuộc miền Bắc Việt Nam."
+      },
+      {
+        "id": "sp15-03-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What do you usually do on your birthday?",
+        "examinerPronVi": "/uót đu diu diu-giu-ờ-li đu on dio bớt-đây?/",
+        "examinerVi": "Bạn thường làm gì vào ngày sinh nhật của mình?",
+        "english": "On my birthday, I have a small dinner with my family and eat birthday cake.",
+        "pronunciationVi": "/on mai bớt-đây, ai ha-vờ ờ xmôl đin-nờ uít mai pha-mi-li èn ít bớt-đây kếch/",
+        "meaningVi": "Vào ngày sinh nhật, tôi ăn tối ấm cúng cùng gia đình và ăn bánh sinh nhật."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-04",
+    "topicNumber": 4,
+    "titleEn": "Job / Study",
+    "titleVi": "Nghề nghiệp / Học tập",
+    "unitNote": "Trường học, môn yêu thích & sĩ số lớp",
+    "sentences": [
+      {
+        "id": "sp15-04-1",
+        "examinerQuestion": "Are you a student or do you work?",
+        "examinerPronVi": "/a diu ờ xtiu-đần o đu diu uớc?/",
+        "examinerVi": "Bạn đang là sinh viên hay đã đi làm?",
+        "english": "I am a student at UTC.",
+        "pronunciationVi": "/ai em ờ xtiu-đần ét diu-ti-xi/",
+        "meaningVi": "Tôi là sinh viên tại trường UTC (ĐH Giao thông Vận tải).",
+        "variants": [
+          {
+            "label": "Nói gọn (UTC)",
+            "english": "I am a student at UTC.",
+            "pronunciationVi": "/ai em ờ xtiu-đần ét diu-ti-xi/",
+            "meaningVi": "Tôi là sinh viên tại trường UTC."
+          },
+          {
+            "label": "Tên đầy đủ",
+            "english": "I am a student at University of Transport and Communications.",
+            "pronunciationVi": "/ai em ờ xtiu-đần ét diu-ni-vơ-xi-ti ờv tran-xpót èn cơ-miu-ni-kây-sần-zờ/",
+            "meaningVi": "Tôi là sinh viên trường Đại học Giao thông Vận tải."
+          }
+        ],
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-04-2",
+        "examinerQuestion": "What is your favorite subject? How many students are there in your class?",
+        "examinerPronVi": "/uót iz dio phây-vờ-rịt xắp-giéc? hao me-ni xtiu-đần-zờ a đe-ờ in dio clát-xờ?/",
+        "examinerVi": "Môn học yêu thích của bạn là gì? Lớp bạn có bao nhiêu sinh viên?",
+        "english": "My favorite subject is English. There are 40 students in my class.",
+        "pronunciationVi": "/mai phây-vờ-rịt xắp-giéc iz ing-glít-sờ. đe-ờ a pho-ti xtiu-đần-zờ in mai clát-xờ/",
+        "meaningVi": "Môn yêu thích của tôi là Tiếng Anh. Có 40 sinh viên trong lớp tôi.",
+        "variants": [
+          {
+            "label": "English • 40 SV",
+            "english": "My favorite subject is English. There are 40 students in my class.",
+            "pronunciationVi": "/mai phây-vờ-rịt xắp-giéc iz ing-glít-sờ. đe-ờ a pho-ti xtiu-đần-zờ in mai clát-xờ/",
+            "meaningVi": "Môn yêu thích của tôi là Tiếng Anh. Lớp tôi có 40 sinh viên."
+          },
+          {
+            "label": "Math • 50 SV",
+            "english": "My favorite subject is Math. There are 50 students in my class.",
+            "pronunciationVi": "/mai phây-vờ-rịt xắp-giéc iz mát-thờ. đe-ờ a phíp-ti xtiu-đần-zờ in mai clát-xờ/",
+            "meaningVi": "Môn yêu thích của tôi là Toán. Lớp tôi có 50 sinh viên."
+          }
+        ],
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-04-3",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How do you go to school every day?",
+        "examinerPronVi": "/hao đu diu gô tu xcul e-vri đây?/",
+        "examinerVi": "Hằng ngày bạn đi học bằng phương tiện gì?",
+        "english": "I usually go to university by bus because it is cheap and safe.",
+        "pronunciationVi": "/ai diu-giu-ờ-li gô tu diu-ni-vơ-xi-ti bai bắt-xờ bi-côz ít iz chíp èn xếp-phờ/",
+        "meaningVi": "Tôi thường đi tới trường đại học bằng xe buýt vì nó rẻ và an toàn."
+      },
+      {
+        "id": "sp15-04-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Why are you learning English?",
+        "examinerPronVi": "/uai a diu lớn-ninh ing-glít-sờ?/",
+        "examinerVi": "Tại sao bạn lại học tiếng Anh?",
+        "english": "I learn English because it helps me pass my exam and get a good job.",
+        "pronunciationVi": "/ai lớn ing-glít-sờ bi-côz ít heo-pờz mi pát-xờ mai ích-zam èn ghét ờ gút gióp/",
+        "meaningVi": "Tôi học tiếng Anh vì nó giúp tôi đỗ kỳ thi và tìm được việc làm tốt."
+      },
+      {
+        "id": "sp15-04-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What job would you like to do in the future?",
+        "examinerPronVi": "/uót gióp uút diu lai-kờ tu đu in đờ phiu-chờ?/",
+        "examinerVi": "Trong tương lai bạn muốn làm nghề gì?",
+        "english": "In the future, I want to become an engineer in a big company.",
+        "pronunciationVi": "/in đờ phiu-chờ, ai uon tu bi-căm ần en-gi-nia in ờ bíc căm-pơ-ni/",
+        "meaningVi": "Trong tương lai, tôi muốn trở thành kỹ sư trong một công ty lớn."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-05",
+    "topicNumber": 5,
+    "titleEn": "Family",
+    "titleVi": "Gia đình",
+    "unitNote": "Thành viên & người yêu quý nhất",
+    "sentences": [
+      {
+        "id": "sp15-05-1",
+        "examinerQuestion": "Tell me about your family. How many people are there?",
+        "examinerPronVi": "/teo mi ờ-bao dio pha-mi-li. hao me-ni pi-pồ a đe-ờ?/",
+        "examinerVi": "Hãy kể về gia đình bạn. Gia đình bạn có mấy người?",
+        "english": "There are 4 people in my family: my parents, my sister and me.",
+        "pronunciationVi": "/đe-ờ a pho pi-pồ in mai pha-mi-li: mai pe-rần-xờ, mai xít-xtờ èn mi/",
+        "meaningVi": "Gia đình tôi có 4 người: bố mẹ, chị/em gái và tôi.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-05-2",
+        "examinerQuestion": "Who do you love most in your family? Why?",
+        "examinerPronVi": "/hu đu diu lơv mốt-xtờ in dio pha-mi-li? uai?/",
+        "examinerVi": "Bạn yêu ai nhất trong gia đình? Tại sao?",
+        "english": "I love my mom most because she works very hard and takes care of the whole family.",
+        "pronunciationVi": "/ai lơv mai măm mốt-xtờ bi-côz si uớc-xờ ve-ri hát èn tếch-xờ ke-ờ ờv đờ hôl pha-mi-li/",
+        "meaningVi": "Tôi yêu mẹ nhất vì mẹ làm việc rất vất vả và chăm lo cho cả nhà.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-05-3",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Do you have any brothers or sisters?",
+        "examinerPronVi": "/đu diu ha-vờ e-ni bra-đờz o xít-xtờz?/",
+        "examinerVi": "Bạn có anh chị em nào không?",
+        "english": "Yes, I have one sister. She is very kind and helpful.",
+        "pronunciationVi": "/dét-xờ, ai ha-vờ uăn xít-xtờ. si iz ve-ri kai-nờ èn heo-phồ/",
+        "meaningVi": "Có, tôi có một chị/em gái. Cô ấy rất tốt bụng và hay giúp đỡ."
+      },
+      {
+        "id": "sp15-05-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What do your parents do?",
+        "examinerPronVi": "/uót đu dio pe-rần-xờ đu?/",
+        "examinerVi": "Bố mẹ của bạn làm nghề gì?",
+        "english": "My father is a driver and my mother works in a local shop.",
+        "pronunciationVi": "/mai pha-đờ iz ờ đrai-vờ èn mai ma-đờ uớc-xờ in ờ lâu-cồ sóp/",
+        "meaningVi": "Bố tôi là tài xế và mẹ tôi làm việc tại một cửa hàng địa phương."
+      },
+      {
+        "id": "sp15-05-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What do you usually do with your family at the weekend?",
+        "examinerPronVi": "/uót đu diu diu-giu-ờ-li đu uít dio pha-mi-li ét đờ uíc-en?/",
+        "examinerVi": "Cuối tuần bạn thường làm gì cùng gia đình?",
+        "english": "At the weekend, we cook meals together and watch television at home.",
+        "pronunciationVi": "/ét đờ uíc-en, ui cúc miu-zờ tu-ge-đờ èn uót-chờ te-li-vi-giần ét hôm/",
+        "meaningVi": "Vào cuối tuần, chúng tôi cùng nhau nấu ăn và xem ti-vi ở nhà."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-06",
+    "topicNumber": 6,
+    "titleEn": "Friend",
+    "titleVi": "Bạn thân",
+    "unitNote": "Tính cách, ngoại hình & hoạt động chung",
+    "sentences": [
+      {
+        "id": "sp15-06-1",
+        "examinerQuestion": "Tell me about your best friend.",
+        "examinerPronVi": "/teo mi ờ-bao dio bét-xtờ phren/",
+        "examinerVi": "Hãy kể cho tôi nghe về người bạn thân nhất của bạn.",
+        "english": "My best friend is Hung because he is handsome, friendly, helpful and generous.",
+        "pronunciationVi": "/mai bét-xtờ phren iz hùng bi-côz hi iz han-xầm, phren-li, heo-phồ èn gie-nơ-rớt-xờ/",
+        "meaningVi": "Bạn thân nhất của tôi là Hùng vì anh ấy đẹp trai, thân thiện, hay giúp đỡ và hào phóng.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-06-2",
+        "examinerQuestion": "What does he look like? What do you often do together?",
+        "examinerPronVi": "/uót đơz hi lúc lai-kờ? uót đu diu óp-phần đu tu-ge-đờ?/",
+        "examinerVi": "Ngoại hình cậu ấy thế nào? Hai bạn thường làm gì cùng nhau?",
+        "english": "He is tall and slim. We often go to the park or study together at UTC.",
+        "pronunciationVi": "/hi iz tôl èn xlim. ui óp-phần gô tu đờ pác o xtă-đi tu-ge-đờ ét diu-ti-xi/",
+        "meaningVi": "Cậu ấy cao và gầy. Chúng tôi hay ra công viên hoặc học cùng nhau tại UTC.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-06-3",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How long have you known your best friend?",
+        "examinerPronVi": "/hao long ha-vờ diu nôn dio bét-xtờ phren?/",
+        "examinerVi": "Bạn đã quen người bạn thân nhất của mình bao lâu rồi?",
+        "english": "We have known each other for 5 years since high school.",
+        "pronunciationVi": "/ui ha-vờ nôn ích ă-đờ pho phai-vờ diaz xin-xờ hai xcul/",
+        "meaningVi": "Chúng tôi đã quen biết nhau được 5 năm từ hồi cấp ba."
+      },
+      {
+        "id": "sp15-06-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How often do you meet your best friend?",
+        "examinerPronVi": "/hao óp-phần đu diu mít dio bét-xtờ phren?/",
+        "examinerVi": "Bạn có hay gặp bạn thân của mình không?",
+        "english": "I meet him almost every day at UTC and we study together.",
+        "pronunciationVi": "/ai mít him ôl-mốt-xtờ e-vri đây ét diu-ti-xi èn ui xtă-đi tu-ge-đờ/",
+        "meaningVi": "Tôi gặp cậu ấy hầu như mỗi ngày ở trường UTC và chúng tôi học cùng nhau."
+      },
+      {
+        "id": "sp15-06-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Where did you first meet your best friend?",
+        "examinerPronVi": "/ue-ờ đít diu phớt-xtờ mít dio bét-xtờ phren?/",
+        "examinerVi": "Lần đầu tiên bạn gặp bạn thân của mình là ở đâu?",
+        "english": "We first met in our class on the first day of school.",
+        "pronunciationVi": "/ui phớt-xtờ mét in ao-ờ clát-xờ on đờ phớt-xtờ đây ờv xcul/",
+        "meaningVi": "Chúng tôi gặp nhau lần đầu trong lớp vào ngày đầu tiên đi học."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-07",
+    "topicNumber": 7,
+    "titleEn": "Shopping",
+    "titleVi": "Mua sắm",
+    "unitNote": "Unit 3",
+    "tipVi": "Lưu ý sửa lỗi câu hỏi vở ghi: hỏi đi mua sắm với ai phải dùng “Who do you go shopping with?”, không dùng “What”.",
+    "sentences": [
+      {
+        "id": "sp15-07-1",
+        "examinerQuestion": "Do you like shopping?",
+        "examinerPronVi": "/đu diu lai-kờ sóp-pinh?/",
+        "examinerVi": "Bạn có thích đi mua sắm không?",
+        "english": "Yes, I like shopping because it makes me relaxed.",
+        "pronunciationVi": "/dét-xờ, ai lai-kờ sóp-pinh bi-côz ít mếch-xờ mi ri-lác-xờt/",
+        "meaningVi": "Có, tôi thích mua sắm vì nó làm tôi thấy thư giãn.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-07-2",
+        "examinerQuestion": "Who do you go shopping with? What do you often buy?",
+        "examinerPronVi": "/hu đu diu gô sóp-pinh uít? uót đu diu óp-phần bai?/",
+        "examinerVi": "Bạn đi mua sắm với ai? Bạn thường mua gì?",
+        "english": "I often buy clothes, books and gifts with my close friend.",
+        "pronunciationVi": "/ai óp-phần bai clâu-zờ, búc-xờ èn gíp-xờ uít mai clâu-xờ phren/",
+        "meaningVi": "Tôi thường mua quần áo, sách và quà tặng cùng người bạn thân.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-07-3",
+        "examinerQuestion": "Do you like shopping online? Why?",
+        "examinerPronVi": "/đu diu lai-kờ sóp-pinh on-lai? uai?/",
+        "examinerVi": "Bạn có thích mua hàng trực tuyến không? Tại sao?",
+        "english": "I also buy things online because it saves time and is very convenient.",
+        "pronunciationVi": "/ai ôl-xô bai thinh-zờ on-lai bi-côz ít xêv-zờ tai-mờ èn iz ve-ri còn-vi-ni-ần/",
+        "meaningVi": "Tôi cũng mua đồ trên mạng vì nó tiết kiệm thời gian và rất tiện lợi.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-07-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Where do you usually go shopping?",
+        "examinerPronVi": "/ue-ờ đu diu diu-giu-ờ-li gô sóp-pinh?/",
+        "examinerVi": "Bạn thường đi mua sắm ở đâu?",
+        "english": "I usually go to the supermarket near my house because the prices are cheap.",
+        "pronunciationVi": "/ai diu-giu-ờ-li gô tu đờ xu-pơ-ma-kịt nia mai hao-xờ bi-côz đờ prai-xịz a chíp/",
+        "meaningVi": "Tôi thường đi siêu thị gần nhà vì giá cả ở đó rẻ."
+      },
+      {
+        "id": "sp15-07-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How often do you go shopping?",
+        "examinerPronVi": "/hao óp-phần đu diu gô sóp-pinh?/",
+        "examinerVi": "Bạn đi mua sắm thường xuyên như thế nào?",
+        "english": "I usually go shopping once a week at the weekend.",
+        "pronunciationVi": "/ai diu-giu-ờ-li gô sóp-pinh uăn-xờ ờ uíc ét đờ uíc-en/",
+        "meaningVi": "Tôi thường đi mua sắm một lần một tuần vào dịp cuối tuần."
+      },
+      {
+        "id": "sp15-07-6",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What was the last thing you bought?",
+        "examinerPronVi": "/uót uơz đờ lát-xtờ thinh diu bót?/",
+        "examinerVi": "Món đồ gần đây nhất bạn mua là gì?",
+        "english": "Last week I bought a new white T-shirt and two English books.",
+        "pronunciationVi": "/lát-xtờ uíc ai bót ờ niu uai-tờ ti-sớt èn tu ing-glít-sờ búc-xờ/",
+        "meaningVi": "Tuần trước tôi đã mua một chiếc áo phông trắng mới và hai quyển sách tiếng Anh."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-08",
+    "topicNumber": 8,
+    "titleEn": "Food & Drink",
+    "titleVi": "Ăn uống",
+    "unitNote": "Unit 4",
+    "sentences": [
+      {
+        "id": "sp15-08-1",
+        "examinerQuestion": "Do you like cooking?",
+        "examinerPronVi": "/đu diu lai-kờ cúc-kinh?/",
+        "examinerVi": "Bạn có thích nấu ăn không?",
+        "english": "Yes, I like cooking because I feel relaxed.",
+        "pronunciationVi": "/dét-xờ, ai lai-kờ cúc-kinh bi-côz ai phi-ồ ri-lác-xờt/",
+        "meaningVi": "Có, tôi thích nấu ăn vì tôi cảm thấy thư giãn.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-08-2",
+        "examinerQuestion": "What do you usually eat every day?",
+        "examinerPronVi": "/uót đu diu diu-giu-ờ-li ít e-vri đây?/",
+        "examinerVi": "Hằng ngày bạn thường ăn những món gì?",
+        "english": "For breakfast I eat bread at 7 am; for lunch rice, meat, chicken or fish; in the evening salad, pasta or noodles.",
+        "pronunciationVi": "/pho bréc-phớt-xtờ ai ít brét ét xe-vần ây-em; pho lăn-chờ rai-xờ, mít, chích-cần o phít-sờ; in đi ív-ninh xa-lạt, pát-xta o nu-đồz/",
+        "meaningVi": "Bữa sáng tôi ăn bánh mì lúc 7 giờ sáng; bữa trưa ăn cơm, thịt, gà hoặc cá; buổi tối ăn salad, mì Ý hoặc bún/mì.",
+        "variants": [
+          {
+            "label": "Bữa sáng: bread",
+            "english": "For breakfast I eat bread at 7 am; for lunch rice, meat, chicken or fish; in the evening salad, pasta or noodles.",
+            "pronunciationVi": "/pho bréc-phớt-xtờ ai ít brét ét xe-vần ây-em; pho lăn-chờ rai-xờ, mít, chích-cần o phít-sờ; in đi ív-ninh xa-lạt, pát-xta o nu-đồz/",
+            "meaningVi": "Sáng ăn bánh mì lúc 7h; trưa ăn cơm, thịt, gà hoặc cá; tối ăn salad, mì Ý hoặc bún/mì."
+          },
+          {
+            "label": "Bữa sáng: sandwich",
+            "english": "For breakfast I eat a sandwich at 7 am; for lunch rice, meat, chicken or fish; in the evening salad, pasta or noodles.",
+            "pronunciationVi": "/pho bréc-phớt-xtờ ai ít ờ xen-guých ét xe-vần ây-em; pho lăn-chờ rai-xờ, mít, chích-cần o phít-sờ; in đi ív-ninh xa-lạt, pát-xta o nu-đồz/",
+            "meaningVi": "Sáng ăn bánh mì kẹp lúc 7h; trưa ăn cơm, thịt, gà hoặc cá; tối ăn salad, mì Ý hoặc bún/mì."
+          }
+        ],
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-08-3",
+        "examinerQuestion": "How often do you eat out?",
+        "examinerPronVi": "/hao óp-phần đu diu ít ao?/",
+        "examinerVi": "Bạn có hay đi ăn ngoài không?",
+        "english": "I eat out once a week with my family.",
+        "pronunciationVi": "/ai ít ao uăn-xờ ờ uíc uít mai pha-mi-li/",
+        "meaningVi": "Tôi đi ăn ngoài một lần một tuần với gia đình.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-08-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What is your favorite food and drink?",
+        "examinerPronVi": "/uót iz dio phây-vờ-rịt phút èn đrinh?/",
+        "examinerVi": "Đồ ăn và thức uống yêu thích của bạn là gì?",
+        "english": "My favorite food is chicken and my favorite drink is orange juice.",
+        "pronunciationVi": "/mai phây-vờ-rịt phút iz chích-cần èn mai phây-vờ-rịt đrinh iz o-rình giút-xờ/",
+        "meaningVi": "Món ăn yêu thích của tôi là thịt gà và đồ uống yêu thích là nước cam ép."
+      },
+      {
+        "id": "sp15-08-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Who usually cooks in your family?",
+        "examinerPronVi": "/hu diu-giu-ờ-li cúc-xờ in dio pha-mi-li?/",
+        "examinerVi": "Trong gia đình bạn ai thường là người nấu ăn?",
+        "english": "My mom usually cooks dinner, and I help her wash the vegetables.",
+        "pronunciationVi": "/mai măm diu-giu-ờ-li cúc-xờ đin-nờ, èn ai heo-pờ hơ uót-sờ đờ vét-giơ-tơ-bồz/",
+        "meaningVi": "Mẹ tôi thường nấu bữa tối, và tôi phụ mẹ rửa rau củ."
+      },
+      {
+        "id": "sp15-08-6",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What time do you usually have dinner?",
+        "examinerPronVi": "/uót tai-mờ đu diu diu-giu-ờ-li ha-vờ đin-nờ?/",
+        "examinerVi": "Bạn thường ăn tối lúc mấy giờ?",
+        "english": "We usually have dinner together at 7 pm every evening.",
+        "pronunciationVi": "/ui diu-giu-ờ-li ha-vờ đin-nờ tu-ge-đờ ét xe-vần pi-em e-vri ív-ninh/",
+        "meaningVi": "Chúng tôi thường ăn tối cùng nhau lúc 7 giờ mỗi buổi tối."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-09",
+    "topicNumber": 9,
+    "titleEn": "Last Holiday",
+    "titleVi": "Kỳ nghỉ trước",
+    "unitNote": "Unit 4.2",
+    "tipVi": "Lưu ý sửa lỗi vở ghi: đi nghỉ mát ở đâu phải dùng giới từ “to” (went on holiday to Sam Son Beach), không dùng “in”.",
+    "sentences": [
+      {
+        "id": "sp15-09-1",
+        "examinerQuestion": "Tell me about your last holiday. Where did you go?",
+        "examinerPronVi": "/teo mi ờ-bao dio lát-xtờ ho-li-đây. ue-ờ đít diu gô?/",
+        "examinerVi": "Hãy kể về kỳ nghỉ vừa qua của bạn. Bạn đã đi đâu?",
+        "english": "Last summer I went on holiday to Sam Son Beach with my family.",
+        "pronunciationVi": "/lát-xtờ xăm-mờ ai uen on ho-li-đây tu sầm-sơn bích uít mai pha-mi-li/",
+        "meaningVi": "Mùa hè năm ngoái tôi đã đi nghỉ mát ở biển Sầm Sơn cùng gia đình.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-09-2",
+        "examinerQuestion": "What was it like?",
+        "examinerPronVi": "/uót uơz ít lai-kờ?/",
+        "examinerVi": "Chuyến đi đó như thế nào?",
+        "english": "It was a beautiful beach and a good chance to gather together.",
+        "pronunciationVi": "/ít uơz ờ biu-ti-phồ bích èn ờ gút chan-xờ tu ga-đờ tu-ge-đờ/",
+        "meaningVi": "Đó là một bãi biển đẹp và là cơ hội tốt để cả nhà quây quần bên nhau.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-09-3",
+        "examinerQuestion": "How did you get there?",
+        "examinerPronVi": "/hao đít diu ghét đe-ờ?/",
+        "examinerVi": "Gia đình bạn đi tới đó bằng phương tiện gì?",
+        "english": "We went by bus.",
+        "pronunciationVi": "/ui uen bai bắt-xờ/",
+        "meaningVi": "Chúng tôi đi bằng xe buýt.",
+        "variants": [
+          {
+            "label": "Đi xe buýt (bus)",
+            "english": "We went by bus.",
+            "pronunciationVi": "/ui uen bai bắt-xờ/",
+            "meaningVi": "Chúng tôi đi bằng xe buýt."
+          },
+          {
+            "label": "Đi ô tô (car)",
+            "english": "We went by car.",
+            "pronunciationVi": "/ui uen bai ca/",
+            "meaningVi": "Chúng tôi đi bằng ô tô."
+          }
+        ],
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-09-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "How long did you stay there?",
+        "examinerPronVi": "/hao long đít diu xtây đe-ờ?/",
+        "examinerVi": "Gia đình bạn đã ở lại đó trong bao lâu?",
+        "english": "We stayed at a small hotel near Sam Son Beach for 3 days.",
+        "pronunciationVi": "/ui xtây-đờ ét ờ xmôl hô-teo nia sầm-sơn bích pho thri đâyz/",
+        "meaningVi": "Chúng tôi đã ở tại một khách sạn nhỏ gần biển Sầm Sơn trong 3 ngày."
+      },
+      {
+        "id": "sp15-09-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What did you do on your holiday?",
+        "examinerPronVi": "/uót đít diu đu on dio ho-li-đây?/",
+        "examinerVi": "Bạn đã làm gì trong kỳ nghỉ đó?",
+        "english": "We swam in the sea, ate fresh fish and took a lot of photos.",
+        "pronunciationVi": "/ui xuem in đờ xi, ết phrét-sờ phít-sờ èn túc ờ lót ờv phâu-tôz/",
+        "meaningVi": "Chúng tôi đã bơi dưới biển, ăn cá tươi và chụp rất nhiều ảnh."
+      },
+      {
+        "id": "sp15-09-6",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Where are you going for your next holiday?",
+        "examinerPronVi": "/ue-ờ a diu gô-inh pho dio néc-xtờ ho-li-đây?/",
+        "examinerVi": "Kỳ nghỉ sắp tới bạn dự định đi đâu?",
+        "english": "Next summer I am going to visit Da Nang with my family.",
+        "pronunciationVi": "/néc-xtờ xăm-mờ ai em gô-inh tu vi-zịt đà-nẵng uít mai pha-mi-li/",
+        "meaningVi": "Mùa hè tới tôi dự định đi thăm Đà Nẵng cùng gia đình."
+      }
+    ],
+    "categoryGroup": "15.1"
+  },
+  {
+    "id": "sp15-topic-10",
+    "topicNumber": 10,
+    "titleEn": "Free Time",
+    "titleVi": "Thời gian rảnh",
+    "unitNote": "Unit 11",
+    "tipVi": "Mẹo thi Speaking Part 1: Sửa lỗi “I likes” → “I like”; hãy giữ thống nhất 1 hoạt động (nghe nhạc) xuyên suốt các câu hỏi để không bị lúng túng!",
+    "sentences": [
+      {
+        "id": "sp15-10-1",
+        "examinerQuestion": "What do you do in your free time?",
+        "examinerPronVi": "/uót đu diu đu in dio phri tai-mờ?/",
+        "examinerVi": "Bạn thường làm gì vào thời gian rảnh?",
+        "english": "In my free time I often listen to music because it helps me relax.",
+        "pronunciationVi": "/in mai phri tai-mờ ai óp-phần lít-xần tu miu-zíc bi-côz ít heo-pờz mi ri-lác-xờ/",
+        "meaningVi": "Vào thời gian rảnh tôi thường nghe nhạc vì nó giúp tôi thư giãn.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-10-2",
+        "examinerQuestion": "Where and how often do you do it?",
+        "examinerPronVi": "/ue-ờ èn hao óp-phần đu diu đu ít?/",
+        "examinerVi": "Bạn làm việc đó ở đâu và thường xuyên như thế nào?",
+        "english": "I do it in my bedroom every day.",
+        "pronunciationVi": "/ai đu ít in mai bét-rum e-vri đây/",
+        "meaningVi": "Tôi làm việc đó trong phòng ngủ của mình mỗi ngày.",
+        "sourceTag": "15.1"
+      },
+      {
+        "id": "sp15-10-3",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "What kind of music do you like listening to?",
+        "examinerPronVi": "/uót kai-nờ ờv miu-zíc đu diu lai-kờ lít-xần-ninh tu?/",
+        "examinerVi": "Bạn thích nghe thể loại nhạc nào?",
+        "english": "I like listening to pop music and simple English songs.",
+        "pronunciationVi": "/ai lai-kờ lít-xần-ninh tu póp miu-zíc èn xim-pồ ing-glít-sờ xong-zờ/",
+        "meaningVi": "Tôi thích nghe nhạc trẻ (pop) và các bài hát tiếng Anh đơn giản."
+      },
+      {
+        "id": "sp15-10-4",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Who do you spend your free time with at the weekend?",
+        "examinerPronVi": "/hu đu diu xpen dio phri tai-mờ uít ét đờ uíc-en?/",
+        "examinerVi": "Cuối tuần bạn thường dành thời gian rảnh ở bên ai?",
+        "english": "At the weekend, I spend my free time with my family or my close friends.",
+        "pronunciationVi": "/ét đờ uíc-en, ai xpen mai phri tai-mờ uít mai pha-mi-li o mai clâu-xờ phren-zờ/",
+        "meaningVi": "Vào cuối tuần, tôi dành thời gian rảnh bên gia đình hoặc bạn thân."
+      },
+      {
+        "id": "sp15-10-5",
+        "sourceTag": "A2 mở rộng",
+        "examinerQuestion": "Do you prefer staying at home or going out in your free time?",
+        "examinerPronVi": "/đu diu pri-phơ xtây-inh ét hôm o gô-inh ao in dio phri tai-mờ?/",
+        "examinerVi": "Khi rảnh bạn thích ở nhà hay đi ra ngoài hơn?",
+        "english": "I prefer staying at home listening to music because my bedroom is quiet.",
+        "pronunciationVi": "/ai pri-phơ xtây-inh ét hôm lít-xần-ninh tu miu-zíc bi-côz mai bét-rum iz kuai-ợt/",
+        "meaningVi": "Tôi thích ở nhà nghe nhạc hơn vì phòng ngủ của tôi yên tĩnh."
+      }
+    ],
+    "categoryGroup": "15.1"
+  }
+]

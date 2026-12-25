@@ -1,0 +1,1369 @@
+[
+  {
+    "id": "spk-card-01",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 01 – Animal World Zoo",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "weather",
+    "source_page": 51,
+    "questions": [
+      {
+        "id": "spk-card-01-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "weather",
+        "numberLabel": "1–5",
+        "prompt": "Animal World Zoo",
+        "posterTitle": "Animal World Zoo",
+        "posterLines": [
+          "Open every day of the year • 9.00 am – 6.00 pm",
+          "Elephants, lions, bears and much more",
+          "Tickets: Adults £12 | Children £6",
+          "2 kilometres from town centre"
+        ],
+        "cues": [
+          {
+            "cue": "name / zoo?",
+            "modelQuestion": "What is the name of the zoo?",
+            "modelAnswer": "It's called Animal World Zoo.",
+            "meaning_vi": "Hỏi tên sở thú"
+          },
+          {
+            "cue": "where?",
+            "modelQuestion": "Where is the zoo?",
+            "modelAnswer": "It's two kilometres from the town centre.",
+            "meaning_vi": "Hỏi vị trí sở thú"
+          },
+          {
+            "cue": "child's ticket? £?",
+            "modelQuestion": "How much is a child's ticket?",
+            "modelAnswer": "A child's ticket costs £6.",
+            "meaning_vi": "Hỏi giá vé trẻ em"
+          },
+          {
+            "cue": "what animals?",
+            "modelQuestion": "What animals can we see there?",
+            "modelAnswer": "You can see elephants, lions, bears and many other animals.",
+            "meaning_vi": "Hỏi có những loài vật nào"
+          },
+          {
+            "cue": "open tomorrow?",
+            "modelQuestion": "Is it open tomorrow?",
+            "modelAnswer": "Yes, it's open every day of the year from 9 a.m. to 6 p.m.",
+            "meaning_vi": "Hỏi ngày mai có mở cửa không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 51,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-02",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 02 – Horse for Sale",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "weather",
+    "source_page": 51,
+    "questions": [
+      {
+        "id": "spk-card-02-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "weather",
+        "numberLabel": "1–5",
+        "prompt": "HORSE FOR SALE",
+        "posterTitle": "HORSE FOR SALE",
+        "posterLines": [
+          "£500 to a good home • Six years old",
+          "Brown with white face",
+          "Small and friendly – good for children",
+          "Call Garden Farm on 997551"
+        ],
+        "cues": [
+          {
+            "cue": "big horse?",
+            "modelQuestion": "Is it a big horse?",
+            "modelAnswer": "No, it's small and friendly.",
+            "meaning_vi": "Hỏi con ngựa có to không"
+          },
+          {
+            "cue": "colour?",
+            "modelQuestion": "What colour is the horse?",
+            "modelAnswer": "It's brown with a white face.",
+            "meaning_vi": "Hỏi màu lông ngựa"
+          },
+          {
+            "cue": "price?",
+            "modelQuestion": "How much does it cost?",
+            "modelAnswer": "It costs £500.",
+            "meaning_vi": "Hỏi giá bán"
+          },
+          {
+            "cue": "age?",
+            "modelQuestion": "How old is the horse?",
+            "modelAnswer": "It's six years old.",
+            "meaning_vi": "Hỏi tuổi của ngựa"
+          },
+          {
+            "cue": "more information? ☎?",
+            "modelQuestion": "What number can I call for more information?",
+            "modelAnswer": "You can call Garden Farm on 997551.",
+            "meaning_vi": "Hỏi số điện thoại liên hệ"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 51,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-03",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 03 – Car Museum (36 Spring Road)",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "travel",
+    "source_page": 51,
+    "questions": [
+      {
+        "id": "spk-card-03-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "travel",
+        "numberLabel": "1–5",
+        "prompt": "CAR MUSEUM – 36 Spring Road",
+        "posterTitle": "CAR MUSEUM – 36 Spring Road",
+        "posterLines": [
+          "Open every day of the year • 10 am – 6 pm",
+          "Cars from 1890 until today",
+          "Entrance free",
+          "For information: ☎ 723619"
+        ],
+        "cues": [
+          {
+            "cue": "very old cars?",
+            "modelQuestion": "Are there any very old cars?",
+            "modelAnswer": "Yes, there are cars from 1890 until today.",
+            "meaning_vi": "Hỏi có xe cổ không"
+          },
+          {
+            "cue": "time / close?",
+            "modelQuestion": "What time does the museum close?",
+            "modelAnswer": "It closes at 6 p.m.",
+            "meaning_vi": "Hỏi giờ đóng cửa"
+          },
+          {
+            "cue": "open / weekends?",
+            "modelQuestion": "Is it open at weekends?",
+            "modelAnswer": "Yes, it's open every day of the year.",
+            "meaning_vi": "Hỏi cuối tuần có mở không"
+          },
+          {
+            "cue": "address?",
+            "modelQuestion": "What is the address of the museum?",
+            "modelAnswer": "It's at 36 Spring Road.",
+            "meaning_vi": "Hỏi địa chỉ bảo tàng"
+          },
+          {
+            "cue": "more information? ☎?",
+            "modelQuestion": "How can I get more information?",
+            "modelAnswer": "You can phone 723619.",
+            "meaning_vi": "Hỏi số điện thoại thông tin"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 51,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-04",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 04 – Visit Greystone Castle",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "places",
+    "source_page": 51,
+    "questions": [
+      {
+        "id": "spk-card-04-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "places",
+        "numberLabel": "1–5",
+        "prompt": "Visit Greystone Castle",
+        "posterTitle": "Visit Greystone Castle",
+        "posterLines": [
+          "Over 500 years old",
+          "Tickets: £4 | Family Ticket: £12",
+          "Castle shop with postcards, snacks and drinks",
+          "Free parking"
+        ],
+        "cues": [
+          {
+            "cue": "name / castle?",
+            "modelQuestion": "What is the name of the castle?",
+            "modelAnswer": "It's called Greystone Castle.",
+            "meaning_vi": "Hỏi tên lâu đài"
+          },
+          {
+            "cue": "age?",
+            "modelQuestion": "How old is the castle?",
+            "modelAnswer": "It's over 500 years old.",
+            "meaning_vi": "Hỏi tuổi của lâu đài"
+          },
+          {
+            "cue": "restaurant?",
+            "modelQuestion": "Is there a restaurant there?",
+            "modelAnswer": "No, but there is a castle shop selling snacks and drinks.",
+            "meaning_vi": "Hỏi có nhà hàng không"
+          },
+          {
+            "cue": "family ticket? £?",
+            "modelQuestion": "How much is a family ticket?",
+            "modelAnswer": "A family ticket is £12.",
+            "meaning_vi": "Hỏi giá vé gia đình"
+          },
+          {
+            "cue": "car park?",
+            "modelQuestion": "Is there a car park?",
+            "modelAnswer": "Yes, there is free parking.",
+            "meaning_vi": "Hỏi có bãi đỗ xe không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 51,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-05",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 05 – North London Language School",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "people_jobs",
+    "source_page": 52,
+    "questions": [
+      {
+        "id": "spk-card-05-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "people_jobs",
+        "numberLabel": "1–5",
+        "prompt": "North London Language School – 6, Mill Road",
+        "posterTitle": "North London Language School – 6, Mill Road",
+        "posterLines": [
+          "BUSINESS ENGLISH COURSE",
+          "Starts April 29 • Ends May 24",
+          "4-week course • 15 hours every week",
+          "Course fee: £180"
+        ],
+        "cues": [
+          {
+            "cue": "name of school?",
+            "modelQuestion": "What is the name of the school?",
+            "modelAnswer": "It's North London Language School.",
+            "meaning_vi": "Hỏi tên trường"
+          },
+          {
+            "cue": "English classes?",
+            "modelQuestion": "What kind of English classes do they have?",
+            "modelAnswer": "They have a Business English course.",
+            "meaning_vi": "Hỏi loại lớp tiếng Anh"
+          },
+          {
+            "cue": "number of hours?",
+            "modelQuestion": "How many hours are there every week?",
+            "modelAnswer": "There are 15 hours of classes every week.",
+            "meaning_vi": "Hỏi số giờ học mỗi tuần"
+          },
+          {
+            "cue": "price? £?",
+            "modelQuestion": "How much does the course cost?",
+            "modelAnswer": "It costs £180 for four weeks.",
+            "meaning_vi": "Hỏi học phí"
+          },
+          {
+            "cue": "begin?",
+            "modelQuestion": "When does the course begin?",
+            "modelAnswer": "It starts on April 29th.",
+            "meaning_vi": "Hỏi ngày khai giảng"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 52,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-06",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 06 – Peter's Party",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "family",
+    "source_page": 52,
+    "questions": [
+      {
+        "id": "spk-card-06-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "family",
+        "numberLabel": "1–5",
+        "prompt": "COME TO PETER'S PARTY",
+        "posterTitle": "COME TO PETER'S PARTY",
+        "posterLines": [
+          "HE'S PASSED HIS SCHOOL EXAMS!!",
+          "GARDEN ROOM, GRAND HOTEL",
+          "SATURDAY NIGHT • 8 – 11.30 p.m.",
+          "LIVE MUSIC! • DISCO!"
+        ],
+        "cues": [
+          {
+            "cue": "where?",
+            "modelQuestion": "Where is the party?",
+            "modelAnswer": "It's in the Garden Room at the Grand Hotel.",
+            "meaning_vi": "Hỏi địa điểm tổ chức tiệc"
+          },
+          {
+            "cue": "whose party?",
+            "modelQuestion": "Whose party is it?",
+            "modelAnswer": "It's Peter's party.",
+            "meaning_vi": "Hỏi bữa tiệc của ai"
+          },
+          {
+            "cue": "why?",
+            "modelQuestion": "Why is he having a party?",
+            "modelAnswer": "Because he has passed his school exams.",
+            "meaning_vi": "Hỏi lý do mở tiệc"
+          },
+          {
+            "cue": "finish? 🕒?",
+            "modelQuestion": "What time does the party finish?",
+            "modelAnswer": "It finishes at 11.30 p.m.",
+            "meaning_vi": "Hỏi giờ kết thúc"
+          },
+          {
+            "cue": "dance?",
+            "modelQuestion": "Can we dance at the party?",
+            "modelAnswer": "Yes, there will be live music and a disco.",
+            "meaning_vi": "Hỏi có khiêu vũ không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 52,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-07",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 07 – Happy Days Club",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "people_jobs",
+    "source_page": 52,
+    "questions": [
+      {
+        "id": "spk-card-07-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "people_jobs",
+        "numberLabel": "1–5",
+        "prompt": "Happy Days Club",
+        "posterTitle": "Happy Days Club",
+        "posterLines": [
+          "FOR YOUNG PEOPLE FROM 12–18 YEARS",
+          "Every Friday • 7.30–10.30 pm",
+          "29 Milton Street • Just £1 per week",
+          "Games – music – dancing and lots more"
+        ],
+        "cues": [
+          {
+            "cue": "name?",
+            "modelQuestion": "What is the name of the club?",
+            "modelAnswer": "It's called Happy Days Club.",
+            "meaning_vi": "Hỏi tên câu lạc bộ"
+          },
+          {
+            "cue": "when?",
+            "modelQuestion": "When does the club meet?",
+            "modelAnswer": "Every Friday from 7.30 to 10.30 p.m.",
+            "meaning_vi": "Hỏi thời gian sinh hoạt"
+          },
+          {
+            "cue": "what / do?",
+            "modelQuestion": "What can you do there?",
+            "modelAnswer": "You can play games, listen to music and dance.",
+            "meaning_vi": "Hỏi các hoạt động tại CLB"
+          },
+          {
+            "cue": "where?",
+            "modelQuestion": "Where is the club?",
+            "modelAnswer": "It's at 29 Milton Street.",
+            "meaning_vi": "Hỏi địa chỉ CLB"
+          },
+          {
+            "cue": "cost? £?",
+            "modelQuestion": "How much does it cost?",
+            "modelAnswer": "It's just £1 per week.",
+            "meaning_vi": "Hỏi phí tham gia"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 52,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-08",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 08 – Sandon Air Museum",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "travel",
+    "source_page": 52,
+    "questions": [
+      {
+        "id": "spk-card-08-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "travel",
+        "numberLabel": "1–5",
+        "prompt": "SANDON AIR MUSEUM",
+        "posterTitle": "SANDON AIR MUSEUM",
+        "posterLines": [
+          "More than 70 aeroplanes to look at",
+          "OPEN DAILY 10 am – 6 pm",
+          "Shop with books and postcards • Large free car park",
+          "Tickets: Adults £8.00 | Students £5.00"
+        ],
+        "cues": [
+          {
+            "cue": "what / see?",
+            "modelQuestion": "What can we see at the museum?",
+            "modelAnswer": "You can see more than 70 aeroplanes.",
+            "meaning_vi": "Hỏi có gì xem tại bảo tàng"
+          },
+          {
+            "cue": "open / weekends?",
+            "modelQuestion": "Is it open at weekends?",
+            "modelAnswer": "Yes, it's open daily from 10 a.m. to 6 p.m.",
+            "meaning_vi": "Hỏi mở cửa cuối tuần không"
+          },
+          {
+            "cue": "student ticket? £?",
+            "modelQuestion": "How much is a student ticket?",
+            "modelAnswer": "A student ticket is £5.00.",
+            "meaning_vi": "Hỏi giá vé sinh viên"
+          },
+          {
+            "cue": "car park?",
+            "modelQuestion": "Is there a car park?",
+            "modelAnswer": "Yes, there is a large free car park.",
+            "meaning_vi": "Hỏi có bãi đỗ xe không"
+          },
+          {
+            "cue": "buy / postcard?",
+            "modelQuestion": "Can I buy a postcard there?",
+            "modelAnswer": "Yes, there is a shop with books and postcards.",
+            "meaning_vi": "Hỏi mua bưu thiếp được không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 52,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-09",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 09 – The Present (English Made Easy)",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "shopping",
+    "source_page": 53,
+    "questions": [
+      {
+        "id": "spk-card-09-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "shopping",
+        "numberLabel": "1–5",
+        "prompt": "THE PRESENT – Book 'English Made Easy'",
+        "posterTitle": "THE PRESENT – Book 'English Made Easy'",
+        "posterLines": [
+          "Card: \"To David, Happy Birthday from all your friends\"",
+          "Receipt: WHITE'S BOOKSHOP",
+          "Book: ENGLISH MADE EASY",
+          "TOTAL: £6.99 – THANK YOU"
+        ],
+        "cues": [
+          {
+            "cue": "who for?",
+            "modelQuestion": "Who is the present for?",
+            "modelAnswer": "It's for David.",
+            "meaning_vi": "Hỏi món quà tặng ai"
+          },
+          {
+            "cue": "why?",
+            "modelQuestion": "Why did they buy him a present?",
+            "modelAnswer": "Because it's his birthday.",
+            "meaning_vi": "Hỏi nhân dịp gì"
+          },
+          {
+            "cue": "name of book?",
+            "modelQuestion": "What is the name of the book?",
+            "modelAnswer": "It's called 'English Made Easy'.",
+            "meaning_vi": "Hỏi tên cuốn sách"
+          },
+          {
+            "cue": "price? £?",
+            "modelQuestion": "How much did the book cost?",
+            "modelAnswer": "It cost £6.99.",
+            "meaning_vi": "Hỏi giá tiền cuốn sách"
+          },
+          {
+            "cue": "shop?",
+            "modelQuestion": "Which shop did they buy it from?",
+            "modelAnswer": "They bought it at White's Bookshop.",
+            "meaning_vi": "Hỏi mua ở hiệu sách nào"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 53,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-10",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 10 – New England Bookshop",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "shopping",
+    "source_page": 53,
+    "questions": [
+      {
+        "id": "spk-card-10-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "shopping",
+        "numberLabel": "1–5",
+        "prompt": "New England Bookshop – 18 Preston Road",
+        "posterTitle": "New England Bookshop – 18 Preston Road",
+        "posterLines": [
+          "Largest bookshop in town",
+          "BOOKS FOR LANGUAGE LEARNING • DICTIONARIES • TRAVEL BOOKS",
+          "Monday – Friday: 9 a.m. – 8 p.m.",
+          "Tel: 713880"
+        ],
+        "cues": [
+          {
+            "cue": "name of bookshop?",
+            "modelQuestion": "What is the name of the bookshop?",
+            "modelAnswer": "It's New England Bookshop.",
+            "meaning_vi": "Hỏi tên hiệu sách"
+          },
+          {
+            "cue": "English dictionaries?",
+            "modelQuestion": "Do they sell English dictionaries?",
+            "modelAnswer": "Yes, they sell dictionaries, language books and travel books.",
+            "meaning_vi": "Hỏi có bán từ điển không"
+          },
+          {
+            "cue": "closing time?",
+            "modelQuestion": "What time does the bookshop close?",
+            "modelAnswer": "It closes at 8 p.m.",
+            "meaning_vi": "Hỏi giờ đóng cửa"
+          },
+          {
+            "cue": "open Saturday?",
+            "modelQuestion": "Is it open on Saturday?",
+            "modelAnswer": "No, it's only open from Monday to Friday.",
+            "meaning_vi": "Hỏi thứ Bảy có mở không"
+          },
+          {
+            "cue": "address?",
+            "modelQuestion": "What is the address?",
+            "modelAnswer": "It's 18 Preston Road.",
+            "meaning_vi": "Hỏi địa chỉ hiệu sách"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 53,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-11",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 11 – School Bus Trip to London",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "travel",
+    "source_page": 53,
+    "questions": [
+      {
+        "id": "spk-card-11-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "travel",
+        "numberLabel": "1–5",
+        "prompt": "SCHOOL BUS TRIP TO LONDON",
+        "posterTitle": "SCHOOL BUS TRIP TO LONDON",
+        "posterLines": [
+          "Saturday 24th April",
+          "Morning – Buckingham Palace",
+          "Lunch – 1.00 p.m.",
+          "Afternoon – shopping in Oxford Street",
+          "TAKE YOUR RAINCOAT!!"
+        ],
+        "cues": [
+          {
+            "cue": "where to?",
+            "modelQuestion": "Where is the school trip going?",
+            "modelAnswer": "It's going to London.",
+            "meaning_vi": "Hỏi đi dã ngoại ở đâu"
+          },
+          {
+            "cue": "day?",
+            "modelQuestion": "What day is the trip?",
+            "modelAnswer": "It's on Saturday 24th April.",
+            "meaning_vi": "Hỏi đi vào ngày nào"
+          },
+          {
+            "cue": "visit?",
+            "modelQuestion": "What will we visit?",
+            "modelAnswer": "We will visit Buckingham Palace in the morning and go shopping in Oxford Street in the afternoon.",
+            "meaning_vi": "Hỏi tham quan những đâu"
+          },
+          {
+            "cue": "take anything?",
+            "modelQuestion": "Do we need to take anything?",
+            "modelAnswer": "Yes, you should take your raincoat.",
+            "meaning_vi": "Hỏi cần mang theo gì"
+          },
+          {
+            "cue": "lunch? 🕒?",
+            "modelQuestion": "What time is lunch?",
+            "modelAnswer": "Lunch is at 1.00 p.m.",
+            "meaning_vi": "Hỏi giờ ăn trưa"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 53,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-12",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 12 – Swimming Pool (Orford Sports Centre)",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "places",
+    "source_page": 53,
+    "questions": [
+      {
+        "id": "spk-card-12-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "places",
+        "numberLabel": "1–5",
+        "prompt": "SWIMMING POOL – ORFORD SPORTS CENTRE",
+        "posterTitle": "SWIMMING POOL – ORFORD SPORTS CENTRE",
+        "posterLines": [
+          "Address: NORMAN ROAD",
+          "Times: Mon–Sat 7.30 a.m. – 8.00 p.m. | Sun 8.00 a.m. – 6.30 p.m.",
+          "Tickets: Adults £1.75 | Under 16s 70p",
+          "Swimming Lessons for Children: Saturday morning",
+          "Café: Open every day"
+        ],
+        "cues": [
+          {
+            "cue": "opening times?",
+            "modelQuestion": "What are the opening times?",
+            "modelAnswer": "It's open 7.30 a.m. to 8 p.m. Monday to Saturday, and 8 a.m. to 6.30 p.m. on Sunday.",
+            "meaning_vi": "Hỏi giờ mở cửa"
+          },
+          {
+            "cue": "price? £?",
+            "modelQuestion": "How much are the tickets?",
+            "modelAnswer": "Tickets are £1.75 for adults and 70 pence for under-16s.",
+            "meaning_vi": "Hỏi giá vé bơi"
+          },
+          {
+            "cue": "address?",
+            "modelQuestion": "Where is the swimming pool?",
+            "modelAnswer": "It's at Orford Sports Centre on Norman Road.",
+            "meaning_vi": "Hỏi địa chỉ hồ bơi"
+          },
+          {
+            "cue": "café?",
+            "modelQuestion": "Is there a café?",
+            "modelAnswer": "Yes, the café is open every day.",
+            "meaning_vi": "Hỏi có quán cà phê không"
+          },
+          {
+            "cue": "lessons for children?",
+            "modelQuestion": "Are there swimming lessons for children?",
+            "modelAnswer": "Yes, there are lessons for children on Saturday morning.",
+            "meaning_vi": "Hỏi có lớp dạy bơi trẻ em không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 53,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-13",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 13 – Cheap Flights (London to Hong Kong)",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "travel",
+    "source_page": 53,
+    "questions": [
+      {
+        "id": "spk-card-13-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "travel",
+        "numberLabel": "1–5",
+        "prompt": "CHEAP FLIGHTS",
+        "posterTitle": "CHEAP FLIGHTS",
+        "posterLines": [
+          "Internet bookings only: www.cheaptravel.com",
+          "London to Hong Kong • From £400 return",
+          "Every Monday",
+          "New planes with televisions and computer games"
+        ],
+        "cues": [
+          {
+            "cue": "where / fly to?",
+            "modelQuestion": "Where do the planes fly to?",
+            "modelAnswer": "They fly from London to Hong Kong.",
+            "meaning_vi": "Hỏi bay tới đâu"
+          },
+          {
+            "cue": "cost?",
+            "modelQuestion": "How much does a flight cost?",
+            "modelAnswer": "Return tickets start from £400.",
+            "meaning_vi": "Hỏi giá vé máy bay"
+          },
+          {
+            "cue": "fly / weekends?",
+            "modelQuestion": "Do they fly at weekends?",
+            "modelAnswer": "No, they only fly every Monday.",
+            "meaning_vi": "Hỏi cuối tuần có chuyến bay không"
+          },
+          {
+            "cue": "TV / plane?",
+            "modelQuestion": "Are there televisions on the plane?",
+            "modelAnswer": "Yes, the new planes have televisions and computer games.",
+            "meaning_vi": "Hỏi trên máy bay có TV không"
+          },
+          {
+            "cue": "internet address?",
+            "modelQuestion": "What is the website address?",
+            "modelAnswer": "It's www.cheaptravel.com.",
+            "meaning_vi": "Hỏi địa chỉ trang web đặt vé"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 53,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-14",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 14 – International College Summer Picnic",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "food",
+    "source_page": 54,
+    "questions": [
+      {
+        "id": "spk-card-14-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "food",
+        "numberLabel": "1–5",
+        "prompt": "International College – Summer Picnic",
+        "posterTitle": "International College – Summer Picnic",
+        "posterLines": [
+          "Come to our summer picnic in Victoria Park",
+          "Saturday 29th June • Starts 4 pm",
+          "Dance to the music of The Starmen",
+          "Please bring food"
+        ],
+        "cues": [
+          {
+            "cue": "where / picnic?",
+            "modelQuestion": "Where is the picnic?",
+            "modelAnswer": "It's in Victoria Park.",
+            "meaning_vi": "Hỏi địa điểm dã ngoại"
+          },
+          {
+            "cue": "date?",
+            "modelQuestion": "What date is the picnic?",
+            "modelAnswer": "It's on Saturday 29th June.",
+            "meaning_vi": "Hỏi ngày tổ chức"
+          },
+          {
+            "cue": "start? 🕒?",
+            "modelQuestion": "What time does it start?",
+            "modelAnswer": "It starts at 4 p.m.",
+            "meaning_vi": "Hỏi mấy giờ bắt đầu"
+          },
+          {
+            "cue": "what / take?",
+            "modelQuestion": "What should we take?",
+            "modelAnswer": "Please bring some food.",
+            "meaning_vi": "Hỏi cần mang theo gì"
+          },
+          {
+            "cue": "music?",
+            "modelQuestion": "Will there be any music?",
+            "modelAnswer": "Yes, you can dance to the music of The Starmen.",
+            "meaning_vi": "Hỏi có âm nhạc không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 54,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-15",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 15 – Summer Palace Restaurant",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "food",
+    "source_page": 54,
+    "questions": [
+      {
+        "id": "spk-card-15-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "food",
+        "numberLabel": "1–5",
+        "prompt": "SUMMER PALACE RESTAURANT",
+        "posterTitle": "SUMMER PALACE RESTAURANT",
+        "posterLines": [
+          "The best Chinese food in town!",
+          "** Special meals for children **",
+          "Also 10 tables in our pretty garden",
+          "To book a table – call 813729"
+        ],
+        "cues": [
+          {
+            "cue": "name / restaurant?",
+            "modelQuestion": "What is the name of the restaurant?",
+            "modelAnswer": "It's called Summer Palace Restaurant.",
+            "meaning_vi": "Hỏi tên nhà hàng"
+          },
+          {
+            "cue": "what kind / food?",
+            "modelQuestion": "What kind of food do they serve?",
+            "modelAnswer": "They serve Chinese food.",
+            "meaning_vi": "Hỏi phục vụ ẩm thực gì"
+          },
+          {
+            "cue": "eat outside?",
+            "modelQuestion": "Can we eat outside?",
+            "modelAnswer": "Yes, there are ten tables in their pretty garden.",
+            "meaning_vi": "Hỏi ngồi ăn ngoài trời được không"
+          },
+          {
+            "cue": "good for families?",
+            "modelQuestion": "Is it good for families with children?",
+            "modelAnswer": "Yes, they have special meals for children.",
+            "meaning_vi": "Hỏi có phù hợp cho gia đình không"
+          },
+          {
+            "cue": "telephone number?",
+            "modelQuestion": "What is the telephone number to book a table?",
+            "modelAnswer": "It's 813729.",
+            "meaning_vi": "Hỏi số điện thoại đặt bàn"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 54,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-16",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 16 – Fit World Sports Shop",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "clothes",
+    "source_page": 54,
+    "questions": [
+      {
+        "id": "spk-card-16-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "clothes",
+        "numberLabel": "1–5",
+        "prompt": "Fit World Sports Shop – 6 Bell Street",
+        "posterTitle": "Fit World Sports Shop – 6 Bell Street",
+        "posterLines": [
+          "Clothes for all sports • For adults and children",
+          "Low prices on everything",
+          "Open Monday – Saturday 9am – 5pm"
+        ],
+        "cues": [
+          {
+            "cue": "open every day?",
+            "modelQuestion": "Is the shop open every day?",
+            "modelAnswer": "No, it's open Monday to Saturday, and closed on Sunday.",
+            "meaning_vi": "Hỏi mở cửa mọi ngày không"
+          },
+          {
+            "cue": "address?",
+            "modelQuestion": "What is the address of the shop?",
+            "modelAnswer": "It's 6 Bell Street.",
+            "meaning_vi": "Hỏi địa chỉ cửa hàng"
+          },
+          {
+            "cue": "sell tennis shoes?",
+            "modelQuestion": "Do they sell tennis clothes or shoes?",
+            "modelAnswer": "Yes, they sell clothes for all sports.",
+            "meaning_vi": "Hỏi có bán đồ thể thao/quần vợt không"
+          },
+          {
+            "cue": "expensive?",
+            "modelQuestion": "Is the shop expensive?",
+            "modelAnswer": "No, they have low prices on everything.",
+            "meaning_vi": "Hỏi giá có đắt không"
+          },
+          {
+            "cue": "clothes / children?",
+            "modelQuestion": "Do they have sports clothes for children?",
+            "modelAnswer": "Yes, they have clothes for both adults and children.",
+            "meaning_vi": "Hỏi có đồ cho trẻ em không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 54,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-17",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 17 – Town Running Race",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "body",
+    "source_page": 54,
+    "questions": [
+      {
+        "id": "spk-card-17-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "body",
+        "numberLabel": "1–5",
+        "prompt": "TOWN RUNNING RACE",
+        "posterTitle": "TOWN RUNNING RACE",
+        "posterLines": [
+          "Saturday 14th June",
+          "From Clifton Bridge to Market Square",
+          "For adults and children over 12 years old",
+          "Great prizes – new sports clothes and trainers",
+          "Call 848244"
+        ],
+        "cues": [
+          {
+            "cue": "when / race?",
+            "modelQuestion": "When is the running race?",
+            "modelAnswer": "It's on Saturday 14th June.",
+            "meaning_vi": "Hỏi ngày tổ chức cuộc đua"
+          },
+          {
+            "cue": "for everyone?",
+            "modelQuestion": "Can everyone enter the race?",
+            "modelAnswer": "It's for adults and children over 12 years old.",
+            "meaning_vi": "Hỏi mọi lứa tuổi đều tham gia được không"
+          },
+          {
+            "cue": "what / win?",
+            "modelQuestion": "What prizes can you win?",
+            "modelAnswer": "You can win new sports clothes and trainers.",
+            "meaning_vi": "Hỏi giải thưởng là gì"
+          },
+          {
+            "cue": "where / start?",
+            "modelQuestion": "Where does the race start?",
+            "modelAnswer": "It starts at Clifton Bridge and finishes at Market Square.",
+            "meaning_vi": "Hỏi điểm xuất phát ở đâu"
+          },
+          {
+            "cue": "more information? ☎?",
+            "modelQuestion": "What number can I call for more information?",
+            "modelAnswer": "You can call 848244.",
+            "meaning_vi": "Hỏi số điện thoại hỏi thông tin"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 54,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-18",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 18 – City Sports Sale",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "shopping",
+    "source_page": 55,
+    "questions": [
+      {
+        "id": "spk-card-18-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "shopping",
+        "numberLabel": "1–5",
+        "prompt": "City Sports – 14 High Street",
+        "posterTitle": "City Sports – 14 High Street",
+        "posterLines": [
+          "Sale starts Monday 3 January",
+          "Cheap skis, snowboards and jackets",
+          "Open Monday to Saturday 9 a.m. – 6 p.m.",
+          "For more information call 846730"
+        ],
+        "cues": [
+          {
+            "cue": "address?",
+            "modelQuestion": "What is the shop address?",
+            "modelAnswer": "It's 14 High Street.",
+            "meaning_vi": "Hỏi địa chỉ cửa hàng"
+          },
+          {
+            "cue": "what / sell?",
+            "modelQuestion": "What do they sell in the sale?",
+            "modelAnswer": "They sell cheap skis, snowboards and jackets.",
+            "meaning_vi": "Hỏi cửa hàng bán những gì"
+          },
+          {
+            "cue": "phone number?",
+            "modelQuestion": "What is their phone number?",
+            "modelAnswer": "It's 846730.",
+            "meaning_vi": "Hỏi số điện thoại"
+          },
+          {
+            "cue": "open / Friday?",
+            "modelQuestion": "Is it open on Friday?",
+            "modelAnswer": "Yes, it's open from Monday to Saturday.",
+            "meaning_vi": "Hỏi thứ Sáu có mở cửa không"
+          },
+          {
+            "cue": "close? 🕒?",
+            "modelQuestion": "What time does it close?",
+            "modelAnswer": "It closes at 6 p.m.",
+            "meaning_vi": "Hỏi mấy giờ đóng cửa"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 55,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-19",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 19 – Skiing Holiday (Blue Mountains)",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "travel",
+    "source_page": 55,
+    "questions": [
+      {
+        "id": "spk-card-19-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "travel",
+        "numberLabel": "1–5",
+        "prompt": "SKIING HOLIDAY",
+        "posterTitle": "SKIING HOLIDAY",
+        "posterLines": [
+          "In the beautiful Blue Mountains • 18–24 February",
+          "Only £800! Skis and boots included!",
+          "Stay in comfortable hotel with good views",
+          "Interested? Go to www.holiday.com"
+        ],
+        "cues": [
+          {
+            "cue": "where / holiday?",
+            "modelQuestion": "Where is the skiing holiday?",
+            "modelAnswer": "It's in the Blue Mountains.",
+            "meaning_vi": "Hỏi kỳ nghỉ trượt tuyết ở đâu"
+          },
+          {
+            "cue": "cost / £?",
+            "modelQuestion": "How much does the holiday cost?",
+            "modelAnswer": "It costs £800.",
+            "meaning_vi": "Hỏi chi phí chuyến đi"
+          },
+          {
+            "cue": "when?",
+            "modelQuestion": "When is the holiday?",
+            "modelAnswer": "It's from 18th to 24th February.",
+            "meaning_vi": "Hỏi thời gian chuyến đi"
+          },
+          {
+            "cue": "pay extra / skis and boots?",
+            "modelQuestion": "Do I have to pay extra for skis and boots?",
+            "modelAnswer": "No, skis and boots are included in the price.",
+            "meaning_vi": "Hỏi có tốn thêm tiền thuê ván & giày trượt không"
+          },
+          {
+            "cue": "website?",
+            "modelQuestion": "What is the website?",
+            "modelAnswer": "It's www.holiday.com.",
+            "meaning_vi": "Hỏi địa chỉ trang web"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 55,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-20",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 20 – The Boat Show",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "travel",
+    "source_page": 55,
+    "questions": [
+      {
+        "id": "spk-card-20-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "travel",
+        "numberLabel": "1–5",
+        "prompt": "The Boat Show",
+        "posterTitle": "The Boat Show",
+        "posterLines": [
+          "At West Park • On Sunday 5 August",
+          "Doors open 8 a.m.",
+          "Find out about all the latest boats and sailing",
+          "Buy boats, sailing clothes, and shoes",
+          "www.boats.com"
+        ],
+        "cues": [
+          {
+            "cue": "where / show?",
+            "modelQuestion": "Where is the Boat Show?",
+            "modelAnswer": "It's at West Park.",
+            "meaning_vi": "Hỏi triển lãm thuyền tổ chức ở đâu"
+          },
+          {
+            "cue": "when / show?",
+            "modelQuestion": "When is the show?",
+            "modelAnswer": "It's on Sunday 5th August.",
+            "meaning_vi": "Hỏi ngày diễn ra"
+          },
+          {
+            "cue": "start? 🕒?",
+            "modelQuestion": "What time does it start?",
+            "modelAnswer": "The doors open at 8 a.m.",
+            "meaning_vi": "Hỏi mấy giờ mở cửa"
+          },
+          {
+            "cue": "what / sell?",
+            "modelQuestion": "What do they sell there?",
+            "modelAnswer": "They sell boats, sailing clothes and shoes.",
+            "meaning_vi": "Hỏi bán những mặt hàng gì"
+          },
+          {
+            "cue": "website?",
+            "modelQuestion": "What is the website address?",
+            "modelAnswer": "It's www.boats.com.",
+            "meaning_vi": "Hỏi trang web của triển lãm"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 55,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-21",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 21 – Car Museum (26 Station Road)",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "places",
+    "source_page": 55,
+    "questions": [
+      {
+        "id": "spk-card-21-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "places",
+        "numberLabel": "1–5",
+        "prompt": "Car Museum – 26 Station Road",
+        "posterTitle": "Car Museum – 26 Station Road",
+        "posterLines": [
+          "Lots of cars from famous films!",
+          "Open daily 10 a.m. – 5 p.m.",
+          "Ticket prices: Adults £7.00 | Children £4.00",
+          "Lovely café for hot and cold snacks"
+        ],
+        "cues": [
+          {
+            "cue": "address?",
+            "modelQuestion": "What is the address of the museum?",
+            "modelAnswer": "It's 26 Station Road.",
+            "meaning_vi": "Hỏi địa chỉ bảo tàng"
+          },
+          {
+            "cue": "what / see?",
+            "modelQuestion": "What can you see there?",
+            "modelAnswer": "You can see lots of cars from famous films.",
+            "meaning_vi": "Hỏi có gì đặc biệt để xem"
+          },
+          {
+            "cue": "adult ticket? / £?",
+            "modelQuestion": "How much is an adult ticket?",
+            "modelAnswer": "An adult ticket costs £7.00.",
+            "meaning_vi": "Hỏi giá vé người lớn"
+          },
+          {
+            "cue": "open / Wednesdays?",
+            "modelQuestion": "Is it open on Wednesdays?",
+            "modelAnswer": "Yes, it's open daily from 10 a.m. to 5 p.m.",
+            "meaning_vi": "Hỏi thứ Tư có mở cửa không"
+          },
+          {
+            "cue": "buy / food?",
+            "modelQuestion": "Can you buy food there?",
+            "modelAnswer": "Yes, there is a lovely café for hot and cold snacks.",
+            "meaning_vi": "Hỏi có mua đồ ăn được không"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 55,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "spk-card-22",
+    "part": 8,
+    "partSubType": "speaking",
+    "title": "Thẻ 22 – Cake-making Course",
+    "instruction_vi": "Luyện nói hỏi – đáp theo cặp (Speaking Part 2): Xem từ khóa gợi ý ở Thẻ Hỏi để tự đặt câu hỏi đầy đủ, sau đó bấm mở câu mẫu, nghe phát âm en-GB và đánh dấu hoàn thành.",
+    "topic": "food",
+    "source_page": 55,
+    "questions": [
+      {
+        "id": "spk-card-22-q1",
+        "type": "speaking_card",
+        "part": 8,
+        "topic": "food",
+        "numberLabel": "1–5",
+        "prompt": "Cake-making Course",
+        "posterTitle": "Cake-making Course",
+        "posterLines": [
+          "Saturday 6 July, 9 a.m. – 5 p.m.",
+          "Top chef Frank Martin will teach you to make cakes and biscuits",
+          "Course price: £50 • Lunch in Frank’s café",
+          "Call Frank on 866354"
+        ],
+        "cues": [
+          {
+            "cue": "date / course?",
+            "modelQuestion": "What date is the cake-making course?",
+            "modelAnswer": "It's on Saturday 6th July.",
+            "meaning_vi": "Hỏi ngày học làm bánh"
+          },
+          {
+            "cue": "cost? / £?",
+            "modelQuestion": "How much does the course cost?",
+            "modelAnswer": "It costs £50.",
+            "meaning_vi": "Hỏi học phí"
+          },
+          {
+            "cue": "start? 🕒?",
+            "modelQuestion": "What time does the course start?",
+            "modelAnswer": "It starts at 9 a.m.",
+            "meaning_vi": "Hỏi giờ bắt đầu học"
+          },
+          {
+            "cue": "learn / cook biscuits?",
+            "modelQuestion": "Do you learn how to make biscuits too?",
+            "modelAnswer": "Yes, chef Frank Martin teaches you to make both cakes and biscuits.",
+            "meaning_vi": "Hỏi có dạy làm bánh quy không"
+          },
+          {
+            "cue": "telephone number?",
+            "modelQuestion": "What is the telephone number?",
+            "modelAnswer": "You can call Frank on 866354.",
+            "meaning_vi": "Hỏi số điện thoại đăng ký"
+          }
+        ],
+        "answer": "practiced",
+        "explanation_vi": "Trong phần thi nói theo cặp, thí sinh B dựa vào 5 gợi ý ngắn để đặt câu hỏi đúng ngữ pháp (Wh-questions / Yes-No questions) và thí sinh A dựa vào Poster để trả lời tròn câu.",
+        "source_page": 55,
+        "verified": false
+      }
+    ]
+  }
+]

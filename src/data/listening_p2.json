@@ -1,0 +1,1742 @@
+[
+  {
+    "id": "l2-track-40",
+    "part": 2,
+    "partSubType": "L2",
+    "title": "Listening Part 2 • Track 40 – Chris’s Things to Do",
+    "instruction_vi": "Nghe đoạn hội thoại dài và nối mỗi mục từ câu 6 đến câu 10 với đáp án tương ứng trong danh sách A–H.",
+    "topic": "family",
+    "source_page": 41,
+    "audioTrack": {
+      "trackLabel": "Track 40",
+      "fileName": "track-40.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Mẹ dặn Chris các việc cần làm theo từng khung giờ trưa – chiều."
+    },
+    "example": {
+      "prompt": "0. 11.00",
+      "answerText": "E. phone grandparents"
+    },
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "buy stamps"
+      },
+      {
+        "id": "B",
+        "text": "drive to pool"
+      },
+      {
+        "id": "C",
+        "text": "go to library"
+      },
+      {
+        "id": "D",
+        "text": "have lunch"
+      },
+      {
+        "id": "E",
+        "text": "phone grandparents"
+      },
+      {
+        "id": "F",
+        "text": "visit friends"
+      },
+      {
+        "id": "G",
+        "text": "wash car"
+      },
+      {
+        "id": "H",
+        "text": "watch TV"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l2-track-40-q6",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "6",
+        "prompt": "12.00",
+        "options": [
+          {
+            "id": "A",
+            "text": "buy stamps"
+          },
+          {
+            "id": "B",
+            "text": "drive to pool"
+          },
+          {
+            "id": "C",
+            "text": "go to library"
+          },
+          {
+            "id": "D",
+            "text": "have lunch"
+          },
+          {
+            "id": "E",
+            "text": "phone grandparents"
+          },
+          {
+            "id": "F",
+            "text": "visit friends"
+          },
+          {
+            "id": "G",
+            "text": "wash car"
+          },
+          {
+            "id": "H",
+            "text": "watch TV"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Lúc 12:00 trưa: rửa xe ô tô (wash car) — cần đối chiếu lại với track-40.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-40.mp3."
+      },
+      {
+        "id": "l2-track-40-q7",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "7",
+        "prompt": "12.30",
+        "options": [
+          {
+            "id": "A",
+            "text": "buy stamps"
+          },
+          {
+            "id": "B",
+            "text": "drive to pool"
+          },
+          {
+            "id": "C",
+            "text": "go to library"
+          },
+          {
+            "id": "D",
+            "text": "have lunch"
+          },
+          {
+            "id": "E",
+            "text": "phone grandparents"
+          },
+          {
+            "id": "F",
+            "text": "visit friends"
+          },
+          {
+            "id": "G",
+            "text": "wash car"
+          },
+          {
+            "id": "H",
+            "text": "watch TV"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Lúc 12:30: ăn bữa trưa (have lunch) — cần đối chiếu lại với track-40.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-40.mp3."
+      },
+      {
+        "id": "l2-track-40-q8",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "8",
+        "prompt": "1.00",
+        "options": [
+          {
+            "id": "A",
+            "text": "buy stamps"
+          },
+          {
+            "id": "B",
+            "text": "drive to pool"
+          },
+          {
+            "id": "C",
+            "text": "go to library"
+          },
+          {
+            "id": "D",
+            "text": "have lunch"
+          },
+          {
+            "id": "E",
+            "text": "phone grandparents"
+          },
+          {
+            "id": "F",
+            "text": "visit friends"
+          },
+          {
+            "id": "G",
+            "text": "wash car"
+          },
+          {
+            "id": "H",
+            "text": "watch TV"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Lúc 1:00 chiều: đi mua tem (buy stamps) — cần đối chiếu lại với track-40.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-40.mp3."
+      },
+      {
+        "id": "l2-track-40-q9",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "9",
+        "prompt": "1.30",
+        "options": [
+          {
+            "id": "A",
+            "text": "buy stamps"
+          },
+          {
+            "id": "B",
+            "text": "drive to pool"
+          },
+          {
+            "id": "C",
+            "text": "go to library"
+          },
+          {
+            "id": "D",
+            "text": "have lunch"
+          },
+          {
+            "id": "E",
+            "text": "phone grandparents"
+          },
+          {
+            "id": "F",
+            "text": "visit friends"
+          },
+          {
+            "id": "G",
+            "text": "wash car"
+          },
+          {
+            "id": "H",
+            "text": "watch TV"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Lúc 1:30 chiều: ghé thư viện (go to library) — cần đối chiếu lại với track-40.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-40.mp3."
+      },
+      {
+        "id": "l2-track-40-q10",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "family",
+        "numberLabel": "10",
+        "prompt": "2.00",
+        "options": [
+          {
+            "id": "A",
+            "text": "buy stamps"
+          },
+          {
+            "id": "B",
+            "text": "drive to pool"
+          },
+          {
+            "id": "C",
+            "text": "go to library"
+          },
+          {
+            "id": "D",
+            "text": "have lunch"
+          },
+          {
+            "id": "E",
+            "text": "phone grandparents"
+          },
+          {
+            "id": "F",
+            "text": "visit friends"
+          },
+          {
+            "id": "G",
+            "text": "wash car"
+          },
+          {
+            "id": "H",
+            "text": "watch TV"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Lúc 2:00 chiều: tới thăm bạn bè (visit friends) — cần đối chiếu lại với track-40.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-40.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l2-track-44",
+    "part": 2,
+    "partSubType": "L2",
+    "title": "Listening Part 2 • Track 44 – Pictures for New House",
+    "instruction_vi": "Nghe đoạn hội thoại dài và nối mỗi mục từ câu 6 đến câu 10 với đáp án tương ứng trong danh sách A–H.",
+    "topic": "places",
+    "source_page": 42,
+    "audioTrack": {
+      "trackLabel": "Track 44",
+      "fileName": "track-44.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Gemma và chồng (Harry) bàn chỗ treo các bức tranh trong ngôi nhà mới."
+    },
+    "example": {
+      "prompt": "0. living room",
+      "answerText": "B. cathedral"
+    },
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "beach"
+      },
+      {
+        "id": "B",
+        "text": "cathedral"
+      },
+      {
+        "id": "C",
+        "text": "Gemma's parents"
+      },
+      {
+        "id": "D",
+        "text": "Harry's village"
+      },
+      {
+        "id": "E",
+        "text": "horses"
+      },
+      {
+        "id": "F",
+        "text": "mountains"
+      },
+      {
+        "id": "G",
+        "text": "racing cars"
+      },
+      {
+        "id": "H",
+        "text": "river"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l2-track-44-q6",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "6",
+        "prompt": "bathroom",
+        "options": [
+          {
+            "id": "A",
+            "text": "beach"
+          },
+          {
+            "id": "B",
+            "text": "cathedral"
+          },
+          {
+            "id": "C",
+            "text": "Gemma's parents"
+          },
+          {
+            "id": "D",
+            "text": "Harry's village"
+          },
+          {
+            "id": "E",
+            "text": "horses"
+          },
+          {
+            "id": "F",
+            "text": "mountains"
+          },
+          {
+            "id": "G",
+            "text": "racing cars"
+          },
+          {
+            "id": "H",
+            "text": "river"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Phòng tắm treo tranh bãi biển (beach) — cần đối chiếu lại với track-44.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-44.mp3."
+      },
+      {
+        "id": "l2-track-44-q7",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "7",
+        "prompt": "bedroom",
+        "options": [
+          {
+            "id": "A",
+            "text": "beach"
+          },
+          {
+            "id": "B",
+            "text": "cathedral"
+          },
+          {
+            "id": "C",
+            "text": "Gemma's parents"
+          },
+          {
+            "id": "D",
+            "text": "Harry's village"
+          },
+          {
+            "id": "E",
+            "text": "horses"
+          },
+          {
+            "id": "F",
+            "text": "mountains"
+          },
+          {
+            "id": "G",
+            "text": "racing cars"
+          },
+          {
+            "id": "H",
+            "text": "river"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Phòng ngủ treo tranh núi non (mountains) — cần đối chiếu lại với track-44.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-44.mp3."
+      },
+      {
+        "id": "l2-track-44-q8",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "8",
+        "prompt": "kitchen",
+        "options": [
+          {
+            "id": "A",
+            "text": "beach"
+          },
+          {
+            "id": "B",
+            "text": "cathedral"
+          },
+          {
+            "id": "C",
+            "text": "Gemma's parents"
+          },
+          {
+            "id": "D",
+            "text": "Harry's village"
+          },
+          {
+            "id": "E",
+            "text": "horses"
+          },
+          {
+            "id": "F",
+            "text": "mountains"
+          },
+          {
+            "id": "G",
+            "text": "racing cars"
+          },
+          {
+            "id": "H",
+            "text": "river"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Phòng bếp treo tranh ngôi làng của Harry (Harry's village) — cần đối chiếu với track-44.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-44.mp3."
+      },
+      {
+        "id": "l2-track-44-q9",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "9",
+        "prompt": "hall",
+        "options": [
+          {
+            "id": "A",
+            "text": "beach"
+          },
+          {
+            "id": "B",
+            "text": "cathedral"
+          },
+          {
+            "id": "C",
+            "text": "Gemma's parents"
+          },
+          {
+            "id": "D",
+            "text": "Harry's village"
+          },
+          {
+            "id": "E",
+            "text": "horses"
+          },
+          {
+            "id": "F",
+            "text": "mountains"
+          },
+          {
+            "id": "G",
+            "text": "racing cars"
+          },
+          {
+            "id": "H",
+            "text": "river"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Sảnh vào nhà treo tranh những chú ngựa (horses) — cần đối chiếu với track-44.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-44.mp3."
+      },
+      {
+        "id": "l2-track-44-q10",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "10",
+        "prompt": "dining room",
+        "options": [
+          {
+            "id": "A",
+            "text": "beach"
+          },
+          {
+            "id": "B",
+            "text": "cathedral"
+          },
+          {
+            "id": "C",
+            "text": "Gemma's parents"
+          },
+          {
+            "id": "D",
+            "text": "Harry's village"
+          },
+          {
+            "id": "E",
+            "text": "horses"
+          },
+          {
+            "id": "F",
+            "text": "mountains"
+          },
+          {
+            "id": "G",
+            "text": "racing cars"
+          },
+          {
+            "id": "H",
+            "text": "river"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Phòng ăn treo tranh dòng sông (river) — cần đối chiếu với track-44.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-44.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l2-track-09",
+    "part": 2,
+    "partSubType": "L2",
+    "title": "Listening Part 2 • Track 9 – People at a Party",
+    "instruction_vi": "Nghe đoạn hội thoại dài và nối mỗi mục từ câu 6 đến câu 10 với đáp án tương ứng trong danh sách A–H.",
+    "topic": "people_jobs",
+    "source_page": 43,
+    "audioTrack": {
+      "trackLabel": "Track 9",
+      "fileName": "track-09.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Sarah và Matthew nhận xét về những người họ gặp tại bữa tiệc."
+    },
+    "example": {
+      "prompt": "0. Jenny",
+      "answerText": "A. blonde"
+    },
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "blonde"
+      },
+      {
+        "id": "B",
+        "text": "famous"
+      },
+      {
+        "id": "C",
+        "text": "friendly"
+      },
+      {
+        "id": "D",
+        "text": "interesting"
+      },
+      {
+        "id": "E",
+        "text": "quiet"
+      },
+      {
+        "id": "F",
+        "text": "short"
+      },
+      {
+        "id": "G",
+        "text": "tall"
+      },
+      {
+        "id": "H",
+        "text": "young"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l2-track-09-q6",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "6",
+        "prompt": "John",
+        "options": [
+          {
+            "id": "A",
+            "text": "blonde"
+          },
+          {
+            "id": "B",
+            "text": "famous"
+          },
+          {
+            "id": "C",
+            "text": "friendly"
+          },
+          {
+            "id": "D",
+            "text": "interesting"
+          },
+          {
+            "id": "E",
+            "text": "quiet"
+          },
+          {
+            "id": "F",
+            "text": "short"
+          },
+          {
+            "id": "G",
+            "text": "tall"
+          },
+          {
+            "id": "H",
+            "text": "young"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "John là người ít nói, trầm tính (quiet - E) — đối chiếu cùng track-09.mp3.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-09.mp3."
+      },
+      {
+        "id": "l2-track-09-q7",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "7",
+        "prompt": "Mary",
+        "options": [
+          {
+            "id": "A",
+            "text": "blonde"
+          },
+          {
+            "id": "B",
+            "text": "famous"
+          },
+          {
+            "id": "C",
+            "text": "friendly"
+          },
+          {
+            "id": "D",
+            "text": "interesting"
+          },
+          {
+            "id": "E",
+            "text": "quiet"
+          },
+          {
+            "id": "F",
+            "text": "short"
+          },
+          {
+            "id": "G",
+            "text": "tall"
+          },
+          {
+            "id": "H",
+            "text": "young"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Mary có vóc dáng cao (tall - G) — đối chiếu cùng track-09.mp3.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-09.mp3."
+      },
+      {
+        "id": "l2-track-09-q8",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "8",
+        "prompt": "Bob",
+        "options": [
+          {
+            "id": "A",
+            "text": "blonde"
+          },
+          {
+            "id": "B",
+            "text": "famous"
+          },
+          {
+            "id": "C",
+            "text": "friendly"
+          },
+          {
+            "id": "D",
+            "text": "interesting"
+          },
+          {
+            "id": "E",
+            "text": "quiet"
+          },
+          {
+            "id": "F",
+            "text": "short"
+          },
+          {
+            "id": "G",
+            "text": "tall"
+          },
+          {
+            "id": "H",
+            "text": "young"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Bob nói chuyện rất thú vị (interesting - D) — đối chiếu cùng track-09.mp3.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-09.mp3."
+      },
+      {
+        "id": "l2-track-09-q9",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "9",
+        "prompt": "David",
+        "options": [
+          {
+            "id": "A",
+            "text": "blonde"
+          },
+          {
+            "id": "B",
+            "text": "famous"
+          },
+          {
+            "id": "C",
+            "text": "friendly"
+          },
+          {
+            "id": "D",
+            "text": "interesting"
+          },
+          {
+            "id": "E",
+            "text": "quiet"
+          },
+          {
+            "id": "F",
+            "text": "short"
+          },
+          {
+            "id": "G",
+            "text": "tall"
+          },
+          {
+            "id": "H",
+            "text": "young"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "David là người nổi tiếng (famous - B) — đối chiếu cùng track-09.mp3.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-09.mp3."
+      },
+      {
+        "id": "l2-track-09-q10",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "10",
+        "prompt": "Sally",
+        "options": [
+          {
+            "id": "A",
+            "text": "blonde"
+          },
+          {
+            "id": "B",
+            "text": "famous"
+          },
+          {
+            "id": "C",
+            "text": "friendly"
+          },
+          {
+            "id": "D",
+            "text": "interesting"
+          },
+          {
+            "id": "E",
+            "text": "quiet"
+          },
+          {
+            "id": "F",
+            "text": "short"
+          },
+          {
+            "id": "G",
+            "text": "tall"
+          },
+          {
+            "id": "H",
+            "text": "young"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Sally rất thân thiện (friendly - C) — đối chiếu cùng track-09.mp3.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-09.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l2-track-13",
+    "part": 2,
+    "partSubType": "L2",
+    "title": "Listening Part 2 • Track 13 – New Sports Centre",
+    "instruction_vi": "Nghe đoạn hội thoại dài và nối mỗi mục từ câu 6 đến câu 10 với đáp án tương ứng trong danh sách A–H.",
+    "topic": "travel",
+    "source_page": 43,
+    "audioTrack": {
+      "trackLabel": "Track 13",
+      "fileName": "track-13.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Jack và Mark nói về môn thể thao có thể chơi vào từng ngày ở trung tâm mới."
+    },
+    "example": {
+      "prompt": "0. Monday",
+      "answerText": "D. golf"
+    },
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "badminton"
+      },
+      {
+        "id": "B",
+        "text": "basketball"
+      },
+      {
+        "id": "C",
+        "text": "football"
+      },
+      {
+        "id": "D",
+        "text": "golf"
+      },
+      {
+        "id": "E",
+        "text": "hockey"
+      },
+      {
+        "id": "F",
+        "text": "swimming"
+      },
+      {
+        "id": "G",
+        "text": "tennis"
+      },
+      {
+        "id": "H",
+        "text": "volleyball"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l2-track-13-q6",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "6",
+        "prompt": "Tuesday",
+        "options": [
+          {
+            "id": "A",
+            "text": "badminton"
+          },
+          {
+            "id": "B",
+            "text": "basketball"
+          },
+          {
+            "id": "C",
+            "text": "football"
+          },
+          {
+            "id": "D",
+            "text": "golf"
+          },
+          {
+            "id": "E",
+            "text": "hockey"
+          },
+          {
+            "id": "F",
+            "text": "swimming"
+          },
+          {
+            "id": "G",
+            "text": "tennis"
+          },
+          {
+            "id": "H",
+            "text": "volleyball"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Thứ Ba chơi bóng rổ (basketball - B) — theo đề gốc K3.T3.P2.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-13.mp3."
+      },
+      {
+        "id": "l2-track-13-q7",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "7",
+        "prompt": "Wednesday",
+        "options": [
+          {
+            "id": "A",
+            "text": "badminton"
+          },
+          {
+            "id": "B",
+            "text": "basketball"
+          },
+          {
+            "id": "C",
+            "text": "football"
+          },
+          {
+            "id": "D",
+            "text": "golf"
+          },
+          {
+            "id": "E",
+            "text": "hockey"
+          },
+          {
+            "id": "F",
+            "text": "swimming"
+          },
+          {
+            "id": "G",
+            "text": "tennis"
+          },
+          {
+            "id": "H",
+            "text": "volleyball"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Thứ Tư chơi cầu lông (badminton - A) — theo đề gốc K3.T3.P2.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-13.mp3."
+      },
+      {
+        "id": "l2-track-13-q8",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "8",
+        "prompt": "Thursday",
+        "options": [
+          {
+            "id": "A",
+            "text": "badminton"
+          },
+          {
+            "id": "B",
+            "text": "basketball"
+          },
+          {
+            "id": "C",
+            "text": "football"
+          },
+          {
+            "id": "D",
+            "text": "golf"
+          },
+          {
+            "id": "E",
+            "text": "hockey"
+          },
+          {
+            "id": "F",
+            "text": "swimming"
+          },
+          {
+            "id": "G",
+            "text": "tennis"
+          },
+          {
+            "id": "H",
+            "text": "volleyball"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Thứ Năm chơi bóng đá (football - C) — theo đề gốc K3.T3.P2.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-13.mp3."
+      },
+      {
+        "id": "l2-track-13-q9",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "9",
+        "prompt": "Friday",
+        "options": [
+          {
+            "id": "A",
+            "text": "badminton"
+          },
+          {
+            "id": "B",
+            "text": "basketball"
+          },
+          {
+            "id": "C",
+            "text": "football"
+          },
+          {
+            "id": "D",
+            "text": "golf"
+          },
+          {
+            "id": "E",
+            "text": "hockey"
+          },
+          {
+            "id": "F",
+            "text": "swimming"
+          },
+          {
+            "id": "G",
+            "text": "tennis"
+          },
+          {
+            "id": "H",
+            "text": "volleyball"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Thứ Sáu chơi quần vợt (tennis - G) — theo đề gốc K3.T3.P2.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-13.mp3."
+      },
+      {
+        "id": "l2-track-13-q10",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "travel",
+        "numberLabel": "10",
+        "prompt": "Saturday",
+        "options": [
+          {
+            "id": "A",
+            "text": "badminton"
+          },
+          {
+            "id": "B",
+            "text": "basketball"
+          },
+          {
+            "id": "C",
+            "text": "football"
+          },
+          {
+            "id": "D",
+            "text": "golf"
+          },
+          {
+            "id": "E",
+            "text": "hockey"
+          },
+          {
+            "id": "F",
+            "text": "swimming"
+          },
+          {
+            "id": "G",
+            "text": "tennis"
+          },
+          {
+            "id": "H",
+            "text": "volleyball"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Thứ Bảy đi bơi (swimming - F) — theo đề gốc K3.T3.P2.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-13.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l2-track-49",
+    "part": 2,
+    "partSubType": "L2",
+    "title": "Listening Part 2 • Track 49 – Extra Subjects at School",
+    "instruction_vi": "Nghe đoạn hội thoại dài và nối mỗi mục từ câu 6 đến câu 10 với đáp án tương ứng trong danh sách A–H.",
+    "topic": "people_jobs",
+    "source_page": 44,
+    "audioTrack": {
+      "trackLabel": "Track 49",
+      "fileName": "track-49.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Jane kể cho bố nghe về các môn ngoại khóa em học vào từng ngày trong tuần."
+    },
+    "example": {
+      "prompt": "0. Monday",
+      "answerText": "C. Japanese"
+    },
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "art"
+      },
+      {
+        "id": "B",
+        "text": "computer club"
+      },
+      {
+        "id": "C",
+        "text": "Japanese"
+      },
+      {
+        "id": "D",
+        "text": "piano"
+      },
+      {
+        "id": "E",
+        "text": "science"
+      },
+      {
+        "id": "F",
+        "text": "Spanish"
+      },
+      {
+        "id": "G",
+        "text": "swimming"
+      },
+      {
+        "id": "H",
+        "text": "tennis"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l2-track-49-q6",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "6",
+        "prompt": "Tuesday",
+        "options": [
+          {
+            "id": "A",
+            "text": "art"
+          },
+          {
+            "id": "B",
+            "text": "computer club"
+          },
+          {
+            "id": "C",
+            "text": "Japanese"
+          },
+          {
+            "id": "D",
+            "text": "piano"
+          },
+          {
+            "id": "E",
+            "text": "science"
+          },
+          {
+            "id": "F",
+            "text": "Spanish"
+          },
+          {
+            "id": "G",
+            "text": "swimming"
+          },
+          {
+            "id": "H",
+            "text": "tennis"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Thứ Ba học đàn dương cầm (piano - D) — cần đối chiếu lại với track-49.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-49.mp3."
+      },
+      {
+        "id": "l2-track-49-q7",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "7",
+        "prompt": "Wednesday",
+        "options": [
+          {
+            "id": "A",
+            "text": "art"
+          },
+          {
+            "id": "B",
+            "text": "computer club"
+          },
+          {
+            "id": "C",
+            "text": "Japanese"
+          },
+          {
+            "id": "D",
+            "text": "piano"
+          },
+          {
+            "id": "E",
+            "text": "science"
+          },
+          {
+            "id": "F",
+            "text": "Spanish"
+          },
+          {
+            "id": "G",
+            "text": "swimming"
+          },
+          {
+            "id": "H",
+            "text": "tennis"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Thứ Tư học bơi (swimming - G) — cần đối chiếu lại với track-49.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-49.mp3."
+      },
+      {
+        "id": "l2-track-49-q8",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "8",
+        "prompt": "Thursday",
+        "options": [
+          {
+            "id": "A",
+            "text": "art"
+          },
+          {
+            "id": "B",
+            "text": "computer club"
+          },
+          {
+            "id": "C",
+            "text": "Japanese"
+          },
+          {
+            "id": "D",
+            "text": "piano"
+          },
+          {
+            "id": "E",
+            "text": "science"
+          },
+          {
+            "id": "F",
+            "text": "Spanish"
+          },
+          {
+            "id": "G",
+            "text": "swimming"
+          },
+          {
+            "id": "H",
+            "text": "tennis"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Thứ Năm học mỹ thuật (art - A) — cần đối chiếu lại với track-49.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-49.mp3."
+      },
+      {
+        "id": "l2-track-49-q9",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "9",
+        "prompt": "Friday",
+        "options": [
+          {
+            "id": "A",
+            "text": "art"
+          },
+          {
+            "id": "B",
+            "text": "computer club"
+          },
+          {
+            "id": "C",
+            "text": "Japanese"
+          },
+          {
+            "id": "D",
+            "text": "piano"
+          },
+          {
+            "id": "E",
+            "text": "science"
+          },
+          {
+            "id": "F",
+            "text": "Spanish"
+          },
+          {
+            "id": "G",
+            "text": "swimming"
+          },
+          {
+            "id": "H",
+            "text": "tennis"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Thứ Sáu sinh hoạt câu lạc bộ máy tính (computer club - B) — cần đối chiếu với track-49.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-49.mp3."
+      },
+      {
+        "id": "l2-track-49-q10",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "people_jobs",
+        "numberLabel": "10",
+        "prompt": "Saturday",
+        "options": [
+          {
+            "id": "A",
+            "text": "art"
+          },
+          {
+            "id": "B",
+            "text": "computer club"
+          },
+          {
+            "id": "C",
+            "text": "Japanese"
+          },
+          {
+            "id": "D",
+            "text": "piano"
+          },
+          {
+            "id": "E",
+            "text": "science"
+          },
+          {
+            "id": "F",
+            "text": "Spanish"
+          },
+          {
+            "id": "G",
+            "text": "swimming"
+          },
+          {
+            "id": "H",
+            "text": "tennis"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Thứ Bảy tập quần vợt (tennis - H) — cần đối chiếu lại với track-49.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-49.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l2-track-46",
+    "part": 2,
+    "partSubType": "L2",
+    "title": "Listening Part 2 • Track 46 – Places to Go & Problems",
+    "instruction_vi": "Nghe đoạn hội thoại dài và nối mỗi mục từ câu 6 đến câu 10 với đáp án tương ứng trong danh sách A–H.",
+    "topic": "places",
+    "source_page": 45,
+    "audioTrack": {
+      "trackLabel": "Track 46",
+      "fileName": "track-46.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Laura bàn với bạn về các địa điểm định đi và vấn đề ở mỗi nơi."
+    },
+    "example": {
+      "prompt": "0. cinema",
+      "answerText": "F. hot"
+    },
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "closed"
+      },
+      {
+        "id": "B",
+        "text": "cold"
+      },
+      {
+        "id": "C",
+        "text": "dirty"
+      },
+      {
+        "id": "D",
+        "text": "expensive"
+      },
+      {
+        "id": "E",
+        "text": "full"
+      },
+      {
+        "id": "F",
+        "text": "hot"
+      },
+      {
+        "id": "G",
+        "text": "noisy"
+      },
+      {
+        "id": "H",
+        "text": "wet"
+      }
+    ],
+    "questions": [
+      {
+        "id": "l2-track-46-q6",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "6",
+        "prompt": "restaurant",
+        "options": [
+          {
+            "id": "A",
+            "text": "closed"
+          },
+          {
+            "id": "B",
+            "text": "cold"
+          },
+          {
+            "id": "C",
+            "text": "dirty"
+          },
+          {
+            "id": "D",
+            "text": "expensive"
+          },
+          {
+            "id": "E",
+            "text": "full"
+          },
+          {
+            "id": "F",
+            "text": "hot"
+          },
+          {
+            "id": "G",
+            "text": "noisy"
+          },
+          {
+            "id": "H",
+            "text": "wet"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Nhà hàng giá quá đắt (expensive - D) — cần đối chiếu lại với track-46.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-46.mp3."
+      },
+      {
+        "id": "l2-track-46-q7",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "7",
+        "prompt": "disco",
+        "options": [
+          {
+            "id": "A",
+            "text": "closed"
+          },
+          {
+            "id": "B",
+            "text": "cold"
+          },
+          {
+            "id": "C",
+            "text": "dirty"
+          },
+          {
+            "id": "D",
+            "text": "expensive"
+          },
+          {
+            "id": "E",
+            "text": "full"
+          },
+          {
+            "id": "F",
+            "text": "hot"
+          },
+          {
+            "id": "G",
+            "text": "noisy"
+          },
+          {
+            "id": "H",
+            "text": "wet"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Sàn nhảy disco quá ồn ào (noisy - G) — cần đối chiếu lại với track-46.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-46.mp3."
+      },
+      {
+        "id": "l2-track-46-q8",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "8",
+        "prompt": "swimming pool",
+        "options": [
+          {
+            "id": "A",
+            "text": "closed"
+          },
+          {
+            "id": "B",
+            "text": "cold"
+          },
+          {
+            "id": "C",
+            "text": "dirty"
+          },
+          {
+            "id": "D",
+            "text": "expensive"
+          },
+          {
+            "id": "E",
+            "text": "full"
+          },
+          {
+            "id": "F",
+            "text": "hot"
+          },
+          {
+            "id": "G",
+            "text": "noisy"
+          },
+          {
+            "id": "H",
+            "text": "wet"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Hồ bơi quá đông/kín người (full - E) — cần đối chiếu lại với track-46.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-46.mp3."
+      },
+      {
+        "id": "l2-track-46-q9",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "9",
+        "prompt": "theatre",
+        "options": [
+          {
+            "id": "A",
+            "text": "closed"
+          },
+          {
+            "id": "B",
+            "text": "cold"
+          },
+          {
+            "id": "C",
+            "text": "dirty"
+          },
+          {
+            "id": "D",
+            "text": "expensive"
+          },
+          {
+            "id": "E",
+            "text": "full"
+          },
+          {
+            "id": "F",
+            "text": "hot"
+          },
+          {
+            "id": "G",
+            "text": "noisy"
+          },
+          {
+            "id": "H",
+            "text": "wet"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Nhà hát đang đóng cửa (closed - A) — cần đối chiếu lại với track-46.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-46.mp3."
+      },
+      {
+        "id": "l2-track-46-q10",
+        "type": "listening_matching",
+        "part": 2,
+        "topic": "places",
+        "numberLabel": "10",
+        "prompt": "sports field",
+        "options": [
+          {
+            "id": "A",
+            "text": "closed"
+          },
+          {
+            "id": "B",
+            "text": "cold"
+          },
+          {
+            "id": "C",
+            "text": "dirty"
+          },
+          {
+            "id": "D",
+            "text": "expensive"
+          },
+          {
+            "id": "E",
+            "text": "full"
+          },
+          {
+            "id": "F",
+            "text": "hot"
+          },
+          {
+            "id": "G",
+            "text": "noisy"
+          },
+          {
+            "id": "H",
+            "text": "wet"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Sân thể thao ngoài trời bị ướt (wet - H) — cần đối chiếu lại với track-46.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-46.mp3."
+      }
+    ]
+  }
+]

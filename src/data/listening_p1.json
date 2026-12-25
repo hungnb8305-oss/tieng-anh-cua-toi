@@ -1,0 +1,875 @@
+[
+  {
+    "id": "l1-track-43",
+    "part": 1,
+    "partSubType": "L1",
+    "title": "Listening Part 1 • Track 43",
+    "instruction_vi": "Nghe 5 đoạn hội thoại ngắn (mỗi đoạn nghe 2 lần) và chọn hình/phương án đúng nhất (A, B hoặc C).",
+    "topic": "shopping",
+    "source_page": 41,
+    "audioTrack": {
+      "trackLabel": "Track 43",
+      "fileName": "track-43.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "5 đoạn hội thoại ngắn độc lập"
+    },
+    "imageRequirementNote": "Đề tranh gốc trang 41: Đã mô tả chi tiết từng hình A/B/C thành thẻ chữ trực quan. Nếu muốn hiện ảnh gốc từ PDF, bạn có thể cắt ảnh đặt vào public/images/listening/p41-track43-q1.png ... q5.png.",
+    "questions": [
+      {
+        "id": "l1-track-43-q1",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "What doesn't the girl like about her photo?",
+        "questionImageFile": "p41-track43-q1.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Her eyes",
+            "visualHintVi": "Tranh vẽ cận cảnh đôi mắt"
+          },
+          {
+            "id": "B",
+            "text": "Her nose",
+            "visualHintVi": "Tranh vẽ cận cảnh chiếc mũi"
+          },
+          {
+            "id": "C",
+            "text": "Her dress",
+            "visualHintVi": "Tranh vẽ chiếc váy đầm sẫm màu"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Trong hội thoại mẫu A2 về bức ảnh chụp, cô gái thấy mắt và chiếc váy đều đẹp nhưng không thích cái mũi của mình trong ảnh. (Cần đối chiếu lại khi thêm track-43.mp3).",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-43.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-43-q2",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "Which is the boy's next lesson?",
+        "questionImageFile": "p41-track43-q2.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Geography",
+            "visualHintVi": "Bảng vẽ bản đồ thế giới"
+          },
+          {
+            "id": "B",
+            "text": "Music",
+            "visualHintVi": "Bảng vẽ khuông nhạc và nốt nhạc"
+          },
+          {
+            "id": "C",
+            "text": "Maths",
+            "visualHintVi": "Bảng viết phép tính 5 x 5 = 25"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": " Ba bức tranh thể hiện 3 môn học: Địa lý (A), Âm nhạc (B) và Toán (C). Đáp án tạm soạn theo đề gốc A2 là Music (B) — cần kiểm tra lại với track-43.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-43.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-43-q3",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "What will the woman do first?",
+        "questionImageFile": "p41-track43-q3.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Paint the wall",
+            "visualHintVi": "Người phụ nữ cầm cây lăn sơn tường"
+          },
+          {
+            "id": "B",
+            "text": "Clean the windows",
+            "visualHintVi": "Người phụ nữ lau kính cửa sổ"
+          },
+          {
+            "id": "C",
+            "text": "Wash the floor",
+            "visualHintVi": "Người phụ nữ cầm cây lau sàn và xô nước"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Ba việc dọn dẹp nhà cửa: sơn tường (A), lau cửa sổ (B), lau sàn (C). Đáp án tạm soạn: C (lau sàn trước) — cần đối chiếu lại với track-43.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-43.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-43-q4",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "What do they need to buy for dinner?",
+        "questionImageFile": "p41-track43-q4.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Tomatoes",
+            "visualHintVi": "3 quả cà chua"
+          },
+          {
+            "id": "B",
+            "text": "Fish",
+            "visualHintVi": "2 con cá trên khay"
+          },
+          {
+            "id": "C",
+            "text": "Cheese",
+            "visualHintVi": "Một miếng phô mai lớn"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Trong bếp đã có sẵn cá và phô mai, thứ còn thiếu cần mua cho bữa tối là cà chua (A) — cần đối chiếu lại với track-43.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-43.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-43-q5",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "What did Joe get for his birthday?",
+        "questionImageFile": "p41-track43-q5.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "A CD",
+            "visualHintVi": "Đĩa nhạc CD kèm hộp"
+          },
+          {
+            "id": "B",
+            "text": "A bicycle",
+            "visualHintVi": "Chiếc xe đạp"
+          },
+          {
+            "id": "C",
+            "text": "A CD player / radio",
+            "visualHintVi": "Đài cassette / máy nghe CD xách tay"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Quà sinh nhật của Joe trong đề A2: máy nghe nhạc / CD player (C) — cần đối chiếu lại với track-43.mp3.",
+        "source_page": 41,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-43.mp3 khi bổ sung audio."
+      }
+    ]
+  },
+  {
+    "id": "l1-track-45",
+    "part": 1,
+    "partSubType": "L1",
+    "title": "Listening Part 1 • Track 45",
+    "instruction_vi": "Nghe 5 đoạn hội thoại ngắn (mỗi đoạn nghe 2 lần) và chọn hình/phương án đúng nhất (A, B hoặc C).",
+    "topic": "travel",
+    "source_page": 42,
+    "audioTrack": {
+      "trackLabel": "Track 45",
+      "fileName": "track-45.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "5 đoạn hội thoại ngắn độc lập"
+    },
+    "imageRequirementNote": "Đề tranh gốc trang 42 (đặc biệt câu 1 là hình 3 mặt đồng hồ kim mờ trên bản scan): Khuyến nghị bổ sung ảnh cắt p42-track45-q1.png vào public/images/listening/ để nhìn rõ kim đồng hồ nhất.",
+    "questions": [
+      {
+        "id": "l1-track-45-q1",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "1",
+        "prompt": "What time will the taxi arrive at the woman's house?",
+        "questionImageFile": "p42-track45-q1.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "7:20 (hoặc 4:35)",
+            "visualHintVi": "Mặt đồng hồ A trên trang 42 (nên đối chiếu ảnh gốc)"
+          },
+          {
+            "id": "B",
+            "text": "7:30 (hoặc 8:30)",
+            "visualHintVi": "Mặt đồng hồ B trên trang 42"
+          },
+          {
+            "id": "C",
+            "text": "8:20 (hoặc 8:40)",
+            "visualHintVi": "Mặt đồng hồ C trên trang 42"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Ghi chú quan trọng: Hình mặt đồng hồ câu 1 trang 42 trong bản scan PDF hơi mờ kim ngắn/dài; đã đánh dấu cần kiểm tra cùng file track-45.mp3 và ảnh cắt p42-track45-q1.png.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-45.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-45-q2",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "2",
+        "prompt": "What will they give George?",
+        "questionImageFile": "p42-track45-q2.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "A book / video & card",
+            "visualHintVi": "Hộp băng video / cuốn sách kèm thiệp"
+          },
+          {
+            "id": "B",
+            "text": "A guitar",
+            "visualHintVi": "Cây đàn ghi-ta"
+          },
+          {
+            "id": "C",
+            "text": "A bicycle",
+            "visualHintVi": "Chiếc xe đạp thể thao"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đáp án tạm soạn theo đề gốc: A (băng video/sách, vì xe đạp và đàn ghi-ta quá đắt) — cần đối chiếu với track-45.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-45.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-45-q3",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "3",
+        "prompt": "Where will they sit?",
+        "questionImageFile": "p42-track45-q3.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "By the river / water",
+            "visualHintVi": "Ghế đặt sát bờ sông/hồ nước"
+          },
+          {
+            "id": "B",
+            "text": "Near the car / road",
+            "visualHintVi": "Ghế đặt ngoài sân cạnh chiếc ô tô"
+          },
+          {
+            "id": "C",
+            "text": "Under the big tree",
+            "visualHintVi": "Ghế đặt dưới bóng cây cổ thụ lớn"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Ngồi dưới bóng cây râm mát trong vườn (C) — cần đối chiếu lại với track-45.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-45.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-45-q4",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "4",
+        "prompt": "What size does the woman buy?",
+        "questionImageFile": "p42-track45-q4.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Size 38",
+            "visualHintVi": "Nhãn cỡ số 38"
+          },
+          {
+            "id": "B",
+            "text": "Size 40",
+            "visualHintVi": "Nhãn cỡ số 40"
+          },
+          {
+            "id": "C",
+            "text": "Size 42",
+            "visualHintVi": "Nhãn cỡ số 42"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Người phụ nữ thử các cỡ 38, 40, 42; đáp án tạm soạn là cỡ 40 (B) — cần đối chiếu lại với track-45.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-45.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-45-q5",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "5",
+        "prompt": "Which ice cream will they have?",
+        "questionImageFile": "p42-track45-q5.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Banana",
+            "visualHintVi": "Hộp kem vị chuối (BANANA)"
+          },
+          {
+            "id": "B",
+            "text": "Chocolate",
+            "visualHintVi": "Hộp kem vị sô-cô-la (CHOCOLATE)"
+          },
+          {
+            "id": "C",
+            "text": "Coffee",
+            "visualHintVi": "Hộp kem vị cà phê (COFFEE)"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Ba hộp kem ghi rõ chữ BANANA (A), CHOCOLATE (B), COFFEE (C). Đáp án tạm soạn: A — cần đối chiếu với track-45.mp3.",
+        "source_page": 42,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-45.mp3 khi bổ sung audio."
+      }
+    ]
+  },
+  {
+    "id": "l1-track-06",
+    "part": 1,
+    "partSubType": "L1",
+    "title": "Listening Part 1 • Track 6 (K3.T3.P1)",
+    "instruction_vi": "Nghe 5 đoạn hội thoại ngắn (mỗi đoạn nghe 2 lần) và chọn hình/phương án đúng nhất (A, B hoặc C).",
+    "topic": "travel",
+    "source_page": 43,
+    "audioTrack": {
+      "trackLabel": "Track 6",
+      "fileName": "track-06.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "5 đoạn hội thoại ngắn độc lập"
+    },
+    "imageRequirementNote": "Đề tranh trang 43: Đã chuyển toàn bộ nhãn tháng, phương tiện, thời tiết sang thẻ chữ rõ ràng (có thể thêm ảnh p43-track06-q1..q5.png nếu muốn).",
+    "example": {
+      "prompt": "0. How many people were at the meeting? (A: 3 | B: 13 | C: 30)",
+      "answerText": "C. 30"
+    },
+    "questions": [
+      {
+        "id": "l1-track-06-q1",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "1",
+        "prompt": "When will they go on holiday?",
+        "questionImageFile": "p43-track06-q1.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "June",
+            "visualHintVi": "Tờ lịch tháng 6 (June)"
+          },
+          {
+            "id": "B",
+            "text": "July",
+            "visualHintVi": "Tờ lịch tháng 7 (July)"
+          },
+          {
+            "id": "C",
+            "text": "September",
+            "visualHintVi": "Tờ lịch tháng 9 (September)"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Trong bài nghe (K3.T3.P1), họ bàn đi tháng 6 hay tháng 9 nhưng cuối cùng chốt đi kỳ nghỉ vào tháng 7 (July).",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-06.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-06-q2",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "2",
+        "prompt": "How is Patti going to travel?",
+        "questionImageFile": "p43-track06-q2.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "By train",
+            "visualHintVi": "Tranh vẽ đoàn tàu hỏa"
+          },
+          {
+            "id": "B",
+            "text": "By plane",
+            "visualHintVi": "Tranh vẽ máy bay"
+          },
+          {
+            "id": "C",
+            "text": "By car",
+            "visualHintVi": "Tranh vẽ xe ô tô con"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Patti quyết định đi bằng tàu hỏa (By train - A) thay vì máy bay hay ô tô.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-06.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-06-q3",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "3",
+        "prompt": "What will Sam do?",
+        "questionImageFile": "p43-track06-q3.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Telephone",
+            "visualHintVi": "Bàn tay đang bấm gọi điện thoại bàn"
+          },
+          {
+            "id": "B",
+            "text": "Write a letter",
+            "visualHintVi": "Viết một bức thư dài trên giấy"
+          },
+          {
+            "id": "C",
+            "text": "Send a postcard",
+            "visualHintVi": "Viết tấm bưu thiếp có dán tem"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Sam sẽ gửi một tấm bưu thiếp (Send a postcard - C).",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-06.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-06-q4",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "4",
+        "prompt": "What was the weather like in Portugal?",
+        "questionImageFile": "p43-track06-q4.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Cloudy",
+            "visualHintVi": "Bầu trời nhiều mây nhưng không mưa"
+          },
+          {
+            "id": "B",
+            "text": "Rainy",
+            "visualHintVi": "Mây đen và mưa rơi nặng hạt"
+          },
+          {
+            "id": "C",
+            "text": "Sunny",
+            "visualHintVi": "Mặt trời tỏa nắng quang đãng"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Thời tiết ở Bồ Đào Nha trong chuyến đi đó bị mưa nhiều (Rainy - B).",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-06.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-06-q5",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "5",
+        "prompt": "What has the girl broken?",
+        "questionImageFile": "p43-track06-q5.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "A glass",
+            "visualHintVi": "Chiếc cốc uống nước thủy tinh"
+          },
+          {
+            "id": "B",
+            "text": "A bottle",
+            "visualHintVi": "Chiếc chai thủy tinh"
+          },
+          {
+            "id": "C",
+            "text": "A picture",
+            "visualHintVi": "Bức tranh phong cảnh đóng khung"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cô bé làm rơi vỡ bức tranh treo tường (A picture - C), không phải cốc hay chai.",
+        "source_page": 43,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-06.mp3 khi bổ sung audio."
+      }
+    ]
+  },
+  {
+    "id": "l1-track-12",
+    "part": 1,
+    "partSubType": "L1",
+    "title": "Listening Part 1 • Track 12 (K4.T3.P1)",
+    "instruction_vi": "Nghe 5 đoạn hội thoại ngắn (mỗi đoạn nghe 2 lần) và chọn hình/phương án đúng nhất (A, B hoặc C).",
+    "topic": "people_jobs",
+    "source_page": 44,
+    "audioTrack": {
+      "trackLabel": "Track 12",
+      "fileName": "track-12.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "5 đoạn hội thoại ngắn độc lập"
+    },
+    "imageRequirementNote": "Đề tranh trang 44: Đã mô tả rõ số phòng, màu thùng sơn và trang phục từng tranh (có thể thêm ảnh p44-track12-q1..q5.png nếu muốn).",
+    "example": {
+      "prompt": "0. How many people were at the meeting? (A: 3 | B: 13 | C: 30)",
+      "answerText": "C. 30"
+    },
+    "questions": [
+      {
+        "id": "l1-track-12-q1",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "people_jobs",
+        "numberLabel": "1",
+        "prompt": "What's George doing now?",
+        "questionImageFile": "p44-track12-q1.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Working in an office",
+            "visualHintVi": "Ngồi làm việc tại bàn giấy, phía sau có đồng hồ"
+          },
+          {
+            "id": "B",
+            "text": "Walking in a field / farm",
+            "visualHintVi": "Đứng quan sát vườn cây ngoài đồng"
+          },
+          {
+            "id": "C",
+            "text": "Driving in traffic",
+            "visualHintVi": "Ngồi lái ô tô trên đường đông xe"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Theo đề gốc K4.T3.P1: George đã rời văn phòng và hiện đang đi thăm nông trại/cánh đồng (B) — đối chiếu lại cùng track-12.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-12.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-12-q2",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "people_jobs",
+        "numberLabel": "2",
+        "prompt": "Which room will the woman stay in?",
+        "questionImageFile": "p44-track12-q2.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Room 6",
+            "visualHintVi": "Cửa phòng khách sạn số 6"
+          },
+          {
+            "id": "B",
+            "text": "Room 23",
+            "visualHintVi": "Cửa phòng khách sạn số 23"
+          },
+          {
+            "id": "C",
+            "text": "Room 43",
+            "visualHintVi": "Cửa phòng khách sạn số 43"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Lễ tân xếp cho người phụ nữ ở phòng số 23 (B) — đối chiếu lại cùng track-12.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-12.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-12-q3",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "people_jobs",
+        "numberLabel": "3",
+        "prompt": "What will the boy wear in the race?",
+        "questionImageFile": "p44-track12-q3.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Long trousers & T-shirt",
+            "visualHintVi": "Chạy bộ mặc quần thể thao dài + áo ngắn tay"
+          },
+          {
+            "id": "B",
+            "text": "Shorts & T-shirt",
+            "visualHintVi": "Chạy bộ mặc quần đùi ngắn + áo ngắn tay"
+          },
+          {
+            "id": "C",
+            "text": "Long trousers & long-sleeved top",
+            "visualHintVi": "Chạy bộ mặc quần dài + áo dài tay"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cậu bé chọn mặc quần đùi và áo phông ngắn tay khi chạy thi (B) — đối chiếu lại cùng track-12.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-12.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-12-q4",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "people_jobs",
+        "numberLabel": "4",
+        "prompt": "What colour will the room be?",
+        "questionImageFile": "p44-track12-q4.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "YELLOW",
+            "visualHintVi": "Thùng sơn ghi chữ YELLOW (Màu vàng)"
+          },
+          {
+            "id": "B",
+            "text": "GREEN",
+            "visualHintVi": "Thùng sơn ghi chữ GREEN (Màu xanh lá)"
+          },
+          {
+            "id": "C",
+            "text": "ORANGE",
+            "visualHintVi": "Thùng sơn ghi chữ ORANGE (Màu cam)"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Họ quyết định sơn căn phòng màu vàng (YELLOW - A) — đối chiếu lại cùng track-12.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-12.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-12-q5",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "people_jobs",
+        "numberLabel": "5",
+        "prompt": "Where did Minnie and Richard first meet?",
+        "questionImageFile": "p44-track12-q5.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "In a classroom",
+            "visualHintVi": "Gặp nhau trong lớp học"
+          },
+          {
+            "id": "B",
+            "text": "On a tennis court",
+            "visualHintVi": "Gặp nhau khi chơi quần vợt"
+          },
+          {
+            "id": "C",
+            "text": "At a party / house doorway",
+            "visualHintVi": "Gặp nhau ở cửa phòng trong một bữa tiệc"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Minnie và Richard gặp nhau lần đầu khi chơi tennis (B) — đối chiếu lại cùng track-12.mp3.",
+        "source_page": 44,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-12.mp3 khi bổ sung audio."
+      }
+    ]
+  },
+  {
+    "id": "l1-track-48",
+    "part": 1,
+    "partSubType": "L1",
+    "title": "Listening Part 1 • Track 48",
+    "instruction_vi": "Nghe 5 đoạn hội thoại ngắn (mỗi đoạn nghe 2 lần) và chọn hình/phương án đúng nhất (A, B hoặc C).",
+    "topic": "weather",
+    "source_page": 45,
+    "audioTrack": {
+      "trackLabel": "Track 48",
+      "fileName": "track-48.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "5 đoạn hội thoại ngắn độc lập"
+    },
+    "imageRequirementNote": "Đề tranh trang 45 cột phải: Đã mô tả rõ hoạt động, phương tiện và vị trí con mèo (có thể thêm ảnh p45-track48-q1..q5.png nếu muốn).",
+    "questions": [
+      {
+        "id": "l1-track-48-q1",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "1",
+        "prompt": "What's Steve doing now?",
+        "questionImageFile": "p45-track48-q1.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Fishing",
+            "visualHintVi": "Đang ngồi câu cá bên bờ sông"
+          },
+          {
+            "id": "B",
+            "text": "Watching TV",
+            "visualHintVi": "Đang ngồi ghế bành xem tivi"
+          },
+          {
+            "id": "C",
+            "text": "Swimming",
+            "visualHintVi": "Đang bơi dưới nước"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đáp án tạm soạn: Steve hiện đang ở nhà xem TV (B) — cần đối chiếu lại với track-48.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-48.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-48-q2",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "2",
+        "prompt": "How are they going to get to the countryside?",
+        "questionImageFile": "p45-track48-q2.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "By car",
+            "visualHintVi": "Xe ô tô riêng"
+          },
+          {
+            "id": "B",
+            "text": "By taxi",
+            "visualHintVi": "Xe taxi truyền thống"
+          },
+          {
+            "id": "C",
+            "text": "By train",
+            "visualHintVi": "Tàu hỏa"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Họ đi về vùng quê bằng tàu hỏa (C) — cần đối chiếu lại với track-48.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-48.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-48-q3",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "3",
+        "prompt": "What will the woman do tonight?",
+        "questionImageFile": "p45-track48-q3.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Go to the cinema",
+            "visualHintVi": "Ngồi trong rạp xem phim trực thăng trên màn ảnh"
+          },
+          {
+            "id": "B",
+            "text": "Eat at a restaurant",
+            "visualHintVi": "Ăn tối quanh bàn cùng bạn bè ở nhà hàng"
+          },
+          {
+            "id": "C",
+            "text": "Play volleyball / badminton",
+            "visualHintVi": "Đánh bóng/cầu qua lưới"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Tối nay cô ấy đi ăn nhà hàng cùng bạn bè (B) — cần đối chiếu lại với track-48.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-48.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-48-q4",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "4",
+        "prompt": "Where is the cat now?",
+        "questionImageFile": "p45-track48-q4.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "On the garden wall",
+            "visualHintVi": "Con mèo đứng trên bờ tường gạch"
+          },
+          {
+            "id": "B",
+            "text": "Up in the tree",
+            "visualHintVi": "Con mèo trèo trên cành cây"
+          },
+          {
+            "id": "C",
+            "text": "At the window",
+            "visualHintVi": "Con mèo ngồi bên bệ cửa sổ nhìn ra"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Con mèo lúc trước ở trên cây/tường nhưng bây giờ đang ngồi ở cửa sổ (C) — cần đối chiếu với track-48.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-48.mp3 khi bổ sung audio."
+      },
+      {
+        "id": "l1-track-48-q5",
+        "type": "listening_picture_mcq",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "5",
+        "prompt": "What job does Mary's brother do?",
+        "questionImageFile": "p45-track48-q5.png",
+        "options": [
+          {
+            "id": "A",
+            "text": "Musician",
+            "visualHintVi": "Chơi đàn ghi-ta điện"
+          },
+          {
+            "id": "B",
+            "text": "Footballer",
+            "visualHintVi": "Cầu thủ sút bóng đá"
+          },
+          {
+            "id": "C",
+            "text": "Photographer",
+            "visualHintVi": "Nhiếp ảnh gia đang giơ máy chụp ảnh"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Anh trai của Mary làm nghề nhiếp ảnh gia (C) — cần đối chiếu lại với track-48.mp3.",
+        "source_page": 45,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-48.mp3 khi bổ sung audio."
+      }
+    ]
+  }
+]

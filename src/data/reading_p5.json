@@ -1,0 +1,1840 @@
+[
+  {
+    "id": "p5-ex-01",
+    "part": 5,
+    "title": "Bài 1 – Postcards",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "travel",
+    "source_page": 20,
+    "example": {
+      "prompt": "0. Today, people like to send postcards (0) .......... their friends and family.",
+      "answerText": "A. to"
+    },
+    "passage": {
+      "title": "POSTCARDS",
+      "paragraphs": [
+        "Today, people like to send postcards (0) [to] their friends and family. These postcards often (28) .......... pictures of beaches, mountains or castles on them and you (29) .......... write a message on the back. Many people send postcards (30) .......... they are on holiday because postcards are cheap and the pictures on them are often (31) .......... than people's own photos.",
+        "Somebody sent the first postcard (32) .......... the end of the nineteenth century. It had a picture of a town by the sea on it. Later on, postcards had pictures showing something in the news that week, perhaps an accident (33) .......... an important person's visit. People liked to (34) .......... them because they did (35) .......... have pictures in their newspapers then."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-01-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "had"
+          },
+          {
+            "id": "B",
+            "text": "has"
+          },
+          {
+            "id": "C",
+            "text": "have"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Chủ ngữ số nhiều \"These postcards\" ở thì hiện tại đơn đi với \"have\".",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "can"
+          },
+          {
+            "id": "B",
+            "text": "shall"
+          },
+          {
+            "id": "C",
+            "text": "do"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"you can write a message\": bạn có thể viết lời nhắn ở mặt sau.",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "until"
+          },
+          {
+            "id": "B",
+            "text": "when"
+          },
+          {
+            "id": "C",
+            "text": "during"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Liên từ \"when\" đi trước mệnh đề \"they are on holiday\" (\"during\" chỉ đi với cụm danh từ).",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "best"
+          },
+          {
+            "id": "B",
+            "text": "better"
+          },
+          {
+            "id": "C",
+            "text": "good"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Phía sau có \"than\" nên dùng tính từ so sánh hơn \"better\".",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "at"
+          },
+          {
+            "id": "B",
+            "text": "in"
+          },
+          {
+            "id": "C",
+            "text": "on"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cụm cố định \"at the end of + mốc thời gian\": vào cuối thế kỷ 19.",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "also"
+          },
+          {
+            "id": "B",
+            "text": "too"
+          },
+          {
+            "id": "C",
+            "text": "or"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Liên từ \"or\" nối 2 khả năng/ví dụ: một vụ tai nạn hoặc chuyến thăm của nhân vật quan trọng.",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "see"
+          },
+          {
+            "id": "B",
+            "text": "saw"
+          },
+          {
+            "id": "C",
+            "text": "seen"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Sau \"liked to\" dùng động từ nguyên mẫu \"see\".",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-01-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "never"
+          },
+          {
+            "id": "B",
+            "text": "not"
+          },
+          {
+            "id": "C",
+            "text": "no"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Phủ định thì quá khứ đơn với trợ động từ did: \"did not have\".",
+        "source_page": 20,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-02",
+    "part": 5,
+    "title": "Bài 2 – The Cerne Giant",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "places",
+    "source_page": 20,
+    "example": {
+      "prompt": "0. Sherborne and Dorchester are two towns (0) .......... the south of England.",
+      "answerText": "A. in"
+    },
+    "passage": {
+      "title": "The Cerne Giant",
+      "paragraphs": [
+        "Sherborne and Dorchester are two towns (0) [in] the south of England that are quite near each other. On the road between them, (28) .......... are a lot of green hills and fields. On one of (29) .......... hills is a picture of a very large man. The man in the picture is called the Cerne Giant because the village that is (30) .......... to him is called Cerne.",
+        "Nobody really (31) .......... when the Cerne Giant was made, but people think that it was a very (32) .......... time ago. To (33) .......... nearer the picture, you can walk from Cerne. If you (34) .......... on the first of May when the sun comes up, you will see all the people (35) .......... the village dancing around the man on the hill."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-02-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "there"
+          },
+          {
+            "id": "B",
+            "text": "they"
+          },
+          {
+            "id": "C",
+            "text": "where"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cấu trúc \"there are + danh từ số nhiều\": có rất nhiều ngọn đồi xanh.",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "another"
+          },
+          {
+            "id": "B",
+            "text": "its"
+          },
+          {
+            "id": "C",
+            "text": "these"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"hills\" là số nhiều nên đi với \"these hills\" (another chỉ đi với số ít).",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "beside"
+          },
+          {
+            "id": "B",
+            "text": "next"
+          },
+          {
+            "id": "C",
+            "text": "behind"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Phía sau có giới từ \"to\" -> chỉ có \"next to\" (bên cạnh) là đúng cấu trúc.",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "known"
+          },
+          {
+            "id": "B",
+            "text": "knows"
+          },
+          {
+            "id": "C",
+            "text": "know"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Đại từ bất định \"Nobody\" luôn chia động từ số ít \"knows\".",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "longest"
+          },
+          {
+            "id": "B",
+            "text": "long"
+          },
+          {
+            "id": "C",
+            "text": "longer"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cụm cố định \"a very long time ago\": cách đây rất lâu.",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "get"
+          },
+          {
+            "id": "B",
+            "text": "got"
+          },
+          {
+            "id": "C",
+            "text": "getting"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"To + V nguyên mẫu\" chỉ mục đích: \"To get nearer\" (Để tiến lại gần hơn).",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "go"
+          },
+          {
+            "id": "B",
+            "text": "goes"
+          },
+          {
+            "id": "C",
+            "text": "going"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Câu điều kiện loại 1 với chủ ngữ \"you\" dùng hiện tại đơn \"If you go...\".",
+        "source_page": 20,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-02-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "on"
+          },
+          {
+            "id": "B",
+            "text": "at"
+          },
+          {
+            "id": "C",
+            "text": "from"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"all the people from the village\": tất cả người dân từ ngôi làng đó.",
+        "source_page": 20,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-03",
+    "part": 5,
+    "title": "Bài 3 – Otters",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "weather",
+    "source_page": 21,
+    "example": {
+      "prompt": "0. Not many people (0) .......... seen an otter.",
+      "answerText": "B. have"
+    },
+    "passage": {
+      "title": "Otters",
+      "paragraphs": [
+        "Not many people (0) [have] seen an otter. These animals live (28) .......... rivers and make their homes from small pieces of wood. They usually come (29) .......... of their homes at night. Otters are very good in the water and can swim at more than 10 kilometres (30) .......... hour. They have thick brown hair and this (31) .......... them warm in the water. An otter can close (32) .......... ears and nose. This means otters can stay under water (33) .......... several minutes.",
+        "Twenty years ago, there were (34) .......... otters in Great Britain. The water in the rivers was so dirty that many fish and insects died and the otters couldn't find anything to eat. But today there is lots of food for them (35) .......... the rivers are clean again."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-03-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "at"
+          },
+          {
+            "id": "B",
+            "text": "near"
+          },
+          {
+            "id": "C",
+            "text": "next"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"live near rivers\": sống gần các con sông (\"next\" thiếu \"to\").",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "away"
+          },
+          {
+            "id": "B",
+            "text": "off"
+          },
+          {
+            "id": "C",
+            "text": "out"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm \"come out of\": ra khỏi hang/nhà của chúng vào ban đêm.",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "one"
+          },
+          {
+            "id": "B",
+            "text": "an"
+          },
+          {
+            "id": "C",
+            "text": "a"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"10 kilometres an hour\" (10 km/giờ; \"hour\" có âm \"h\" câm nên dùng \"an\").",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "keeps"
+          },
+          {
+            "id": "B",
+            "text": "keep"
+          },
+          {
+            "id": "C",
+            "text": "kept"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Chủ ngữ số ít \"this\" ở hiện tại đơn chia \"keeps them warm\".",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "the"
+          },
+          {
+            "id": "B",
+            "text": "their"
+          },
+          {
+            "id": "C",
+            "text": "its"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Chủ ngữ số ít \"An otter\" -> tính từ sở hữu số ít cho con vật là \"its\".",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "since"
+          },
+          {
+            "id": "B",
+            "text": "during"
+          },
+          {
+            "id": "C",
+            "text": "for"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"for + khoảng thời gian\" (for several minutes: trong vài phút).",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "few"
+          },
+          {
+            "id": "B",
+            "text": "little"
+          },
+          {
+            "id": "C",
+            "text": "any"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"otters\" là danh từ đếm được số nhiều trong câu khẳng định -> dùng \"few\" (rất ít rái cá).",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-03-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "after"
+          },
+          {
+            "id": "B",
+            "text": "because"
+          },
+          {
+            "id": "C",
+            "text": "when"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"because\" giải thích lý do hôm nay có nhiều thức ăn: vì sông đã sạch trở lại.",
+        "source_page": 21,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-04",
+    "part": 5,
+    "title": "Bài 4 – Line dancing",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "people_jobs",
+    "source_page": 21,
+    "example": {
+      "prompt": "0. Thousands of people in Britain (0) .......... a new hobby – line dancing.",
+      "answerText": "A. have"
+    },
+    "passage": {
+      "title": "Line dancing",
+      "paragraphs": [
+        "Thousands of people in Britain (0) [have] a new hobby – line dancing. In almost (28) .......... town, you will find clubs and classes for this new activity.",
+        "'Line dancing is easy to learn. If you have two feet and can walk, then you can do it!' Fiona Lever, a teacher, (29) .......... . 'You don't need a partner because you dance (30) .......... groups. It's the (31) .......... way to make new friends. In my classes, (32) .......... are young and old people. The boys like it because they can make a lot of noise with their feet (33) .......... the dances!'",
+        "When (34) .......... line dancing begin? Most people think it started about fifteen years (35) .......... when American country music became famous in Britain."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-04-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "all"
+          },
+          {
+            "id": "B",
+            "text": "some"
+          },
+          {
+            "id": "C",
+            "text": "every"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"almost every + danh từ số ít town\": ở hầu như mọi thị trấn.",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "say"
+          },
+          {
+            "id": "B",
+            "text": "says"
+          },
+          {
+            "id": "C",
+            "text": "saying"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Chủ ngữ số ít \"Fiona Lever\" chia động từ hiện tại đơn \"says\".",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "at"
+          },
+          {
+            "id": "B",
+            "text": "to"
+          },
+          {
+            "id": "C",
+            "text": "in"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm \"dance in groups\": nhảy theo nhóm (không cần bạn nhảy đôi).",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "best"
+          },
+          {
+            "id": "B",
+            "text": "better"
+          },
+          {
+            "id": "C",
+            "text": "good"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Sau mạo từ \"the\" dùng so sánh nhất \"the best way\".",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "here"
+          },
+          {
+            "id": "B",
+            "text": "there"
+          },
+          {
+            "id": "C",
+            "text": "they"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cấu trúc \"there are young and old people\": có cả người trẻ lẫn người già.",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "among"
+          },
+          {
+            "id": "B",
+            "text": "across"
+          },
+          {
+            "id": "C",
+            "text": "during"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"during the dances\": trong suốt lúc thực hiện các điệu nhảy.",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "has"
+          },
+          {
+            "id": "B",
+            "text": "is"
+          },
+          {
+            "id": "C",
+            "text": "did"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Câu hỏi quá khứ đơn với động từ nguyên mẫu \"begin\": \"When did line dancing begin?\".",
+        "source_page": 21,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-04-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "after"
+          },
+          {
+            "id": "B",
+            "text": "ago"
+          },
+          {
+            "id": "C",
+            "text": "since"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"about fifteen years ago\": cách đây khoảng 15 năm (đi với quá khứ đơn started).",
+        "source_page": 21,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-05",
+    "part": 5,
+    "title": "Bài 5 – Crocodiles",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "weather",
+    "source_page": 22,
+    "example": {
+      "prompt": "0. We can find crocodiles in tropical parts of (0) .......... world.",
+      "answerText": "A. the"
+    },
+    "passage": {
+      "title": "CROCODILES",
+      "paragraphs": [
+        "We can find crocodiles in tropical parts of (0) [the] world, for example Africa, South America and Northern Australia.",
+        "They spend most of the time (28) .......... slow-moving water but they (29) .......... move fast through the water and on land.",
+        "You often see crocodiles together in large groups. They (30) .......... everything they catch, (31) .......... fish, birds and small animals. And sometimes they make a meal of large animals or even people.",
+        "There are (32) .......... than ten types of crocodile. They all have very sharp teeth. They often lose (33) .......... teeth, but soon get new ones.",
+        "Crocodiles are usually about 3.5 metres long, but some are much (34) .......... . Crocodiles live (35) .......... a long time. The oldest one kept in a zoo was 66 years old."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-05-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "in"
+          },
+          {
+            "id": "B",
+            "text": "on"
+          },
+          {
+            "id": "C",
+            "text": "at"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cá sấu ngâm mình trong làn nước chảy chậm: \"in slow-moving water\".",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "are"
+          },
+          {
+            "id": "B",
+            "text": "can"
+          },
+          {
+            "id": "C",
+            "text": "have"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Động từ khuyết thiếu \"can + V nguyên mẫu move\": có thể di chuyển nhanh.",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "eats"
+          },
+          {
+            "id": "B",
+            "text": "eat"
+          },
+          {
+            "id": "C",
+            "text": "ate"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Chủ ngữ số nhiều \"They\" diễn tả sự thật hiển nhiên ở hiện tại đơn \"eat\".",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "by"
+          },
+          {
+            "id": "B",
+            "text": "like"
+          },
+          {
+            "id": "C",
+            "text": "to"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Giới từ \"like\" mang nghĩa liệt kê ví dụ: như là cá, chim và thú nhỏ.",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "more"
+          },
+          {
+            "id": "B",
+            "text": "most"
+          },
+          {
+            "id": "C",
+            "text": "many"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cụm \"more than ten types\": hơn 10 loài cá sấu.",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "this"
+          },
+          {
+            "id": "B",
+            "text": "that"
+          },
+          {
+            "id": "C",
+            "text": "these"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"teeth\" là danh từ số nhiều -> đi với tính từ chỉ định số nhiều \"these\".",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "bigger"
+          },
+          {
+            "id": "B",
+            "text": "big"
+          },
+          {
+            "id": "C",
+            "text": "biggest"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Trạng từ nhấn mạnh \"much\" đi trước tính từ so sánh hơn \"much bigger\".",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-05-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "weather",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "for"
+          },
+          {
+            "id": "B",
+            "text": "since"
+          },
+          {
+            "id": "C",
+            "text": "during"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cụm \"live for a long time\": sống rất thọ / trong một thời gian dài.",
+        "source_page": 22,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-06",
+    "part": 5,
+    "title": "Bài 6 – The Globe Theatre",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "places",
+    "source_page": 22,
+    "example": {
+      "prompt": "0. Visiting the theatre in London 400 years (0) .......... was very different.",
+      "answerText": "B. ago"
+    },
+    "passage": {
+      "title": "The Globe Theatre",
+      "paragraphs": [
+        "Visiting the theatre in London 400 years (0) [ago] was very different from visiting a modern theatre. The building was round, (28) .......... was no roof, and people got cold and wet (29) .......... the weather was bad. The queen loved (30) .......... to the Globe Theatre, to see the plays of William Shakespeare. All the actors at that time (31) .......... men. The visitors ate, talked to (32) .......... friends, walked about during the show, and (33) .......... people even threw things at the actors!",
+        "Today, it is still possible to visit the Globe Theatre. A new theatre stands in the same place (34) .......... the river. You can enjoy a Shakespeare play there or just learn (35) .......... life in the seventeenth century."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-06-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "there"
+          },
+          {
+            "id": "B",
+            "text": "here"
+          },
+          {
+            "id": "C",
+            "text": "it"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cấu trúc \"there was no roof\": không có mái che.",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "that"
+          },
+          {
+            "id": "B",
+            "text": "if"
+          },
+          {
+            "id": "C",
+            "text": "so"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"if the weather was bad\": nếu/mỗi khi thời tiết xấu thì khán giả bị lạnh và ướt.",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "go"
+          },
+          {
+            "id": "B",
+            "text": "going"
+          },
+          {
+            "id": "C",
+            "text": "went"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Sau động từ \"loved\" dùng danh động từ V-ing (\"loved going\").",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "were"
+          },
+          {
+            "id": "B",
+            "text": "was"
+          },
+          {
+            "id": "C",
+            "text": "are"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Chủ ngữ số nhiều \"All the actors\" ở quá khứ (\"at that time\") -> \"were\".",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "those"
+          },
+          {
+            "id": "B",
+            "text": "his"
+          },
+          {
+            "id": "C",
+            "text": "their"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Chủ ngữ số nhiều \"The visitors\" -> nói chuyện với bạn bè của họ (\"their friends\").",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "any"
+          },
+          {
+            "id": "B",
+            "text": "every"
+          },
+          {
+            "id": "C",
+            "text": "some"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Câu khẳng định với danh từ số nhiều \"people\" -> \"some people\" (một số người).",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "near"
+          },
+          {
+            "id": "B",
+            "text": "next"
+          },
+          {
+            "id": "C",
+            "text": "at"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"near the river\": gần bờ sông Thames (\"next\" cần có \"to\").",
+        "source_page": 22,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-06-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "to"
+          },
+          {
+            "id": "B",
+            "text": "for"
+          },
+          {
+            "id": "C",
+            "text": "about"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cấu trúc \"learn about sth\": tìm hiểu về cuộc sống ở thế kỷ 17.",
+        "source_page": 22,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-07",
+    "part": 5,
+    "title": "Bài 7 – Doing homework",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "people_jobs",
+    "source_page": 23,
+    "example": {
+      "prompt": "0. It is a good idea to (0) .......... your homework early.",
+      "answerText": "C. start"
+    },
+    "passage": {
+      "title": "Doing homework",
+      "paragraphs": [
+        "It is a good idea to (0) [start] your homework early. If you can do it (28) .......... your evening meal, you will have (29) .......... time later to do things that you enjoy, like talking (30) .......... the phone.",
+        "It is also better to do homework as soon as possible after the teacher has given it to you. Then, if the homework is difficult and you (31) .......... time to think about it, you will (32) .......... have time to do it.",
+        "Always turn off your mobile phone and the television when you (33) .......... doing homework. You will work a lot (34) .......... without them. Make sure you have a quiet place to work, with (35) .......... light and a comfortable chair."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-07-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "since"
+          },
+          {
+            "id": "B",
+            "text": "before"
+          },
+          {
+            "id": "C",
+            "text": "until"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Làm bài tập sớm trước bữa ăn tối: \"before your evening meal\".",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "more"
+          },
+          {
+            "id": "B",
+            "text": "much"
+          },
+          {
+            "id": "C",
+            "text": "most"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"have more time later\": có thêm nhiều thời gian hơn vào buổi tối.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "by"
+          },
+          {
+            "id": "B",
+            "text": "at"
+          },
+          {
+            "id": "C",
+            "text": "on"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Cụm cố định \"talk on the phone\": nói chuyện điện thoại.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "should"
+          },
+          {
+            "id": "B",
+            "text": "need"
+          },
+          {
+            "id": "C",
+            "text": "must"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"need time to think\": cần thời gian để suy nghĩ (should/must chỉ đi với động từ).",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "still"
+          },
+          {
+            "id": "B",
+            "text": "yet"
+          },
+          {
+            "id": "C",
+            "text": "already"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"you will still have time\": bạn sẽ vẫn còn kịp thời gian để làm.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "have"
+          },
+          {
+            "id": "B",
+            "text": "are"
+          },
+          {
+            "id": "C",
+            "text": "were"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Thì hiện tại tiếp diễn \"when you are doing homework\".",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "fastest"
+          },
+          {
+            "id": "B",
+            "text": "fast"
+          },
+          {
+            "id": "C",
+            "text": "faster"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"a lot + so sánh hơn faster\": làm việc nhanh hơn nhiều khi không bị xao nhãng.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-07-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "enough"
+          },
+          {
+            "id": "B",
+            "text": "all"
+          },
+          {
+            "id": "C",
+            "text": "many"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"enough light\": đủ ánh sáng (light không đếm được nên không dùng many).",
+        "source_page": 23,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p5-ex-08",
+    "part": 5,
+    "title": "Bài 8 – Mount Fuji",
+    "instruction_vi": "Đọc bài văn và chọn từ đúng ngữ pháp nhất (A, B hoặc C) cho mỗi chỗ trống từ (28) đến (35).",
+    "topic": "travel",
+    "source_page": 23,
+    "example": {
+      "prompt": "0. Mount Fuji is (0) .......... Fujisan in Japan.",
+      "answerText": "A. called"
+    },
+    "passage": {
+      "title": "Mount Fuji",
+      "paragraphs": [
+        "Mount Fuji is (0) [called] Fujisan in Japan. It is 3776 metres high and is visited (28) .......... people from all over the world. It is a very beautiful mountain and many artists have used it in (29) .......... work.",
+        "It is sometimes possible to see Mount Fuji from Tokyo, but often the weather is (30) .......... cloudy to see it clearly. The (31) .......... time to see the mountain is (32) .......... the colder months of the year, and (33) .......... the early morning and late evening.",
+        "A very pleasant place to enjoy Mount Fuji from is Fuji Five Lake (Fujigoko), (34) .......... is just north of the mountain. Mount Fuji is open for climbing in July and August, but not at (35) .......... times of the year."
+      ]
+    },
+    "questions": [
+      {
+        "id": "p5-ex-08-q28",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "28",
+        "prompt": "Chỗ trống (28)",
+        "options": [
+          {
+            "id": "A",
+            "text": "by"
+          },
+          {
+            "id": "B",
+            "text": "for"
+          },
+          {
+            "id": "C",
+            "text": "with"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Câu bị động \"is visited by people\": được ghé thăm bởi du khách khắp thế giới.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q29",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "29",
+        "prompt": "Chỗ trống (29)",
+        "options": [
+          {
+            "id": "A",
+            "text": "his"
+          },
+          {
+            "id": "B",
+            "text": "your"
+          },
+          {
+            "id": "C",
+            "text": "their"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"many artists\" là số nhiều -> trong tác phẩm của họ (\"their work\").",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q30",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "30",
+        "prompt": "Chỗ trống (30)",
+        "options": [
+          {
+            "id": "A",
+            "text": "too"
+          },
+          {
+            "id": "B",
+            "text": "very"
+          },
+          {
+            "id": "C",
+            "text": "only"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Cấu trúc \"too + adj + to V\": trời quá nhiều mây đến mức không thể nhìn rõ.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q31",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "31",
+        "prompt": "Chỗ trống (31)",
+        "options": [
+          {
+            "id": "A",
+            "text": "good"
+          },
+          {
+            "id": "B",
+            "text": "better"
+          },
+          {
+            "id": "C",
+            "text": "best"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Sau \"The\" dùng so sánh nhất \"The best time\".",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q32",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "32",
+        "prompt": "Chỗ trống (32)",
+        "options": [
+          {
+            "id": "A",
+            "text": "since"
+          },
+          {
+            "id": "B",
+            "text": "during"
+          },
+          {
+            "id": "C",
+            "text": "until"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"during the colder months\": trong suốt những tháng trời lạnh hơn.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q33",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "33",
+        "prompt": "Chỗ trống (33)",
+        "options": [
+          {
+            "id": "A",
+            "text": "on"
+          },
+          {
+            "id": "B",
+            "text": "in"
+          },
+          {
+            "id": "C",
+            "text": "at"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"in the early morning and late evening\": vào sáng sớm và chiều muộn.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q34",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "34",
+        "prompt": "Chỗ trống (34)",
+        "options": [
+          {
+            "id": "A",
+            "text": "which"
+          },
+          {
+            "id": "B",
+            "text": "what"
+          },
+          {
+            "id": "C",
+            "text": "where"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đại từ quan hệ \"which\" làm chủ ngữ cho động từ \"is\" ngay phía sau.",
+        "source_page": 23,
+        "verified": false
+      },
+      {
+        "id": "p5-ex-08-q35",
+        "type": "mcq_gap",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "35",
+        "prompt": "Chỗ trống (35)",
+        "options": [
+          {
+            "id": "A",
+            "text": "another"
+          },
+          {
+            "id": "B",
+            "text": "both"
+          },
+          {
+            "id": "C",
+            "text": "other"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"at other times of the year\": vào các thời điểm khác trong năm (\"times\" số nhiều).",
+        "source_page": 23,
+        "verified": false
+      }
+    ]
+  }
+]

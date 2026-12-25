@@ -1,0 +1,3540 @@
+[
+  {
+    "id": "p1-notice-01",
+    "part": 1,
+    "title": "Notice 01 – Biển báo giao thông & cửa hàng",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "places",
+    "source_page": 1,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "Adults $2.50. Under 12s FREE"
+      },
+      {
+        "id": "B",
+        "text": "Shoes repaired while you wait."
+      },
+      {
+        "id": "C",
+        "text": "MIND YOUR HEAD"
+      },
+      {
+        "id": "D",
+        "text": "Open 24 hours a day"
+      },
+      {
+        "id": "E",
+        "text": "Information"
+      },
+      {
+        "id": "F",
+        "text": "Police Notice: Road Closed"
+      },
+      {
+        "id": "G",
+        "text": "Open daily 10–6 (except Mondays)"
+      },
+      {
+        "id": "H",
+        "text": "WAITING ROOM"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-01-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "1",
+        "prompt": "You can't drive this way.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Adults $2.50. Under 12s FREE"
+          },
+          {
+            "id": "B",
+            "text": "Shoes repaired while you wait."
+          },
+          {
+            "id": "C",
+            "text": "MIND YOUR HEAD"
+          },
+          {
+            "id": "D",
+            "text": "Open 24 hours a day"
+          },
+          {
+            "id": "E",
+            "text": "Information"
+          },
+          {
+            "id": "F",
+            "text": "Police Notice: Road Closed"
+          },
+          {
+            "id": "G",
+            "text": "Open daily 10–6 (except Mondays)"
+          },
+          {
+            "id": "H",
+            "text": "WAITING ROOM"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "\"Road Closed\" (Đường bị đóng) đồng nghĩa với không được lái xe đi lối này.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-01-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "2",
+        "prompt": "Children do not have to pay.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Adults $2.50. Under 12s FREE"
+          },
+          {
+            "id": "B",
+            "text": "Shoes repaired while you wait."
+          },
+          {
+            "id": "C",
+            "text": "MIND YOUR HEAD"
+          },
+          {
+            "id": "D",
+            "text": "Open 24 hours a day"
+          },
+          {
+            "id": "E",
+            "text": "Information"
+          },
+          {
+            "id": "F",
+            "text": "Police Notice: Road Closed"
+          },
+          {
+            "id": "G",
+            "text": "Open daily 10–6 (except Mondays)"
+          },
+          {
+            "id": "H",
+            "text": "WAITING ROOM"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"Under 12s FREE\" (Trẻ dưới 12 tuổi miễn phí) -> trẻ nhỏ không phải trả tiền.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-01-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "3",
+        "prompt": "You can shop here six days a week.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Adults $2.50. Under 12s FREE"
+          },
+          {
+            "id": "B",
+            "text": "Shoes repaired while you wait."
+          },
+          {
+            "id": "C",
+            "text": "MIND YOUR HEAD"
+          },
+          {
+            "id": "D",
+            "text": "Open 24 hours a day"
+          },
+          {
+            "id": "E",
+            "text": "Information"
+          },
+          {
+            "id": "F",
+            "text": "Police Notice: Road Closed"
+          },
+          {
+            "id": "G",
+            "text": "Open daily 10–6 (except Mondays)"
+          },
+          {
+            "id": "H",
+            "text": "WAITING ROOM"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Mở cửa hằng ngày trừ thứ Hai (\"except Mondays\") = mở 6 ngày một tuần.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-01-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "4",
+        "prompt": "Be careful when you stand up.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Adults $2.50. Under 12s FREE"
+          },
+          {
+            "id": "B",
+            "text": "Shoes repaired while you wait."
+          },
+          {
+            "id": "C",
+            "text": "MIND YOUR HEAD"
+          },
+          {
+            "id": "D",
+            "text": "Open 24 hours a day"
+          },
+          {
+            "id": "E",
+            "text": "Information"
+          },
+          {
+            "id": "F",
+            "text": "Police Notice: Road Closed"
+          },
+          {
+            "id": "G",
+            "text": "Open daily 10–6 (except Mondays)"
+          },
+          {
+            "id": "H",
+            "text": "WAITING ROOM"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "\"MIND YOUR HEAD\" (Coi chừng cụng đầu) nhắc nhở cẩn thận khi đứng lên ở chỗ trần thấp.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-01-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "5",
+        "prompt": "We work quickly.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Adults $2.50. Under 12s FREE"
+          },
+          {
+            "id": "B",
+            "text": "Shoes repaired while you wait."
+          },
+          {
+            "id": "C",
+            "text": "MIND YOUR HEAD"
+          },
+          {
+            "id": "D",
+            "text": "Open 24 hours a day"
+          },
+          {
+            "id": "E",
+            "text": "Information"
+          },
+          {
+            "id": "F",
+            "text": "Police Notice: Road Closed"
+          },
+          {
+            "id": "G",
+            "text": "Open daily 10–6 (except Mondays)"
+          },
+          {
+            "id": "H",
+            "text": "WAITING ROOM"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Shoes repaired while you wait\" (Sửa giày lấy ngay trong lúc chờ) -> làm rất nhanh.",
+        "source_page": 1,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-02",
+    "part": 1,
+    "title": "Notice 02 – Dịch vụ công cộng & Khuyến mãi",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "shopping",
+    "source_page": 1,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "Buy train ticket at machine when office is closed."
+      },
+      {
+        "id": "B",
+        "text": "This month only – 60% discount on all pet care magazines."
+      },
+      {
+        "id": "C",
+        "text": "Special offer!"
+      },
+      {
+        "id": "D",
+        "text": "Sale ends next Tuesday – 15% off everything until then."
+      },
+      {
+        "id": "E",
+        "text": "Bicycles to rent. All ages and sizes."
+      },
+      {
+        "id": "F",
+        "text": "Join our film club for lower prices & Talks by famous directors."
+      },
+      {
+        "id": "G",
+        "text": "Pool opening hours now longer: 7 am – 10 pm (was 8.45 pm)"
+      },
+      {
+        "id": "H",
+        "text": "Buy takeaway meals here."
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-02-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "You can pay for your journey in a different way if necessary.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Buy train ticket at machine when office is closed."
+          },
+          {
+            "id": "B",
+            "text": "This month only – 60% discount on all pet care magazines."
+          },
+          {
+            "id": "C",
+            "text": "Special offer!"
+          },
+          {
+            "id": "D",
+            "text": "Sale ends next Tuesday – 15% off everything until then."
+          },
+          {
+            "id": "E",
+            "text": "Bicycles to rent. All ages and sizes."
+          },
+          {
+            "id": "F",
+            "text": "Join our film club for lower prices & Talks by famous directors."
+          },
+          {
+            "id": "G",
+            "text": "Pool opening hours now longer: 7 am – 10 pm (was 8.45 pm)"
+          },
+          {
+            "id": "H",
+            "text": "Buy takeaway meals here."
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Khi phòng vé đóng cửa, có thể mua vé tàu tự động tại máy (\"at machine\").",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-02-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "It is possible to swim later in the evening now.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Buy train ticket at machine when office is closed."
+          },
+          {
+            "id": "B",
+            "text": "This month only – 60% discount on all pet care magazines."
+          },
+          {
+            "id": "C",
+            "text": "Special offer!"
+          },
+          {
+            "id": "D",
+            "text": "Sale ends next Tuesday – 15% off everything until then."
+          },
+          {
+            "id": "E",
+            "text": "Bicycles to rent. All ages and sizes."
+          },
+          {
+            "id": "F",
+            "text": "Join our film club for lower prices & Talks by famous directors."
+          },
+          {
+            "id": "G",
+            "text": "Pool opening hours now longer: 7 am – 10 pm (was 8.45 pm)"
+          },
+          {
+            "id": "H",
+            "text": "Buy takeaway meals here."
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Hồ bơi mở cửa muộn hơn đến 10 giờ tối thay vì 8:45 tối như trước.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-02-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "These are cheaper at the moment.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Buy train ticket at machine when office is closed."
+          },
+          {
+            "id": "B",
+            "text": "This month only – 60% discount on all pet care magazines."
+          },
+          {
+            "id": "C",
+            "text": "Special offer!"
+          },
+          {
+            "id": "D",
+            "text": "Sale ends next Tuesday – 15% off everything until then."
+          },
+          {
+            "id": "E",
+            "text": "Bicycles to rent. All ages and sizes."
+          },
+          {
+            "id": "F",
+            "text": "Join our film club for lower prices & Talks by famous directors."
+          },
+          {
+            "id": "G",
+            "text": "Pool opening hours now longer: 7 am – 10 pm (was 8.45 pm)"
+          },
+          {
+            "id": "H",
+            "text": "Buy takeaway meals here."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"These\" (số nhiều) chỉ các tạp chí chăm sóc thú cưng đang giảm giá 60% chỉ trong tháng này.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-02-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "Children and adults can get something to ride here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Buy train ticket at machine when office is closed."
+          },
+          {
+            "id": "B",
+            "text": "This month only – 60% discount on all pet care magazines."
+          },
+          {
+            "id": "C",
+            "text": "Special offer!"
+          },
+          {
+            "id": "D",
+            "text": "Sale ends next Tuesday – 15% off everything until then."
+          },
+          {
+            "id": "E",
+            "text": "Bicycles to rent. All ages and sizes."
+          },
+          {
+            "id": "F",
+            "text": "Join our film club for lower prices & Talks by famous directors."
+          },
+          {
+            "id": "G",
+            "text": "Pool opening hours now longer: 7 am – 10 pm (was 8.45 pm)"
+          },
+          {
+            "id": "H",
+            "text": "Buy takeaway meals here."
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Cho thuê xe đạp đủ mọi lứa tuổi và kích cỡ (\"Bicycles to rent. All ages and sizes\").",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-02-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "You do not need to cook these.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Buy train ticket at machine when office is closed."
+          },
+          {
+            "id": "B",
+            "text": "This month only – 60% discount on all pet care magazines."
+          },
+          {
+            "id": "C",
+            "text": "Special offer!"
+          },
+          {
+            "id": "D",
+            "text": "Sale ends next Tuesday – 15% off everything until then."
+          },
+          {
+            "id": "E",
+            "text": "Bicycles to rent. All ages and sizes."
+          },
+          {
+            "id": "F",
+            "text": "Join our film club for lower prices & Talks by famous directors."
+          },
+          {
+            "id": "G",
+            "text": "Pool opening hours now longer: 7 am – 10 pm (was 8.45 pm)"
+          },
+          {
+            "id": "H",
+            "text": "Buy takeaway meals here."
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "\"Buy takeaway meals here\" (Mua suất ăn chế biến sẵn mang về) -> không cần tự nấu.",
+        "source_page": 1,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-03",
+    "part": 1,
+    "title": "Notice 03 – Đi lại, Du lịch & Việc làm",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "travel",
+    "source_page": 1,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "No service station on motorway."
+      },
+      {
+        "id": "B",
+        "text": "Travel express: New business hours 9 a.m. – 6 p.m."
+      },
+      {
+        "id": "C",
+        "text": "Left luggage: Open 24 hours"
+      },
+      {
+        "id": "D",
+        "text": "PLEASE USE OTHER DOOR"
+      },
+      {
+        "id": "E",
+        "text": "Camp-site Open all year"
+      },
+      {
+        "id": "F",
+        "text": "JOB AGENCY: We've got the right job for you!"
+      },
+      {
+        "id": "G",
+        "text": "Joe's Snack bar: Lowest Prices in Town!"
+      },
+      {
+        "id": "H",
+        "text": "DANGER! ICE ON ROAD"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-03-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "1",
+        "prompt": "You must drive carefully here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "No service station on motorway."
+          },
+          {
+            "id": "B",
+            "text": "Travel express: New business hours 9 a.m. – 6 p.m."
+          },
+          {
+            "id": "C",
+            "text": "Left luggage: Open 24 hours"
+          },
+          {
+            "id": "D",
+            "text": "PLEASE USE OTHER DOOR"
+          },
+          {
+            "id": "E",
+            "text": "Camp-site Open all year"
+          },
+          {
+            "id": "F",
+            "text": "JOB AGENCY: We've got the right job for you!"
+          },
+          {
+            "id": "G",
+            "text": "Joe's Snack bar: Lowest Prices in Town!"
+          },
+          {
+            "id": "H",
+            "text": "DANGER! ICE ON ROAD"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "\"DANGER! ICE ON ROAD\" (Nguy hiểm! Mặt đường đóng băng trơn trượt) -> phải lái xe cẩn thận.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-03-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "2",
+        "prompt": "You can eat cheaply here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "No service station on motorway."
+          },
+          {
+            "id": "B",
+            "text": "Travel express: New business hours 9 a.m. – 6 p.m."
+          },
+          {
+            "id": "C",
+            "text": "Left luggage: Open 24 hours"
+          },
+          {
+            "id": "D",
+            "text": "PLEASE USE OTHER DOOR"
+          },
+          {
+            "id": "E",
+            "text": "Camp-site Open all year"
+          },
+          {
+            "id": "F",
+            "text": "JOB AGENCY: We've got the right job for you!"
+          },
+          {
+            "id": "G",
+            "text": "Joe's Snack bar: Lowest Prices in Town!"
+          },
+          {
+            "id": "H",
+            "text": "DANGER! ICE ON ROAD"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Quán ăn nhẹ của Joe có giá rẻ nhất thị trấn (\"Lowest Prices in Town!\").",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-03-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "3",
+        "prompt": "You can stay here on holiday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "No service station on motorway."
+          },
+          {
+            "id": "B",
+            "text": "Travel express: New business hours 9 a.m. – 6 p.m."
+          },
+          {
+            "id": "C",
+            "text": "Left luggage: Open 24 hours"
+          },
+          {
+            "id": "D",
+            "text": "PLEASE USE OTHER DOOR"
+          },
+          {
+            "id": "E",
+            "text": "Camp-site Open all year"
+          },
+          {
+            "id": "F",
+            "text": "JOB AGENCY: We've got the right job for you!"
+          },
+          {
+            "id": "G",
+            "text": "Joe's Snack bar: Lowest Prices in Town!"
+          },
+          {
+            "id": "H",
+            "text": "DANGER! ICE ON ROAD"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Khu cắm trại mở cửa quanh năm (\"Camp-site Open all year\").",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-03-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "4",
+        "prompt": "You can find work here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "No service station on motorway."
+          },
+          {
+            "id": "B",
+            "text": "Travel express: New business hours 9 a.m. – 6 p.m."
+          },
+          {
+            "id": "C",
+            "text": "Left luggage: Open 24 hours"
+          },
+          {
+            "id": "D",
+            "text": "PLEASE USE OTHER DOOR"
+          },
+          {
+            "id": "E",
+            "text": "Camp-site Open all year"
+          },
+          {
+            "id": "F",
+            "text": "JOB AGENCY: We've got the right job for you!"
+          },
+          {
+            "id": "G",
+            "text": "Joe's Snack bar: Lowest Prices in Town!"
+          },
+          {
+            "id": "H",
+            "text": "DANGER! ICE ON ROAD"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Trung tâm giới thiệu việc làm (\"JOB AGENCY\" — đã sửa lỗi in \"AGANCY\" trong PDF).",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-03-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "5",
+        "prompt": "You must not go in this way.",
+        "options": [
+          {
+            "id": "A",
+            "text": "No service station on motorway."
+          },
+          {
+            "id": "B",
+            "text": "Travel express: New business hours 9 a.m. – 6 p.m."
+          },
+          {
+            "id": "C",
+            "text": "Left luggage: Open 24 hours"
+          },
+          {
+            "id": "D",
+            "text": "PLEASE USE OTHER DOOR"
+          },
+          {
+            "id": "E",
+            "text": "Camp-site Open all year"
+          },
+          {
+            "id": "F",
+            "text": "JOB AGENCY: We've got the right job for you!"
+          },
+          {
+            "id": "G",
+            "text": "Joe's Snack bar: Lowest Prices in Town!"
+          },
+          {
+            "id": "H",
+            "text": "DANGER! ICE ON ROAD"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "\"PLEASE USE OTHER DOOR\" (Vui lòng đi cửa khác) -> không được đi vào lối này.",
+        "source_page": 1,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-04",
+    "part": 1,
+    "title": "Notice 04 – Giải trí, Ăn uống & Thời tiết",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "places",
+    "source_page": 1,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "Late-night films every Friday"
+      },
+      {
+        "id": "B",
+        "text": "Entrance – Children's zoo\nPlease shut the gate behind you."
+      },
+      {
+        "id": "C",
+        "text": "College café\nFree drink with every meal"
+      },
+      {
+        "id": "D",
+        "text": "Pizza house\nNo cheques or credit cards please."
+      },
+      {
+        "id": "E",
+        "text": "Cinema 2: The Living Dead – not for anyone under 15."
+      },
+      {
+        "id": "F",
+        "text": "Travel problems (snow)\nTonight's concert will start at 8.30 not 8.00"
+      },
+      {
+        "id": "G",
+        "text": "Under 16s golf competition\nFirst prize $30!"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-04-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "1",
+        "prompt": "You must not leave this open.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Late-night films every Friday"
+          },
+          {
+            "id": "B",
+            "text": "Entrance – Children's zoo\nPlease shut the gate behind you."
+          },
+          {
+            "id": "C",
+            "text": "College café\nFree drink with every meal"
+          },
+          {
+            "id": "D",
+            "text": "Pizza house\nNo cheques or credit cards please."
+          },
+          {
+            "id": "E",
+            "text": "Cinema 2: The Living Dead – not for anyone under 15."
+          },
+          {
+            "id": "F",
+            "text": "Travel problems (snow)\nTonight's concert will start at 8.30 not 8.00"
+          },
+          {
+            "id": "G",
+            "text": "Under 16s golf competition\nFirst prize $30!"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Please shut the gate behind you\" (Vui lòng đóng cổng sau khi qua) -> không được để mở.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-04-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "2",
+        "prompt": "You must pay for your meal in cash.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Late-night films every Friday"
+          },
+          {
+            "id": "B",
+            "text": "Entrance – Children's zoo\nPlease shut the gate behind you."
+          },
+          {
+            "id": "C",
+            "text": "College café\nFree drink with every meal"
+          },
+          {
+            "id": "D",
+            "text": "Pizza house\nNo cheques or credit cards please."
+          },
+          {
+            "id": "E",
+            "text": "Cinema 2: The Living Dead – not for anyone under 15."
+          },
+          {
+            "id": "F",
+            "text": "Travel problems (snow)\nTonight's concert will start at 8.30 not 8.00"
+          },
+          {
+            "id": "G",
+            "text": "Under 16s golf competition\nFirst prize $30!"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Quán Pizza không nhận séc hay thẻ tín dụng (\"No cheques or credit cards\") -> phải trả tiền mặt.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-04-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "3",
+        "prompt": "Children cannot watch this film.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Late-night films every Friday"
+          },
+          {
+            "id": "B",
+            "text": "Entrance – Children's zoo\nPlease shut the gate behind you."
+          },
+          {
+            "id": "C",
+            "text": "College café\nFree drink with every meal"
+          },
+          {
+            "id": "D",
+            "text": "Pizza house\nNo cheques or credit cards please."
+          },
+          {
+            "id": "E",
+            "text": "Cinema 2: The Living Dead – not for anyone under 15."
+          },
+          {
+            "id": "F",
+            "text": "Travel problems (snow)\nTonight's concert will start at 8.30 not 8.00"
+          },
+          {
+            "id": "G",
+            "text": "Under 16s golf competition\nFirst prize $30!"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Phim kinh dị không dành cho người dưới 15 tuổi (\"not for anyone under 15\").",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-04-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "4",
+        "prompt": "Some people may arrive late this evening because of the bad weather.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Late-night films every Friday"
+          },
+          {
+            "id": "B",
+            "text": "Entrance – Children's zoo\nPlease shut the gate behind you."
+          },
+          {
+            "id": "C",
+            "text": "College café\nFree drink with every meal"
+          },
+          {
+            "id": "D",
+            "text": "Pizza house\nNo cheques or credit cards please."
+          },
+          {
+            "id": "E",
+            "text": "Cinema 2: The Living Dead – not for anyone under 15."
+          },
+          {
+            "id": "F",
+            "text": "Travel problems (snow)\nTonight's concert will start at 8.30 not 8.00"
+          },
+          {
+            "id": "G",
+            "text": "Under 16s golf competition\nFirst prize $30!"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Tuyết rơi gây khó khăn đi lại nên buổi hòa nhạc lùi giờ bắt đầu sang 8:30.",
+        "source_page": 1,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-04-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "5",
+        "prompt": "If you are 15 or younger, you may win some money.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Late-night films every Friday"
+          },
+          {
+            "id": "B",
+            "text": "Entrance – Children's zoo\nPlease shut the gate behind you."
+          },
+          {
+            "id": "C",
+            "text": "College café\nFree drink with every meal"
+          },
+          {
+            "id": "D",
+            "text": "Pizza house\nNo cheques or credit cards please."
+          },
+          {
+            "id": "E",
+            "text": "Cinema 2: The Living Dead – not for anyone under 15."
+          },
+          {
+            "id": "F",
+            "text": "Travel problems (snow)\nTonight's concert will start at 8.30 not 8.00"
+          },
+          {
+            "id": "G",
+            "text": "Under 16s golf competition\nFirst prize $30!"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Giải đấu golf cho người dưới 16 tuổi có giải nhất $30.",
+        "source_page": 1,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-05",
+    "part": 1,
+    "title": "Notice 05 – Taxi, Hồ bơi & Giá vé",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "travel",
+    "source_page": 2,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "TOMATO JUICE: 10% extra – FREE"
+      },
+      {
+        "id": "B",
+        "text": "NO RIGHT TURN"
+      },
+      {
+        "id": "C",
+        "text": "Admission: $6.00. School children, Students and Over 65s: $3.00"
+      },
+      {
+        "id": "D",
+        "text": "Pat's Pizza Place: Open 12 noon till late, seven days a week."
+      },
+      {
+        "id": "E",
+        "text": "Beach Umbrellas for Hire."
+      },
+      {
+        "id": "F",
+        "text": "YELLOWBIRD TAXIS: 24-hour service"
+      },
+      {
+        "id": "G",
+        "text": "7.30 p.m. – 9.30 p.m.: Adult Swimming Only"
+      },
+      {
+        "id": "H",
+        "text": "NO SMOKING SECTION"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-05-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "1",
+        "prompt": "You can get a car at any time.",
+        "options": [
+          {
+            "id": "A",
+            "text": "TOMATO JUICE: 10% extra – FREE"
+          },
+          {
+            "id": "B",
+            "text": "NO RIGHT TURN"
+          },
+          {
+            "id": "C",
+            "text": "Admission: $6.00. School children, Students and Over 65s: $3.00"
+          },
+          {
+            "id": "D",
+            "text": "Pat's Pizza Place: Open 12 noon till late, seven days a week."
+          },
+          {
+            "id": "E",
+            "text": "Beach Umbrellas for Hire."
+          },
+          {
+            "id": "F",
+            "text": "YELLOWBIRD TAXIS: 24-hour service"
+          },
+          {
+            "id": "G",
+            "text": "7.30 p.m. – 9.30 p.m.: Adult Swimming Only"
+          },
+          {
+            "id": "H",
+            "text": "NO SMOKING SECTION"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Hãng taxi Yellowbird phục vụ 24/24 (\"24-hour service\").",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-05-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "2",
+        "prompt": "You pay the same price but you get more.",
+        "options": [
+          {
+            "id": "A",
+            "text": "TOMATO JUICE: 10% extra – FREE"
+          },
+          {
+            "id": "B",
+            "text": "NO RIGHT TURN"
+          },
+          {
+            "id": "C",
+            "text": "Admission: $6.00. School children, Students and Over 65s: $3.00"
+          },
+          {
+            "id": "D",
+            "text": "Pat's Pizza Place: Open 12 noon till late, seven days a week."
+          },
+          {
+            "id": "E",
+            "text": "Beach Umbrellas for Hire."
+          },
+          {
+            "id": "F",
+            "text": "YELLOWBIRD TAXIS: 24-hour service"
+          },
+          {
+            "id": "G",
+            "text": "7.30 p.m. – 9.30 p.m.: Adult Swimming Only"
+          },
+          {
+            "id": "H",
+            "text": "NO SMOKING SECTION"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Nước ép cà chua tặng thêm 10% dung tích miễn phí (\"10% extra – FREE\").",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-05-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "3",
+        "prompt": "In the evening, children may not come in.",
+        "options": [
+          {
+            "id": "A",
+            "text": "TOMATO JUICE: 10% extra – FREE"
+          },
+          {
+            "id": "B",
+            "text": "NO RIGHT TURN"
+          },
+          {
+            "id": "C",
+            "text": "Admission: $6.00. School children, Students and Over 65s: $3.00"
+          },
+          {
+            "id": "D",
+            "text": "Pat's Pizza Place: Open 12 noon till late, seven days a week."
+          },
+          {
+            "id": "E",
+            "text": "Beach Umbrellas for Hire."
+          },
+          {
+            "id": "F",
+            "text": "YELLOWBIRD TAXIS: 24-hour service"
+          },
+          {
+            "id": "G",
+            "text": "7.30 p.m. – 9.30 p.m.: Adult Swimming Only"
+          },
+          {
+            "id": "H",
+            "text": "NO SMOKING SECTION"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Khung giờ tối 7:30–9:30 chỉ dành riêng cho người lớn bơi (\"Adult Swimming Only\").",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-05-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "4",
+        "prompt": "There are two prices for tickets.",
+        "options": [
+          {
+            "id": "A",
+            "text": "TOMATO JUICE: 10% extra – FREE"
+          },
+          {
+            "id": "B",
+            "text": "NO RIGHT TURN"
+          },
+          {
+            "id": "C",
+            "text": "Admission: $6.00. School children, Students and Over 65s: $3.00"
+          },
+          {
+            "id": "D",
+            "text": "Pat's Pizza Place: Open 12 noon till late, seven days a week."
+          },
+          {
+            "id": "E",
+            "text": "Beach Umbrellas for Hire."
+          },
+          {
+            "id": "F",
+            "text": "YELLOWBIRD TAXIS: 24-hour service"
+          },
+          {
+            "id": "G",
+            "text": "7.30 p.m. – 9.30 p.m.: Adult Swimming Only"
+          },
+          {
+            "id": "H",
+            "text": "NO SMOKING SECTION"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Có 2 mức vé vào cửa: $6.00 và $3.00 (cho học sinh, sinh viên, người trên 65 tuổi).",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-05-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "5",
+        "prompt": "You can buy food here on Sunday.",
+        "options": [
+          {
+            "id": "A",
+            "text": "TOMATO JUICE: 10% extra – FREE"
+          },
+          {
+            "id": "B",
+            "text": "NO RIGHT TURN"
+          },
+          {
+            "id": "C",
+            "text": "Admission: $6.00. School children, Students and Over 65s: $3.00"
+          },
+          {
+            "id": "D",
+            "text": "Pat's Pizza Place: Open 12 noon till late, seven days a week."
+          },
+          {
+            "id": "E",
+            "text": "Beach Umbrellas for Hire."
+          },
+          {
+            "id": "F",
+            "text": "YELLOWBIRD TAXIS: 24-hour service"
+          },
+          {
+            "id": "G",
+            "text": "7.30 p.m. – 9.30 p.m.: Adult Swimming Only"
+          },
+          {
+            "id": "H",
+            "text": "NO SMOKING SECTION"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Quán Pizza của Pat mở cửa cả 7 ngày trong tuần (\"seven days a week\"), kể cả Chủ nhật.",
+        "source_page": 2,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-06",
+    "part": 1,
+    "title": "Notice 06 – Sở thú, Khu vui chơi & Cửa hàng",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "weather",
+    "source_page": 2,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "Zoo shop: Great prices on all animal books."
+      },
+      {
+        "id": "B",
+        "text": "Meet the penguins! 2 pm / 6 pm\nOnly 6 tickets available for each time"
+      },
+      {
+        "id": "C",
+        "text": "Spend a day with elephants or giraffes. $87. Adults only"
+      },
+      {
+        "id": "D",
+        "text": "Monkey house closed until next June"
+      },
+      {
+        "id": "E",
+        "text": "Fish from South America\nChildren please do not hit the glass."
+      },
+      {
+        "id": "F",
+        "text": "PLAYGROUND\nFor children aged 3–11 only $2.50 per child"
+      },
+      {
+        "id": "G",
+        "text": "VISIT CRYSTAL'S\nOur watches are cheapest in town"
+      },
+      {
+        "id": "H",
+        "text": "COLLEGE GYM\nJoin now for 12 months and only pay for 10."
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-06-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "1",
+        "prompt": "This place isn't for adults or teenagers.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Zoo shop: Great prices on all animal books."
+          },
+          {
+            "id": "B",
+            "text": "Meet the penguins! 2 pm / 6 pm\nOnly 6 tickets available for each time"
+          },
+          {
+            "id": "C",
+            "text": "Spend a day with elephants or giraffes. $87. Adults only"
+          },
+          {
+            "id": "D",
+            "text": "Monkey house closed until next June"
+          },
+          {
+            "id": "E",
+            "text": "Fish from South America\nChildren please do not hit the glass."
+          },
+          {
+            "id": "F",
+            "text": "PLAYGROUND\nFor children aged 3–11 only $2.50 per child"
+          },
+          {
+            "id": "G",
+            "text": "VISIT CRYSTAL'S\nOur watches are cheapest in town"
+          },
+          {
+            "id": "H",
+            "text": "COLLEGE GYM\nJoin now for 12 months and only pay for 10."
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Sân chơi chỉ dành cho trẻ em từ 3–11 tuổi (\"For children aged 3–11 only\").",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-06-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "2",
+        "prompt": "It is not possible to see these animals today.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Zoo shop: Great prices on all animal books."
+          },
+          {
+            "id": "B",
+            "text": "Meet the penguins! 2 pm / 6 pm\nOnly 6 tickets available for each time"
+          },
+          {
+            "id": "C",
+            "text": "Spend a day with elephants or giraffes. $87. Adults only"
+          },
+          {
+            "id": "D",
+            "text": "Monkey house closed until next June"
+          },
+          {
+            "id": "E",
+            "text": "Fish from South America\nChildren please do not hit the glass."
+          },
+          {
+            "id": "F",
+            "text": "PLAYGROUND\nFor children aged 3–11 only $2.50 per child"
+          },
+          {
+            "id": "G",
+            "text": "VISIT CRYSTAL'S\nOur watches are cheapest in town"
+          },
+          {
+            "id": "H",
+            "text": "COLLEGE GYM\nJoin now for 12 months and only pay for 10."
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Khu nhà khỉ đóng cửa đến tận tháng Sáu năm sau (\"closed until next June\").",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-06-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "3",
+        "prompt": "For this price, you can get close to some animals.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Zoo shop: Great prices on all animal books."
+          },
+          {
+            "id": "B",
+            "text": "Meet the penguins! 2 pm / 6 pm\nOnly 6 tickets available for each time"
+          },
+          {
+            "id": "C",
+            "text": "Spend a day with elephants or giraffes. $87. Adults only"
+          },
+          {
+            "id": "D",
+            "text": "Monkey house closed until next June"
+          },
+          {
+            "id": "E",
+            "text": "Fish from South America\nChildren please do not hit the glass."
+          },
+          {
+            "id": "F",
+            "text": "PLAYGROUND\nFor children aged 3–11 only $2.50 per child"
+          },
+          {
+            "id": "G",
+            "text": "VISIT CRYSTAL'S\nOur watches are cheapest in town"
+          },
+          {
+            "id": "H",
+            "text": "COLLEGE GYM\nJoin now for 12 months and only pay for 10."
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Với giá $87, du khách được trải nghiệm một ngày tiếp xúc với voi hoặc hươu cao cổ.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-06-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "4",
+        "prompt": "This shop has lower prices than the other shops near to it.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Zoo shop: Great prices on all animal books."
+          },
+          {
+            "id": "B",
+            "text": "Meet the penguins! 2 pm / 6 pm\nOnly 6 tickets available for each time"
+          },
+          {
+            "id": "C",
+            "text": "Spend a day with elephants or giraffes. $87. Adults only"
+          },
+          {
+            "id": "D",
+            "text": "Monkey house closed until next June"
+          },
+          {
+            "id": "E",
+            "text": "Fish from South America\nChildren please do not hit the glass."
+          },
+          {
+            "id": "F",
+            "text": "PLAYGROUND\nFor children aged 3–11 only $2.50 per child"
+          },
+          {
+            "id": "G",
+            "text": "VISIT CRYSTAL'S\nOur watches are cheapest in town"
+          },
+          {
+            "id": "H",
+            "text": "COLLEGE GYM\nJoin now for 12 months and only pay for 10."
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Tiệm đồng hồ Crystal có giá rẻ nhất thị trấn (\"cheapest in town\").",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-06-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "weather",
+        "numberLabel": "5",
+        "prompt": "This activity is for a small group of people.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Zoo shop: Great prices on all animal books."
+          },
+          {
+            "id": "B",
+            "text": "Meet the penguins! 2 pm / 6 pm\nOnly 6 tickets available for each time"
+          },
+          {
+            "id": "C",
+            "text": "Spend a day with elephants or giraffes. $87. Adults only"
+          },
+          {
+            "id": "D",
+            "text": "Monkey house closed until next June"
+          },
+          {
+            "id": "E",
+            "text": "Fish from South America\nChildren please do not hit the glass."
+          },
+          {
+            "id": "F",
+            "text": "PLAYGROUND\nFor children aged 3–11 only $2.50 per child"
+          },
+          {
+            "id": "G",
+            "text": "VISIT CRYSTAL'S\nOur watches are cheapest in town"
+          },
+          {
+            "id": "H",
+            "text": "COLLEGE GYM\nJoin now for 12 months and only pay for 10."
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Chương trình gặp chim cánh cụt chỉ bán đúng 6 vé mỗi khung giờ (\"Only 6 tickets available\").",
+        "source_page": 2,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-07",
+    "part": 1,
+    "title": "Notice 07 – Tòa nhà, Lớp học & Hành lý",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "places",
+    "source_page": 2,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "CHILDREN CROSSING"
+      },
+      {
+        "id": "B",
+        "text": "PLEASE PAY HERE"
+      },
+      {
+        "id": "C",
+        "text": "Boil for 1½ hours"
+      },
+      {
+        "id": "D",
+        "text": "We do not accept Cheques or Credit Cards"
+      },
+      {
+        "id": "E",
+        "text": "Sorry. No Lesson Today"
+      },
+      {
+        "id": "F",
+        "text": "OPEN WEEKDAYS"
+      },
+      {
+        "id": "G",
+        "text": "Hand luggage Only"
+      },
+      {
+        "id": "H",
+        "text": "LIFT: Out of Order"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-07-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "1",
+        "prompt": "You must use the stairs.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CHILDREN CROSSING"
+          },
+          {
+            "id": "B",
+            "text": "PLEASE PAY HERE"
+          },
+          {
+            "id": "C",
+            "text": "Boil for 1½ hours"
+          },
+          {
+            "id": "D",
+            "text": "We do not accept Cheques or Credit Cards"
+          },
+          {
+            "id": "E",
+            "text": "Sorry. No Lesson Today"
+          },
+          {
+            "id": "F",
+            "text": "OPEN WEEKDAYS"
+          },
+          {
+            "id": "G",
+            "text": "Hand luggage Only"
+          },
+          {
+            "id": "H",
+            "text": "LIFT: Out of Order"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Thang máy bị hỏng (\"LIFT: Out of Order\") -> bắt buộc đi cầu thang bộ.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-07-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "2",
+        "prompt": "You can't go to class.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CHILDREN CROSSING"
+          },
+          {
+            "id": "B",
+            "text": "PLEASE PAY HERE"
+          },
+          {
+            "id": "C",
+            "text": "Boil for 1½ hours"
+          },
+          {
+            "id": "D",
+            "text": "We do not accept Cheques or Credit Cards"
+          },
+          {
+            "id": "E",
+            "text": "Sorry. No Lesson Today"
+          },
+          {
+            "id": "F",
+            "text": "OPEN WEEKDAYS"
+          },
+          {
+            "id": "G",
+            "text": "Hand luggage Only"
+          },
+          {
+            "id": "H",
+            "text": "LIFT: Out of Order"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "\"Sorry. No Lesson Today\" (Xin lỗi, hôm nay nghỉ học).",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-07-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "3",
+        "prompt": "You should drive carefully.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CHILDREN CROSSING"
+          },
+          {
+            "id": "B",
+            "text": "PLEASE PAY HERE"
+          },
+          {
+            "id": "C",
+            "text": "Boil for 1½ hours"
+          },
+          {
+            "id": "D",
+            "text": "We do not accept Cheques or Credit Cards"
+          },
+          {
+            "id": "E",
+            "text": "Sorry. No Lesson Today"
+          },
+          {
+            "id": "F",
+            "text": "OPEN WEEKDAYS"
+          },
+          {
+            "id": "G",
+            "text": "Hand luggage Only"
+          },
+          {
+            "id": "H",
+            "text": "LIFT: Out of Order"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"CHILDREN CROSSING\" (Có trẻ em băng qua đường) -> tài xế cần lái cẩn thận.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-07-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "4",
+        "prompt": "You mustn't take your suitcase.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CHILDREN CROSSING"
+          },
+          {
+            "id": "B",
+            "text": "PLEASE PAY HERE"
+          },
+          {
+            "id": "C",
+            "text": "Boil for 1½ hours"
+          },
+          {
+            "id": "D",
+            "text": "We do not accept Cheques or Credit Cards"
+          },
+          {
+            "id": "E",
+            "text": "Sorry. No Lesson Today"
+          },
+          {
+            "id": "F",
+            "text": "OPEN WEEKDAYS"
+          },
+          {
+            "id": "G",
+            "text": "Hand luggage Only"
+          },
+          {
+            "id": "H",
+            "text": "LIFT: Out of Order"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "\"Hand luggage Only\" (Chỉ cho phép hành lý xách tay nhỏ gọn, không mang va-li lớn).",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-07-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "5",
+        "prompt": "You must pay in cash.",
+        "options": [
+          {
+            "id": "A",
+            "text": "CHILDREN CROSSING"
+          },
+          {
+            "id": "B",
+            "text": "PLEASE PAY HERE"
+          },
+          {
+            "id": "C",
+            "text": "Boil for 1½ hours"
+          },
+          {
+            "id": "D",
+            "text": "We do not accept Cheques or Credit Cards"
+          },
+          {
+            "id": "E",
+            "text": "Sorry. No Lesson Today"
+          },
+          {
+            "id": "F",
+            "text": "OPEN WEEKDAYS"
+          },
+          {
+            "id": "G",
+            "text": "Hand luggage Only"
+          },
+          {
+            "id": "H",
+            "text": "LIFT: Out of Order"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Không chấp nhận séc hay thẻ tín dụng -> phải trả bằng tiền mặt.",
+        "source_page": 2,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-08",
+    "part": 1,
+    "title": "Notice 08 – Chuyến bay, Tham quan & Căn hộ",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "travel",
+    "source_page": 2,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "VILLAGE CONCERT\nPay at door or book tickets now on 2255789"
+      },
+      {
+        "id": "B",
+        "text": "Helicopter flight over Dolphin Island leaves daily at 11:00"
+      },
+      {
+        "id": "C",
+        "text": "Park house\nThis lift for apartments on floors 1–5"
+      },
+      {
+        "id": "D",
+        "text": "One-bedroom apartment to rent from next month. Call 416357"
+      },
+      {
+        "id": "E",
+        "text": "FLIGHT TO CATCH?\nCall beach taxis first on 8474455"
+      },
+      {
+        "id": "F",
+        "text": "PHONE 559955\nTo book theatre tickets 2 pm and 8 pm shows"
+      },
+      {
+        "id": "G",
+        "text": "TRAVELER'S HOTEL\n10 km from airport – 44 rooms"
+      },
+      {
+        "id": "H",
+        "text": "Castle tours every 2 hours: Tues–Sun"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-08-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "1",
+        "prompt": "There are two ways to get tickets for this.",
+        "options": [
+          {
+            "id": "A",
+            "text": "VILLAGE CONCERT\nPay at door or book tickets now on 2255789"
+          },
+          {
+            "id": "B",
+            "text": "Helicopter flight over Dolphin Island leaves daily at 11:00"
+          },
+          {
+            "id": "C",
+            "text": "Park house\nThis lift for apartments on floors 1–5"
+          },
+          {
+            "id": "D",
+            "text": "One-bedroom apartment to rent from next month. Call 416357"
+          },
+          {
+            "id": "E",
+            "text": "FLIGHT TO CATCH?\nCall beach taxis first on 8474455"
+          },
+          {
+            "id": "F",
+            "text": "PHONE 559955\nTo book theatre tickets 2 pm and 8 pm shows"
+          },
+          {
+            "id": "G",
+            "text": "TRAVELER'S HOTEL\n10 km from airport – 44 rooms"
+          },
+          {
+            "id": "H",
+            "text": "Castle tours every 2 hours: Tues–Sun"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Có 2 cách mua vé hòa nhạc: trả tiền tại cửa (\"Pay at door\") hoặc đặt qua điện thoại.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-08-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "2",
+        "prompt": "Phone this company if you want to go to the airport.",
+        "options": [
+          {
+            "id": "A",
+            "text": "VILLAGE CONCERT\nPay at door or book tickets now on 2255789"
+          },
+          {
+            "id": "B",
+            "text": "Helicopter flight over Dolphin Island leaves daily at 11:00"
+          },
+          {
+            "id": "C",
+            "text": "Park house\nThis lift for apartments on floors 1–5"
+          },
+          {
+            "id": "D",
+            "text": "One-bedroom apartment to rent from next month. Call 416357"
+          },
+          {
+            "id": "E",
+            "text": "FLIGHT TO CATCH?\nCall beach taxis first on 8474455"
+          },
+          {
+            "id": "F",
+            "text": "PHONE 559955\nTo book theatre tickets 2 pm and 8 pm shows"
+          },
+          {
+            "id": "G",
+            "text": "TRAVELER'S HOTEL\n10 km from airport – 44 rooms"
+          },
+          {
+            "id": "H",
+            "text": "Castle tours every 2 hours: Tues–Sun"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "\"FLIGHT TO CATCH?\" (Cần ra sân bay kịp chuyến bay?) -> gọi hãng Beach Taxis.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-08-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "3",
+        "prompt": "If you'd like to see this place from the air, go in the morning.",
+        "options": [
+          {
+            "id": "A",
+            "text": "VILLAGE CONCERT\nPay at door or book tickets now on 2255789"
+          },
+          {
+            "id": "B",
+            "text": "Helicopter flight over Dolphin Island leaves daily at 11:00"
+          },
+          {
+            "id": "C",
+            "text": "Park house\nThis lift for apartments on floors 1–5"
+          },
+          {
+            "id": "D",
+            "text": "One-bedroom apartment to rent from next month. Call 416357"
+          },
+          {
+            "id": "E",
+            "text": "FLIGHT TO CATCH?\nCall beach taxis first on 8474455"
+          },
+          {
+            "id": "F",
+            "text": "PHONE 559955\nTo book theatre tickets 2 pm and 8 pm shows"
+          },
+          {
+            "id": "G",
+            "text": "TRAVELER'S HOTEL\n10 km from airport – 44 rooms"
+          },
+          {
+            "id": "H",
+            "text": "Castle tours every 2 hours: Tues–Sun"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Chuyến trực thăng ngắm đảo Cá Heo từ trên cao khởi hành lúc 11:00 sáng hằng ngày.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-08-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "4",
+        "prompt": "It's possible to see this place at different times of the day.",
+        "options": [
+          {
+            "id": "A",
+            "text": "VILLAGE CONCERT\nPay at door or book tickets now on 2255789"
+          },
+          {
+            "id": "B",
+            "text": "Helicopter flight over Dolphin Island leaves daily at 11:00"
+          },
+          {
+            "id": "C",
+            "text": "Park house\nThis lift for apartments on floors 1–5"
+          },
+          {
+            "id": "D",
+            "text": "One-bedroom apartment to rent from next month. Call 416357"
+          },
+          {
+            "id": "E",
+            "text": "FLIGHT TO CATCH?\nCall beach taxis first on 8474455"
+          },
+          {
+            "id": "F",
+            "text": "PHONE 559955\nTo book theatre tickets 2 pm and 8 pm shows"
+          },
+          {
+            "id": "G",
+            "text": "TRAVELER'S HOTEL\n10 km from airport – 44 rooms"
+          },
+          {
+            "id": "H",
+            "text": "Castle tours every 2 hours: Tues–Sun"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Tham quan lâu đài (\"see this place\") có chuyến mỗi 2 tiếng trong ngày từ thứ Ba đến Chủ nhật.",
+        "source_page": 2,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-08-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "travel",
+        "numberLabel": "5",
+        "prompt": "Use this if you are going up to one of these apartments.",
+        "options": [
+          {
+            "id": "A",
+            "text": "VILLAGE CONCERT\nPay at door or book tickets now on 2255789"
+          },
+          {
+            "id": "B",
+            "text": "Helicopter flight over Dolphin Island leaves daily at 11:00"
+          },
+          {
+            "id": "C",
+            "text": "Park house\nThis lift for apartments on floors 1–5"
+          },
+          {
+            "id": "D",
+            "text": "One-bedroom apartment to rent from next month. Call 416357"
+          },
+          {
+            "id": "E",
+            "text": "FLIGHT TO CATCH?\nCall beach taxis first on 8474455"
+          },
+          {
+            "id": "F",
+            "text": "PHONE 559955\nTo book theatre tickets 2 pm and 8 pm shows"
+          },
+          {
+            "id": "G",
+            "text": "TRAVELER'S HOTEL\n10 km from airport – 44 rooms"
+          },
+          {
+            "id": "H",
+            "text": "Castle tours every 2 hours: Tues–Sun"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Thang máy này phục vụ các căn hộ từ tầng 1 đến tầng 5.",
+        "source_page": 2,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-09",
+    "part": 1,
+    "title": "Notice 09 – Mua sắm & Cảnh báo an toàn",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "shopping",
+    "source_page": 3,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "SUMMER SALE: Low prices in all departments"
+      },
+      {
+        "id": "B",
+        "text": "FIRE DOOR – KEEP CLOSED"
+      },
+      {
+        "id": "C",
+        "text": "LIFT NOT WORKING"
+      },
+      {
+        "id": "D",
+        "text": "TOY SHOP NOW OPEN"
+      },
+      {
+        "id": "E",
+        "text": "BUY NOW Pay Next Year!"
+      },
+      {
+        "id": "F",
+        "text": "Keep this nightdress away from fire!"
+      },
+      {
+        "id": "G",
+        "text": "We do not take cheques or credit cards."
+      },
+      {
+        "id": "H",
+        "text": "Under 12 HALF PRICE"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-09-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "1",
+        "prompt": "Children pay less than adults here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SUMMER SALE: Low prices in all departments"
+          },
+          {
+            "id": "B",
+            "text": "FIRE DOOR – KEEP CLOSED"
+          },
+          {
+            "id": "C",
+            "text": "LIFT NOT WORKING"
+          },
+          {
+            "id": "D",
+            "text": "TOY SHOP NOW OPEN"
+          },
+          {
+            "id": "E",
+            "text": "BUY NOW Pay Next Year!"
+          },
+          {
+            "id": "F",
+            "text": "Keep this nightdress away from fire!"
+          },
+          {
+            "id": "G",
+            "text": "We do not take cheques or credit cards."
+          },
+          {
+            "id": "H",
+            "text": "Under 12 HALF PRICE"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Trẻ dưới 12 tuổi chỉ trả nửa giá (\"Under 12 HALF PRICE\").",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-09-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "2",
+        "prompt": "Be careful because this will burn.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SUMMER SALE: Low prices in all departments"
+          },
+          {
+            "id": "B",
+            "text": "FIRE DOOR – KEEP CLOSED"
+          },
+          {
+            "id": "C",
+            "text": "LIFT NOT WORKING"
+          },
+          {
+            "id": "D",
+            "text": "TOY SHOP NOW OPEN"
+          },
+          {
+            "id": "E",
+            "text": "BUY NOW Pay Next Year!"
+          },
+          {
+            "id": "F",
+            "text": "Keep this nightdress away from fire!"
+          },
+          {
+            "id": "G",
+            "text": "We do not take cheques or credit cards."
+          },
+          {
+            "id": "H",
+            "text": "Under 12 HALF PRICE"
+          }
+        ],
+        "answer": "F",
+        "explanation_vi": "Nhãn cảnh báo trên váy ngủ: tránh xa nguồn lửa (\"away from fire!\") vì dễ cháy.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-09-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "3",
+        "prompt": "We don't want any money yet.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SUMMER SALE: Low prices in all departments"
+          },
+          {
+            "id": "B",
+            "text": "FIRE DOOR – KEEP CLOSED"
+          },
+          {
+            "id": "C",
+            "text": "LIFT NOT WORKING"
+          },
+          {
+            "id": "D",
+            "text": "TOY SHOP NOW OPEN"
+          },
+          {
+            "id": "E",
+            "text": "BUY NOW Pay Next Year!"
+          },
+          {
+            "id": "F",
+            "text": "Keep this nightdress away from fire!"
+          },
+          {
+            "id": "G",
+            "text": "We do not take cheques or credit cards."
+          },
+          {
+            "id": "H",
+            "text": "Under 12 HALF PRICE"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "\"BUY NOW Pay Next Year!\" (Mua ngay hôm nay, sang năm mới phải trả tiền).",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-09-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "4",
+        "prompt": "Things are cheaper here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SUMMER SALE: Low prices in all departments"
+          },
+          {
+            "id": "B",
+            "text": "FIRE DOOR – KEEP CLOSED"
+          },
+          {
+            "id": "C",
+            "text": "LIFT NOT WORKING"
+          },
+          {
+            "id": "D",
+            "text": "TOY SHOP NOW OPEN"
+          },
+          {
+            "id": "E",
+            "text": "BUY NOW Pay Next Year!"
+          },
+          {
+            "id": "F",
+            "text": "Keep this nightdress away from fire!"
+          },
+          {
+            "id": "G",
+            "text": "We do not take cheques or credit cards."
+          },
+          {
+            "id": "H",
+            "text": "Under 12 HALF PRICE"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Đợt giảm giá mùa hè: giá thấp ở tất cả các quầy hàng.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-09-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "shopping",
+        "numberLabel": "5",
+        "prompt": "You must pay with cash.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SUMMER SALE: Low prices in all departments"
+          },
+          {
+            "id": "B",
+            "text": "FIRE DOOR – KEEP CLOSED"
+          },
+          {
+            "id": "C",
+            "text": "LIFT NOT WORKING"
+          },
+          {
+            "id": "D",
+            "text": "TOY SHOP NOW OPEN"
+          },
+          {
+            "id": "E",
+            "text": "BUY NOW Pay Next Year!"
+          },
+          {
+            "id": "F",
+            "text": "Keep this nightdress away from fire!"
+          },
+          {
+            "id": "G",
+            "text": "We do not take cheques or credit cards."
+          },
+          {
+            "id": "H",
+            "text": "Under 12 HALF PRICE"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Không nhận séc hay thẻ tín dụng -> phải trả tiền mặt.",
+        "source_page": 3,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-10",
+    "part": 1,
+    "title": "Notice 10 – Lối đi bộ, Lễ hội & Tuyển dụng",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "places",
+    "source_page": 3,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "This week: Free drink with every meal."
+      },
+      {
+        "id": "B",
+        "text": "SUMMER MUSIC FESTIVAL\nCheck your ticket number for tonight's competition"
+      },
+      {
+        "id": "C",
+        "text": "For sale: Boy's bike, only two months old, half usual price"
+      },
+      {
+        "id": "D",
+        "text": "PUBLIC FOOTPATH: No horses, bicycles or motorbikes."
+      },
+      {
+        "id": "E",
+        "text": "RESTAURANT closed all weekend"
+      },
+      {
+        "id": "F",
+        "text": "Please leave this picnic area clean and tidy"
+      },
+      {
+        "id": "G",
+        "text": "Please put all luggage above your seat"
+      },
+      {
+        "id": "H",
+        "text": "Waiter or waitress WANTED to work evenings"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-10-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "1",
+        "prompt": "This place is only for walkers.",
+        "options": [
+          {
+            "id": "A",
+            "text": "This week: Free drink with every meal."
+          },
+          {
+            "id": "B",
+            "text": "SUMMER MUSIC FESTIVAL\nCheck your ticket number for tonight's competition"
+          },
+          {
+            "id": "C",
+            "text": "For sale: Boy's bike, only two months old, half usual price"
+          },
+          {
+            "id": "D",
+            "text": "PUBLIC FOOTPATH: No horses, bicycles or motorbikes."
+          },
+          {
+            "id": "E",
+            "text": "RESTAURANT closed all weekend"
+          },
+          {
+            "id": "F",
+            "text": "Please leave this picnic area clean and tidy"
+          },
+          {
+            "id": "G",
+            "text": "Please put all luggage above your seat"
+          },
+          {
+            "id": "H",
+            "text": "Waiter or waitress WANTED to work evenings"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Lối đi bộ công cộng cấm ngựa, xe đạp và xe máy -> chỉ dành cho người đi bộ.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-10-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "2",
+        "prompt": "Pay less than usual at this restaurant.",
+        "options": [
+          {
+            "id": "A",
+            "text": "This week: Free drink with every meal."
+          },
+          {
+            "id": "B",
+            "text": "SUMMER MUSIC FESTIVAL\nCheck your ticket number for tonight's competition"
+          },
+          {
+            "id": "C",
+            "text": "For sale: Boy's bike, only two months old, half usual price"
+          },
+          {
+            "id": "D",
+            "text": "PUBLIC FOOTPATH: No horses, bicycles or motorbikes."
+          },
+          {
+            "id": "E",
+            "text": "RESTAURANT closed all weekend"
+          },
+          {
+            "id": "F",
+            "text": "Please leave this picnic area clean and tidy"
+          },
+          {
+            "id": "G",
+            "text": "Please put all luggage above your seat"
+          },
+          {
+            "id": "H",
+            "text": "Waiter or waitress WANTED to work evenings"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Tuần này được tặng đồ uống miễn phí kèm mỗi bữa ăn -> tiết kiệm tiền hơn thường ngày.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-10-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "3",
+        "prompt": "You can get a job here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "This week: Free drink with every meal."
+          },
+          {
+            "id": "B",
+            "text": "SUMMER MUSIC FESTIVAL\nCheck your ticket number for tonight's competition"
+          },
+          {
+            "id": "C",
+            "text": "For sale: Boy's bike, only two months old, half usual price"
+          },
+          {
+            "id": "D",
+            "text": "PUBLIC FOOTPATH: No horses, bicycles or motorbikes."
+          },
+          {
+            "id": "E",
+            "text": "RESTAURANT closed all weekend"
+          },
+          {
+            "id": "F",
+            "text": "Please leave this picnic area clean and tidy"
+          },
+          {
+            "id": "G",
+            "text": "Please put all luggage above your seat"
+          },
+          {
+            "id": "H",
+            "text": "Waiter or waitress WANTED to work evenings"
+          }
+        ],
+        "answer": "H",
+        "explanation_vi": "Tuyển nhân viên phục vụ nam/nữ làm ca tối (\"WANTED to work evenings\").",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-10-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "4",
+        "prompt": "You could win a prize at this concert.",
+        "options": [
+          {
+            "id": "A",
+            "text": "This week: Free drink with every meal."
+          },
+          {
+            "id": "B",
+            "text": "SUMMER MUSIC FESTIVAL\nCheck your ticket number for tonight's competition"
+          },
+          {
+            "id": "C",
+            "text": "For sale: Boy's bike, only two months old, half usual price"
+          },
+          {
+            "id": "D",
+            "text": "PUBLIC FOOTPATH: No horses, bicycles or motorbikes."
+          },
+          {
+            "id": "E",
+            "text": "RESTAURANT closed all weekend"
+          },
+          {
+            "id": "F",
+            "text": "Please leave this picnic area clean and tidy"
+          },
+          {
+            "id": "G",
+            "text": "Please put all luggage above your seat"
+          },
+          {
+            "id": "H",
+            "text": "Waiter or waitress WANTED to work evenings"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Kiểm tra số vé tại lễ hội âm nhạc để tham gia rút thăm trúng thưởng tối nay.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-10-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "5",
+        "prompt": "Do not leave any suitcases on the floor.",
+        "options": [
+          {
+            "id": "A",
+            "text": "This week: Free drink with every meal."
+          },
+          {
+            "id": "B",
+            "text": "SUMMER MUSIC FESTIVAL\nCheck your ticket number for tonight's competition"
+          },
+          {
+            "id": "C",
+            "text": "For sale: Boy's bike, only two months old, half usual price"
+          },
+          {
+            "id": "D",
+            "text": "PUBLIC FOOTPATH: No horses, bicycles or motorbikes."
+          },
+          {
+            "id": "E",
+            "text": "RESTAURANT closed all weekend"
+          },
+          {
+            "id": "F",
+            "text": "Please leave this picnic area clean and tidy"
+          },
+          {
+            "id": "G",
+            "text": "Please put all luggage above your seat"
+          },
+          {
+            "id": "H",
+            "text": "Waiter or waitress WANTED to work evenings"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Vui lòng cất toàn bộ hành lý lên giá phía trên ghế ngồi (\"above your seat\").",
+        "source_page": 3,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-11",
+    "part": 1,
+    "title": "Notice 11 – Đỗ xe, Điện thoại & Vé tham quan",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "places",
+    "source_page": 3,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "SWIMMING POOL: Adults only 6–8 p.m."
+      },
+      {
+        "id": "B",
+        "text": "TELEPHONE: for customers' use only"
+      },
+      {
+        "id": "C",
+        "text": "DANGER! No Traffic Lights Ahead"
+      },
+      {
+        "id": "D",
+        "text": "Parking for Police Cars Only"
+      },
+      {
+        "id": "E",
+        "text": "Leeds Castle Free Admission for Children"
+      },
+      {
+        "id": "F",
+        "text": "Film matinee 2 p.m. $3.00"
+      },
+      {
+        "id": "G",
+        "text": "Bookshop – Closed afternoons"
+      },
+      {
+        "id": "H",
+        "text": "TELEPHONE ON SECOND FLOOR"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-11-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "1",
+        "prompt": "Not all drivers can stop here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SWIMMING POOL: Adults only 6–8 p.m."
+          },
+          {
+            "id": "B",
+            "text": "TELEPHONE: for customers' use only"
+          },
+          {
+            "id": "C",
+            "text": "DANGER! No Traffic Lights Ahead"
+          },
+          {
+            "id": "D",
+            "text": "Parking for Police Cars Only"
+          },
+          {
+            "id": "E",
+            "text": "Leeds Castle Free Admission for Children"
+          },
+          {
+            "id": "F",
+            "text": "Film matinee 2 p.m. $3.00"
+          },
+          {
+            "id": "G",
+            "text": "Bookshop – Closed afternoons"
+          },
+          {
+            "id": "H",
+            "text": "TELEPHONE ON SECOND FLOOR"
+          }
+        ],
+        "answer": "D",
+        "explanation_vi": "Bãi đỗ chỉ dành riêng cho xe cảnh sát (\"Parking for Police Cars Only\").",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-11-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "2",
+        "prompt": "Children cannot come here in the evening.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SWIMMING POOL: Adults only 6–8 p.m."
+          },
+          {
+            "id": "B",
+            "text": "TELEPHONE: for customers' use only"
+          },
+          {
+            "id": "C",
+            "text": "DANGER! No Traffic Lights Ahead"
+          },
+          {
+            "id": "D",
+            "text": "Parking for Police Cars Only"
+          },
+          {
+            "id": "E",
+            "text": "Leeds Castle Free Admission for Children"
+          },
+          {
+            "id": "F",
+            "text": "Film matinee 2 p.m. $3.00"
+          },
+          {
+            "id": "G",
+            "text": "Bookshop – Closed afternoons"
+          },
+          {
+            "id": "H",
+            "text": "TELEPHONE ON SECOND FLOOR"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Hồ bơi từ 6–8 giờ tối chỉ dành cho người lớn.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-11-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "3",
+        "prompt": "Drivers must be careful.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SWIMMING POOL: Adults only 6–8 p.m."
+          },
+          {
+            "id": "B",
+            "text": "TELEPHONE: for customers' use only"
+          },
+          {
+            "id": "C",
+            "text": "DANGER! No Traffic Lights Ahead"
+          },
+          {
+            "id": "D",
+            "text": "Parking for Police Cars Only"
+          },
+          {
+            "id": "E",
+            "text": "Leeds Castle Free Admission for Children"
+          },
+          {
+            "id": "F",
+            "text": "Film matinee 2 p.m. $3.00"
+          },
+          {
+            "id": "G",
+            "text": "Bookshop – Closed afternoons"
+          },
+          {
+            "id": "H",
+            "text": "TELEPHONE ON SECOND FLOOR"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Nguy hiểm! Phía trước không có đèn giao thông.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-11-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "4",
+        "prompt": "Not everyone can make a call from here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SWIMMING POOL: Adults only 6–8 p.m."
+          },
+          {
+            "id": "B",
+            "text": "TELEPHONE: for customers' use only"
+          },
+          {
+            "id": "C",
+            "text": "DANGER! No Traffic Lights Ahead"
+          },
+          {
+            "id": "D",
+            "text": "Parking for Police Cars Only"
+          },
+          {
+            "id": "E",
+            "text": "Leeds Castle Free Admission for Children"
+          },
+          {
+            "id": "F",
+            "text": "Film matinee 2 p.m. $3.00"
+          },
+          {
+            "id": "G",
+            "text": "Bookshop – Closed afternoons"
+          },
+          {
+            "id": "H",
+            "text": "TELEPHONE ON SECOND FLOOR"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Điện thoại chỉ dành riêng cho khách mua hàng sử dụng (\"for customers' use only\").",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-11-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "places",
+        "numberLabel": "5",
+        "prompt": "Only adults have to pay here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "SWIMMING POOL: Adults only 6–8 p.m."
+          },
+          {
+            "id": "B",
+            "text": "TELEPHONE: for customers' use only"
+          },
+          {
+            "id": "C",
+            "text": "DANGER! No Traffic Lights Ahead"
+          },
+          {
+            "id": "D",
+            "text": "Parking for Police Cars Only"
+          },
+          {
+            "id": "E",
+            "text": "Leeds Castle Free Admission for Children"
+          },
+          {
+            "id": "F",
+            "text": "Film matinee 2 p.m. $3.00"
+          },
+          {
+            "id": "G",
+            "text": "Bookshop – Closed afternoons"
+          },
+          {
+            "id": "H",
+            "text": "TELEPHONE ON SECOND FLOOR"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Lâu đài Leeds miễn phí vé vào cửa cho trẻ em -> chỉ người lớn phải mua vé.",
+        "source_page": 3,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-12",
+    "part": 1,
+    "title": "Notice 12 – Rạp chiếu phim, Quán ăn & Biểu diễn",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "food",
+    "source_page": 3,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "Café open all day, every day."
+      },
+      {
+        "id": "B",
+        "text": "Queue for cinema tickets."
+      },
+      {
+        "id": "C",
+        "text": "Buy one theatre ticket and get one free Mondays only."
+      },
+      {
+        "id": "D",
+        "text": "Children under 12 may only see this film with an adult."
+      },
+      {
+        "id": "E",
+        "text": "If you want to eat here, you must book a table."
+      },
+      {
+        "id": "F",
+        "text": "SNACK BAR: Food available from 3 pm weekends & 5 pm weekdays"
+      },
+      {
+        "id": "G",
+        "text": "Come and see the dolphins!\nShow daily 2 pm and 4 pm"
+      },
+      {
+        "id": "H",
+        "text": "This week only: 60% discount on all CD players"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-12-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "1",
+        "prompt": "You can go here to watch something every afternoon.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Café open all day, every day."
+          },
+          {
+            "id": "B",
+            "text": "Queue for cinema tickets."
+          },
+          {
+            "id": "C",
+            "text": "Buy one theatre ticket and get one free Mondays only."
+          },
+          {
+            "id": "D",
+            "text": "Children under 12 may only see this film with an adult."
+          },
+          {
+            "id": "E",
+            "text": "If you want to eat here, you must book a table."
+          },
+          {
+            "id": "F",
+            "text": "SNACK BAR: Food available from 3 pm weekends & 5 pm weekdays"
+          },
+          {
+            "id": "G",
+            "text": "Come and see the dolphins!\nShow daily 2 pm and 4 pm"
+          },
+          {
+            "id": "H",
+            "text": "This week only: 60% discount on all CD players"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "Buổi biểu diễn cá heo diễn ra hằng ngày vào 2 giờ và 4 giờ chiều.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-12-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "2",
+        "prompt": "It's a good idea to telephone first before you arrive.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Café open all day, every day."
+          },
+          {
+            "id": "B",
+            "text": "Queue for cinema tickets."
+          },
+          {
+            "id": "C",
+            "text": "Buy one theatre ticket and get one free Mondays only."
+          },
+          {
+            "id": "D",
+            "text": "Children under 12 may only see this film with an adult."
+          },
+          {
+            "id": "E",
+            "text": "If you want to eat here, you must book a table."
+          },
+          {
+            "id": "F",
+            "text": "SNACK BAR: Food available from 3 pm weekends & 5 pm weekdays"
+          },
+          {
+            "id": "G",
+            "text": "Come and see the dolphins!\nShow daily 2 pm and 4 pm"
+          },
+          {
+            "id": "H",
+            "text": "This week only: 60% discount on all CD players"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Muốn ăn tại nhà hàng này bắt buộc phải đặt bàn trước (\"must book a table\").",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-12-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "3",
+        "prompt": "You can get a meal here at any time.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Café open all day, every day."
+          },
+          {
+            "id": "B",
+            "text": "Queue for cinema tickets."
+          },
+          {
+            "id": "C",
+            "text": "Buy one theatre ticket and get one free Mondays only."
+          },
+          {
+            "id": "D",
+            "text": "Children under 12 may only see this film with an adult."
+          },
+          {
+            "id": "E",
+            "text": "If you want to eat here, you must book a table."
+          },
+          {
+            "id": "F",
+            "text": "SNACK BAR: Food available from 3 pm weekends & 5 pm weekdays"
+          },
+          {
+            "id": "G",
+            "text": "Come and see the dolphins!\nShow daily 2 pm and 4 pm"
+          },
+          {
+            "id": "H",
+            "text": "This week only: 60% discount on all CD players"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "Quán Café mở cửa cả ngày, tất cả các ngày trong tuần.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-12-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "4",
+        "prompt": "If you want to see the film, wait here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Café open all day, every day."
+          },
+          {
+            "id": "B",
+            "text": "Queue for cinema tickets."
+          },
+          {
+            "id": "C",
+            "text": "Buy one theatre ticket and get one free Mondays only."
+          },
+          {
+            "id": "D",
+            "text": "Children under 12 may only see this film with an adult."
+          },
+          {
+            "id": "E",
+            "text": "If you want to eat here, you must book a table."
+          },
+          {
+            "id": "F",
+            "text": "SNACK BAR: Food available from 3 pm weekends & 5 pm weekdays"
+          },
+          {
+            "id": "G",
+            "text": "Come and see the dolphins!\nShow daily 2 pm and 4 pm"
+          },
+          {
+            "id": "H",
+            "text": "This week only: 60% discount on all CD players"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "\"Queue for cinema tickets\" (Xếp hàng chờ mua vé xem phim tại đây).",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-12-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "5",
+        "prompt": "On one day a week, someone can see a play with you for nothing.",
+        "options": [
+          {
+            "id": "A",
+            "text": "Café open all day, every day."
+          },
+          {
+            "id": "B",
+            "text": "Queue for cinema tickets."
+          },
+          {
+            "id": "C",
+            "text": "Buy one theatre ticket and get one free Mondays only."
+          },
+          {
+            "id": "D",
+            "text": "Children under 12 may only see this film with an adult."
+          },
+          {
+            "id": "E",
+            "text": "If you want to eat here, you must book a table."
+          },
+          {
+            "id": "F",
+            "text": "SNACK BAR: Food available from 3 pm weekends & 5 pm weekdays"
+          },
+          {
+            "id": "G",
+            "text": "Come and see the dolphins!\nShow daily 2 pm and 4 pm"
+          },
+          {
+            "id": "H",
+            "text": "This week only: 60% discount on all CD players"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Chỉ riêng thứ Hai được mua 1 tặng 1 vé xem kịch (\"theatre ticket... get one free\").",
+        "source_page": 3,
+        "verified": false
+      }
+    ]
+  },
+  {
+    "id": "p1-notice-13",
+    "part": 1,
+    "title": "Notice 13 – Bảo quản thực phẩm, Vé hòa nhạc & Khách sạn",
+    "instruction_vi": "Đọc các biển báo / thông báo (A–H). Chọn biển báo có cùng ý nghĩa với từng câu từ 1 đến 5.",
+    "topic": "food",
+    "source_page": 3,
+    "sharedNotices": [
+      {
+        "id": "A",
+        "text": "KEEP IN FRIDGE"
+      },
+      {
+        "id": "B",
+        "text": "Door locked at midnight – ask for key before going out."
+      },
+      {
+        "id": "C",
+        "text": "SOUP AND HOT PIES ONLY"
+      },
+      {
+        "id": "D",
+        "text": "Tickets for OASIS concert on sale here: From 8 p.m."
+      },
+      {
+        "id": "E",
+        "text": "ALL THIS WEEK: Buy 5 – Get 1 Free"
+      },
+      {
+        "id": "F",
+        "text": "NO ANIMALS IN RESTAURANT"
+      },
+      {
+        "id": "G",
+        "text": "ALL TICKETS SOLD"
+      },
+      {
+        "id": "H",
+        "text": "USE BY 19 JULY"
+      }
+    ],
+    "questions": [
+      {
+        "id": "p1-notice-13-q1",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "1",
+        "prompt": "These are cheaper if you buy several of them.",
+        "options": [
+          {
+            "id": "A",
+            "text": "KEEP IN FRIDGE"
+          },
+          {
+            "id": "B",
+            "text": "Door locked at midnight – ask for key before going out."
+          },
+          {
+            "id": "C",
+            "text": "SOUP AND HOT PIES ONLY"
+          },
+          {
+            "id": "D",
+            "text": "Tickets for OASIS concert on sale here: From 8 p.m."
+          },
+          {
+            "id": "E",
+            "text": "ALL THIS WEEK: Buy 5 – Get 1 Free"
+          },
+          {
+            "id": "F",
+            "text": "NO ANIMALS IN RESTAURANT"
+          },
+          {
+            "id": "G",
+            "text": "ALL TICKETS SOLD"
+          },
+          {
+            "id": "H",
+            "text": "USE BY 19 JULY"
+          }
+        ],
+        "answer": "E",
+        "explanation_vi": "Mua 5 tặng 1 miễn phí -> mua nhiều tính ra giá rẻ hơn.",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-13-q2",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "2",
+        "prompt": "You can't get many different meals here.",
+        "options": [
+          {
+            "id": "A",
+            "text": "KEEP IN FRIDGE"
+          },
+          {
+            "id": "B",
+            "text": "Door locked at midnight – ask for key before going out."
+          },
+          {
+            "id": "C",
+            "text": "SOUP AND HOT PIES ONLY"
+          },
+          {
+            "id": "D",
+            "text": "Tickets for OASIS concert on sale here: From 8 p.m."
+          },
+          {
+            "id": "E",
+            "text": "ALL THIS WEEK: Buy 5 – Get 1 Free"
+          },
+          {
+            "id": "F",
+            "text": "NO ANIMALS IN RESTAURANT"
+          },
+          {
+            "id": "G",
+            "text": "ALL TICKETS SOLD"
+          },
+          {
+            "id": "H",
+            "text": "USE BY 19 JULY"
+          }
+        ],
+        "answer": "C",
+        "explanation_vi": "Quán chỉ phục vụ đúng 2 món: súp và bánh nướng nóng (\"SOUP AND HOT PIES ONLY\").",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-13-q3",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "3",
+        "prompt": "Put this in a cold place.",
+        "options": [
+          {
+            "id": "A",
+            "text": "KEEP IN FRIDGE"
+          },
+          {
+            "id": "B",
+            "text": "Door locked at midnight – ask for key before going out."
+          },
+          {
+            "id": "C",
+            "text": "SOUP AND HOT PIES ONLY"
+          },
+          {
+            "id": "D",
+            "text": "Tickets for OASIS concert on sale here: From 8 p.m."
+          },
+          {
+            "id": "E",
+            "text": "ALL THIS WEEK: Buy 5 – Get 1 Free"
+          },
+          {
+            "id": "F",
+            "text": "NO ANIMALS IN RESTAURANT"
+          },
+          {
+            "id": "G",
+            "text": "ALL TICKETS SOLD"
+          },
+          {
+            "id": "H",
+            "text": "USE BY 19 JULY"
+          }
+        ],
+        "answer": "A",
+        "explanation_vi": "\"KEEP IN FRIDGE\" (Bảo quản trong tủ lạnh).",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-13-q4",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "4",
+        "prompt": "You are too late to get a seat for this show.",
+        "options": [
+          {
+            "id": "A",
+            "text": "KEEP IN FRIDGE"
+          },
+          {
+            "id": "B",
+            "text": "Door locked at midnight – ask for key before going out."
+          },
+          {
+            "id": "C",
+            "text": "SOUP AND HOT PIES ONLY"
+          },
+          {
+            "id": "D",
+            "text": "Tickets for OASIS concert on sale here: From 8 p.m."
+          },
+          {
+            "id": "E",
+            "text": "ALL THIS WEEK: Buy 5 – Get 1 Free"
+          },
+          {
+            "id": "F",
+            "text": "NO ANIMALS IN RESTAURANT"
+          },
+          {
+            "id": "G",
+            "text": "ALL TICKETS SOLD"
+          },
+          {
+            "id": "H",
+            "text": "USE BY 19 JULY"
+          }
+        ],
+        "answer": "G",
+        "explanation_vi": "\"ALL TICKETS SOLD\" (Đã bán hết sạch vé).",
+        "source_page": 3,
+        "verified": false
+      },
+      {
+        "id": "p1-notice-13-q5",
+        "type": "matching",
+        "part": 1,
+        "topic": "food",
+        "numberLabel": "5",
+        "prompt": "This place is not open all night.",
+        "options": [
+          {
+            "id": "A",
+            "text": "KEEP IN FRIDGE"
+          },
+          {
+            "id": "B",
+            "text": "Door locked at midnight – ask for key before going out."
+          },
+          {
+            "id": "C",
+            "text": "SOUP AND HOT PIES ONLY"
+          },
+          {
+            "id": "D",
+            "text": "Tickets for OASIS concert on sale here: From 8 p.m."
+          },
+          {
+            "id": "E",
+            "text": "ALL THIS WEEK: Buy 5 – Get 1 Free"
+          },
+          {
+            "id": "F",
+            "text": "NO ANIMALS IN RESTAURANT"
+          },
+          {
+            "id": "G",
+            "text": "ALL TICKETS SOLD"
+          },
+          {
+            "id": "H",
+            "text": "USE BY 19 JULY"
+          }
+        ],
+        "answer": "B",
+        "explanation_vi": "Cửa khóa lúc nửa đêm (\"Door locked at midnight\") -> không mở xuyên đêm.",
+        "source_page": 3,
+        "verified": false
+      }
+    ]
+  }
+]

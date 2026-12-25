@@ -1,0 +1,922 @@
+[
+  {
+    "id": "l5-track-11",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Track 11 – Phone Message from Susanna",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "clothes",
+    "source_page": 49,
+    "audioTrack": {
+      "trackLabel": "Track 11",
+      "fileName": "track-11.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Susanna để lại lời nhắn thoại nhờ mẹ mua giúp món đồ trên phố High Street."
+    },
+    "formMeta": {
+      "formTitle": "Message",
+      "prefilledRows": [
+        {
+          "label": "From:",
+          "value": "Susanna"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-track-11-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "clothes",
+        "numberLabel": "21",
+        "fieldLabel": "Buy: a white",
+        "prompt": "Buy: a white",
+        "answer": [
+          "dress",
+          "blouse",
+          "shirt",
+          "skirt"
+        ],
+        "explanation_vi": "Món trang phục màu trắng Susanna nhờ mẹ mua — đối chiếu cùng track-11.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-11.mp3."
+      },
+      {
+        "id": "l5-track-11-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "clothes",
+        "numberLabel": "22",
+        "fieldLabel": "Name of shop:",
+        "prompt": "Name of shop:",
+        "answer": [
+          "Davina",
+          "Davina's"
+        ],
+        "explanation_vi": "Tên cửa hàng quần áo được đánh vần trong lời nhắn — đối chiếu cùng track-11.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-11.mp3."
+      },
+      {
+        "id": "l5-track-11-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "clothes",
+        "numberLabel": "23",
+        "fieldLabel": "In High Street, next to:",
+        "prompt": "In High Street, next to:",
+        "answer": [
+          "bank",
+          "the bank",
+          "post office"
+        ],
+        "explanation_vi": "Vị trí cửa hàng nằm cạnh ngân hàng/bưu điện trên đường High Street — đối chiếu cùng track-11.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-11.mp3."
+      },
+      {
+        "id": "l5-track-11-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "clothes",
+        "numberLabel": "24",
+        "fieldLabel": "Size:",
+        "prompt": "Size:",
+        "answer": [
+          "12",
+          "twelve",
+          "medium"
+        ],
+        "explanation_vi": "Kích cỡ cần mua — đối chiếu cùng track-11.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-11.mp3."
+      },
+      {
+        "id": "l5-track-11-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "clothes",
+        "numberLabel": "25",
+        "fieldLabel": "Price:",
+        "prefixUnit": "£",
+        "prompt": "Price:",
+        "answer": [
+          "14.99",
+          "19.99",
+          "15"
+        ],
+        "explanation_vi": "Giá tiền món đồ — đối chiếu cùng track-11.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-11.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-track-03",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Track 3 – Day Trip to Chester",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "travel",
+    "source_page": 49,
+    "audioTrack": {
+      "trackLabel": "Track 3",
+      "fileName": "track-03.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Hướng dẫn viên du lịch phổ biến lịch trình chuyến tham quan thành phố Chester."
+    },
+    "formMeta": {
+      "formTitle": "TRIP TO CHESTER",
+      "prefilledRows": [
+        {
+          "label": "Coach leaves:",
+          "value": "9.15 a.m."
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-track-03-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "21",
+        "fieldLabel": "Arrives Chester:",
+        "prompt": "Arrives Chester:",
+        "answer": [
+          "10.45",
+          "10:45",
+          "10.45 a.m.",
+          "10:45 am"
+        ],
+        "explanation_vi": "Xe khách đến Chester lúc 10.45 sáng — đối chiếu cùng track-03.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-03.mp3."
+      },
+      {
+        "id": "l5-track-03-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "22",
+        "fieldLabel": "Morning visit:",
+        "prompt": "Morning visit:",
+        "answer": [
+          "castle",
+          "the castle"
+        ],
+        "explanation_vi": "Điểm tham quan buổi sáng là lâu đài (castle) — đối chiếu cùng track-03.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-03.mp3."
+      },
+      {
+        "id": "l5-track-03-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "23",
+        "fieldLabel": "Price of family ticket:",
+        "prefixUnit": "£",
+        "prompt": "Price of family ticket:",
+        "answer": [
+          "8.50",
+          "£8.50",
+          "12"
+        ],
+        "explanation_vi": "Giá vé gia đình ưu đãi — đối chiếu cùng track-03.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-03.mp3."
+      },
+      {
+        "id": "l5-track-03-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "24",
+        "fieldLabel": "Lunch in:",
+        "prompt": "Lunch in:",
+        "answer": [
+          "park",
+          "the park"
+        ],
+        "explanation_vi": "Đoàn ăn trưa tại công viên (park) — đối chiếu cùng track-03.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-03.mp3."
+      },
+      {
+        "id": "l5-track-03-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "25",
+        "fieldLabel": "Afternoon visit:",
+        "prompt": "Afternoon visit:",
+        "answer": [
+          "market",
+          "the market",
+          "cathedral"
+        ],
+        "explanation_vi": "Buổi chiều ghé thăm khu chợ/nhà thờ — đối chiếu cùng track-03.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-03.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-track-05",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Track 5 – Pop Concert (Red River)",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "shopping",
+    "source_page": 49,
+    "audioTrack": {
+      "trackLabel": "Track 5",
+      "fileName": "track-05.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Thông tin quảng bá buổi hòa nhạc của ban nhạc Red River tại London."
+    },
+    "formMeta": {
+      "formTitle": "POP CONCERT",
+      "prefilledRows": [
+        {
+          "label": "Name of group:",
+          "value": "Red River"
+        },
+        {
+          "label": "In London – From:",
+          "value": "October 28th"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-track-05-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "shopping",
+        "numberLabel": "21",
+        "fieldLabel": "To:",
+        "suffixUnit": "November",
+        "prompt": "To:",
+        "answer": [
+          "2nd",
+          "2",
+          "second"
+        ],
+        "explanation_vi": "Biểu diễn từ 28/10 đến ngày 2 tháng 11 (2nd November theo đề KET gốc) — đối chiếu cùng track-05.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-05.mp3."
+      },
+      {
+        "id": "l5-track-05-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "shopping",
+        "numberLabel": "22",
+        "fieldLabel": "Price of ticket:",
+        "prefixUnit": "£",
+        "prompt": "Price of ticket:",
+        "answer": [
+          "37",
+          "£37"
+        ],
+        "explanation_vi": "Giá mỗi vé xem hòa nhạc (£37) — đối chiếu cùng track-05.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-05.mp3."
+      },
+      {
+        "id": "l5-track-05-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "shopping",
+        "numberLabel": "23",
+        "fieldLabel": "Telephone no:",
+        "prompt": "Telephone no:",
+        "answer": [
+          "283 0065",
+          "2830065"
+        ],
+        "explanation_vi": "Số điện thoại đặt vé (283 0065 theo đề KET gốc) — đối chiếu cùng track-05.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-05.mp3."
+      },
+      {
+        "id": "l5-track-05-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "shopping",
+        "numberLabel": "24",
+        "fieldLabel": "Place:",
+        "suffixUnit": "Bank Hall",
+        "prompt": "Place:",
+        "answer": [
+          "South"
+        ],
+        "explanation_vi": "Địa điểm tổ chức: South Bank Hall — đối chiếu cùng track-05.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-05.mp3."
+      },
+      {
+        "id": "l5-track-05-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "shopping",
+        "numberLabel": "25",
+        "fieldLabel": "In:",
+        "suffixUnit": "Street",
+        "prompt": "In:",
+        "answer": [
+          "Trinity"
+        ],
+        "explanation_vi": "Tên đường được đánh vần T-R-I-N-I-T-Y Street — đối chiếu cùng track-05.mp3.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-05.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-k3t3-p5",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • K3.T3.P5 – School Trip",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "travel",
+    "source_page": 49,
+    "audioTrack": {
+      "trackLabel": "K3.T3.P5 (Chưa ghi số Track)",
+      "fileName": "track-k3t3-p5.mp3",
+      "hasHandwrittenTrack": false,
+      "contextVi": "Giáo viên dặn dò học sinh thông tin chuyến dã ngoại của trường vào thứ Bảy."
+    },
+    "formMeta": {
+      "formTitle": "SCHOOL TRIP",
+      "prefilledRows": [
+        {
+          "label": "Day:",
+          "value": "Saturday"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-k3t3-p5-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "21",
+        "fieldLabel": "Visit:",
+        "prompt": "Visit:",
+        "answer": [
+          "film museum",
+          "museum"
+        ],
+        "explanation_vi": "Điểm tham quan của chuyến dã ngoại — đối chiếu cùng file audio K3.T3.P5.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-k3t3-p5.mp3."
+      },
+      {
+        "id": "l5-k3t3-p5-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "22",
+        "fieldLabel": "Leave at:",
+        "prompt": "Leave at:",
+        "answer": [
+          "8.45",
+          "8:45",
+          "8.45 a.m."
+        ],
+        "explanation_vi": "Giờ xuất phát buổi sáng (8.45 a.m.) — đối chiếu cùng audio.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-k3t3-p5.mp3."
+      },
+      {
+        "id": "l5-k3t3-p5-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "23",
+        "fieldLabel": "Meet in:",
+        "prompt": "Meet in:",
+        "answer": [
+          "car park",
+          "school car park"
+        ],
+        "explanation_vi": "Tập trung tại bãi đỗ xe của trường (car park) — đối chiếu cùng audio.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-k3t3-p5.mp3."
+      },
+      {
+        "id": "l5-k3t3-p5-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "24",
+        "fieldLabel": "Cost:",
+        "prefixUnit": "£",
+        "prompt": "Cost:",
+        "answer": [
+          "6.70",
+          "£6.70"
+        ],
+        "explanation_vi": "Chi phí chuyến đi mỗi học sinh (£6.70) — đối chiếu cùng audio.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-k3t3-p5.mp3."
+      },
+      {
+        "id": "l5-k3t3-p5-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "25",
+        "fieldLabel": "Bring:",
+        "prompt": "Bring:",
+        "answer": [
+          "pencil",
+          "a pencil",
+          "notebook"
+        ],
+        "explanation_vi": "Đồ dùng học sinh cần mang theo — đối chiếu cùng audio.",
+        "source_page": 49,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-k3t3-p5.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-track-16",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Track 16 – Blackburn School Visiting Speaker",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "people_jobs",
+    "source_page": 50,
+    "audioTrack": {
+      "trackLabel": "Track 16",
+      "fileName": "track-16.mp3",
+      "hasHandwrittenTrack": true,
+      "contextVi": "Thông báo về buổi nói chuyện của diễn giả khách mời tại trường Blackburn."
+    },
+    "formMeta": {
+      "formTitle": "BLACKBURN SCHOOL – Visiting Speaker",
+      "prefilledRows": [
+        {
+          "label": "Day:",
+          "value": "Thursday"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-track-16-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "21",
+        "fieldLabel": "Name: Dr Robert",
+        "prompt": "Name: Dr Robert",
+        "answer": [
+          "Teale"
+        ],
+        "explanation_vi": "Họ của Tiến sĩ Robert được đánh vần T-E-A-L-E (trên đề đã in sẵn \"Dr Robert\") — đối chiếu cùng track-16.mp3.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-16.mp3."
+      },
+      {
+        "id": "l5-track-16-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "22",
+        "fieldLabel": "Subject: Space",
+        "prompt": "Subject: Space",
+        "answer": [
+          "travel"
+        ],
+        "explanation_vi": "Chủ đề buổi nói chuyện: Space travel (Du hành vũ trụ; chữ \"Space\" đã in sẵn).",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-16.mp3."
+      },
+      {
+        "id": "l5-track-16-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "23",
+        "fieldLabel": "Place: School",
+        "prompt": "Place: School",
+        "answer": [
+          "hall"
+        ],
+        "explanation_vi": "Tổ chức tại hội trường của trường: School hall (chữ \"School\" đã in sẵn).",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-16.mp3."
+      },
+      {
+        "id": "l5-track-16-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "24",
+        "fieldLabel": "Time of talk:",
+        "suffixUnit": "p.m.",
+        "prompt": "Time of talk:",
+        "answer": [
+          "7.20",
+          "7:20"
+        ],
+        "explanation_vi": "Buổi nói chuyện bắt đầu lúc 7.20 p.m. — đối chiếu cùng track-16.mp3.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-16.mp3."
+      },
+      {
+        "id": "l5-track-16-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "people_jobs",
+        "numberLabel": "25",
+        "fieldLabel": "Tickets for parents cost:",
+        "prefixUnit": "£",
+        "prompt": "Tickets for parents cost:",
+        "answer": [
+          "3.85",
+          "£3.85"
+        ],
+        "explanation_vi": "Giá vé dành cho phụ huynh tham dự (£3.85; học sinh được miễn phí) — đối chiếu cùng track-16.mp3.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-16.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-extra-01",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Extra 1 – Langley Tourist Information",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "travel",
+    "source_page": 50,
+    "audioTrack": {
+      "trackLabel": "Extra 1 Trang 50 (Chưa ghi Track)",
+      "fileName": "track-p5-extra1.mp3",
+      "hasHandwrittenTrack": false,
+      "contextVi": "Thông tin hướng dẫn du khách tham quan thị trấn Langley trong 3 tiếng."
+    },
+    "formMeta": {
+      "formTitle": "Langley – Tourist Information",
+      "prefilledRows": [
+        {
+          "label": "Tourists stop here for:",
+          "value": "3 hours"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-extra-01-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "21",
+        "fieldLabel": "Town Hall – See the:",
+        "prompt": "Town Hall – See the:",
+        "answer": [
+          "pictures",
+          "paintings"
+        ],
+        "explanation_vi": "Xem bộ sưu tập tranh cổ bên trong Tòa thị chính — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-extra1.mp3."
+      },
+      {
+        "id": "l5-extra-01-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "22",
+        "fieldLabel": "Cost of ticket:",
+        "suffixUnit": "pence",
+        "prompt": "Cost of ticket:",
+        "answer": [
+          "70",
+          "70p"
+        ],
+        "explanation_vi": "Giá vé tham quan 70 xu (70 pence) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-extra1.mp3."
+      },
+      {
+        "id": "l5-extra-01-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "23",
+        "fieldLabel": "Langley Park – Café is near:",
+        "prompt": "Langley Park – Café is near:",
+        "answer": [
+          "lake",
+          "the lake"
+        ],
+        "explanation_vi": "Quán cà phê trong công viên nằm gần hồ nước (lake) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-extra1.mp3."
+      },
+      {
+        "id": "l5-extra-01-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "24",
+        "fieldLabel": "Tour of town – Meet guide in:",
+        "suffixUnit": "Street",
+        "prompt": "Tour of town – Meet guide in:",
+        "answer": [
+          "Fawcett",
+          "Market"
+        ],
+        "explanation_vi": "Tên đường hẹn gặp hướng dẫn viên (đánh vần từng chữ) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-extra1.mp3."
+      },
+      {
+        "id": "l5-extra-01-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "25",
+        "fieldLabel": "Leave Langley at:",
+        "suffixUnit": "p.m.",
+        "prompt": "Leave Langley at:",
+        "answer": [
+          "4.15",
+          "4:15"
+        ],
+        "explanation_vi": "Xe rời thị trấn Langley lúc 4.15 chiều — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-extra1.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-ex-02",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Ex 2 – Air Museum",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "travel",
+    "source_page": 50,
+    "audioTrack": {
+      "trackLabel": "Ex 2 Trang 50 (Chưa ghi Track)",
+      "fileName": "track-p5-ex2.mp3",
+      "hasHandwrittenTrack": false,
+      "contextVi": "Thông tin giới thiệu Bảo tàng Hàng không trưng bày 140 chiếc máy bay."
+    },
+    "formMeta": {
+      "formTitle": "AIR MUSEUM",
+      "prefilledRows": [
+        {
+          "label": "Museum has:",
+          "value": "140 planes"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-ex-02-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "21",
+        "fieldLabel": "Museum is near village of:",
+        "prompt": "Museum is near village of:",
+        "answer": [
+          "Cherford",
+          "Crawley"
+        ],
+        "explanation_vi": "Tên ngôi làng gần bảo tàng được đánh vần trong bài nghe (C-H-E-R-F-O-R-D theo đề KET gốc) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex2.mp3."
+      },
+      {
+        "id": "l5-ex-02-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "22",
+        "fieldLabel": "From village, get bus number:",
+        "prompt": "From village, get bus number:",
+        "answer": [
+          "51"
+        ],
+        "explanation_vi": "Bắt tuyến xe buýt số 51 từ làng tới bảo tàng — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex2.mp3."
+      },
+      {
+        "id": "l5-ex-02-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "23",
+        "fieldLabel": "Summer opening times: 10 a.m. to",
+        "suffixUnit": "p.m.",
+        "prompt": "Summer opening times: 10 a.m. to",
+        "answer": [
+          "6",
+          "6.00",
+          "6:00",
+          "5.30"
+        ],
+        "explanation_vi": "Giờ đóng cửa mùa hè (6.00 p.m.) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex2.mp3."
+      },
+      {
+        "id": "l5-ex-02-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "24",
+        "fieldLabel": "Price of family ticket:",
+        "prefixUnit": "£",
+        "prompt": "Price of family ticket:",
+        "answer": [
+          "18",
+          "£18"
+        ],
+        "explanation_vi": "Giá vé trọn gói cho gia đình (£18) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex2.mp3."
+      },
+      {
+        "id": "l5-ex-02-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "travel",
+        "numberLabel": "25",
+        "fieldLabel": "Day for plane trips:",
+        "prompt": "Day for plane trips:",
+        "answer": [
+          "Sunday",
+          "Sundays"
+        ],
+        "explanation_vi": "Ngày có dịch vụ bay trải nghiệm là Chủ nhật (Sunday) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex2.mp3."
+      }
+    ]
+  },
+  {
+    "id": "l5-ex-03",
+    "part": 5,
+    "partSubType": "L5",
+    "title": "Listening Part 5 • Ex 3 – Fire Practice",
+    "instruction_vi": "Nghe và điền thông tin còn thiếu (từ, con số, ngày giờ hoặc tên riêng đánh vần) vào các ô (21) – (25).",
+    "topic": "places",
+    "source_page": 50,
+    "audioTrack": {
+      "trackLabel": "Ex 3 Trang 50 (Chưa ghi Track)",
+      "fileName": "track-p5-ex3.mp3",
+      "hasHandwrittenTrack": false,
+      "contextVi": "Thầy hiệu trưởng phổ biến quy định diễn tập phòng cháy chữa cháy vào thứ Hai."
+    },
+    "formMeta": {
+      "formTitle": "FIRE PRACTICE",
+      "prefilledRows": [
+        {
+          "label": "Day:",
+          "value": "Monday"
+        }
+      ]
+    },
+    "questions": [
+      {
+        "id": "l5-ex-03-q21",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "21",
+        "fieldLabel": "Starting time:",
+        "suffixUnit": "a.m.",
+        "prompt": "Starting time:",
+        "answer": [
+          "9.25",
+          "9:25",
+          "9.15"
+        ],
+        "explanation_vi": "Giờ bắt đầu diễn tập buổi sáng (9.25 a.m. theo đề KET gốc) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex3.mp3."
+      },
+      {
+        "id": "l5-ex-03-q22",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "22",
+        "fieldLabel": "Don't take:",
+        "suffixUnit": "or bags",
+        "prompt": "Don't take:",
+        "answer": [
+          "coats",
+          "books"
+        ],
+        "explanation_vi": "Không được mang theo áo khoác hoặc cặp sách (\"coats or bags\") khi sơ tán.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex3.mp3."
+      },
+      {
+        "id": "l5-ex-03-q23",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "23",
+        "fieldLabel": "Go out of building through:",
+        "suffixUnit": "door",
+        "prompt": "Go out of building through:",
+        "answer": [
+          "north",
+          "front",
+          "back"
+        ],
+        "explanation_vi": "Đi ra khỏi tòa nhà qua cửa phía Bắc/cửa trước — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex3.mp3."
+      },
+      {
+        "id": "l5-ex-03-q24",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "24",
+        "fieldLabel": "Outside, wait next to:",
+        "prompt": "Outside, wait next to:",
+        "answer": [
+          "library",
+          "the library",
+          "sports hall"
+        ],
+        "explanation_vi": "Ra ngoài đứng tập trung cạnh thư viện (library) — đối chiếu cùng audio.",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex3.mp3."
+      },
+      {
+        "id": "l5-ex-03-q25",
+        "type": "listening_gap_fill",
+        "part": 5,
+        "topic": "places",
+        "numberLabel": "25",
+        "fieldLabel": "Don't: run or",
+        "prompt": "Don't: run or",
+        "answer": [
+          "talk",
+          "speak"
+        ],
+        "explanation_vi": "Quy tắc an toàn khi sơ tán: không chạy hoặc nói chuyện (\"Don't run or talk\").",
+        "source_page": 50,
+        "verified": false,
+        "review_note": "Đối chiếu đáp án với file âm thanh track-p5-ex3.mp3."
+      }
+    ]
+  }
+]
